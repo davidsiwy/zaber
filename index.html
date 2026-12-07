@@ -909,6 +909,8 @@ h2,.cap,.facts dt,.price,.score b,.sc-top b,.final h2,.d-tc{font-weight:500;lett
     }
   }
 
+  var APP='https://zaber-1ae55.web.app';
+
   /* upload bars */
   function plural(n){return n===1?'1 soubor vybraný':(n>=2&&n<=4?n+' soubory vybrané':n+' souborů vybraných')}
   all('[data-up]').forEach(function(f){
@@ -925,13 +927,13 @@ h2,.cap,.facts dt,.price,.score b,.sc-top b,.final h2,.d-tc{font-weight:500;lett
     f.addEventListener('submit',function(e){
       e.preventDefault();
       if(!mail.value||!mail.checkValidity()){msg.textContent='Doplň e-mail, kam ti videa pošleme.';mail.focus();return}
+      if(APP){location.href=APP+'/prihlaseni?email='+encodeURIComponent(mail.value);return}
       msg.textContent='Nahrávání spouštíme brzy. Tvoje soubory ani e-mail se zatím nikam neodeslaly.';
     });
   });
 
 
   /* order: plan buttons preselect, submit goes to the app once it is live */
-  var APP='';
   var ord=d.querySelector('[data-order]');
   if(ord){
     var names={mini:'Mini',start:'Start',growth:'Growth',scale:'Scale'}, ob=ord.querySelector('[data-order-btn]'), om=ord.querySelector('.up-msg');
