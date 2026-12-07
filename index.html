@@ -410,6 +410,31 @@ h2,.cap,.facts dt,.price,.score b,.sc-top b,.final h2,.d-tc{font-weight:500;lett
 .facts::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:linear-gradient(90deg,rgba(178,100,63,0),#B2643F 18%,#F6CDB2 50%,#B2643F 82%,rgba(178,100,63,0))}
 .final-in.vf::after{--c:var(--copper)}
 .hud-rec{border-radius:4px}
+
+/* brand accents: diamond on dark, copper on light */
+.btn{background:var(--dm);color:#000;box-shadow:inset 0 0 0 1px rgba(255,255,255,.65),0 10px 28px -12px rgba(207,224,240,.55)}
+.btn:hover{background:var(--dm);filter:brightness(1.05) saturate(1.1)}
+.light .btn{background:var(--cu);color:#1A0D07;box-shadow:inset 0 1px 0 rgba(255,235,220,.55),inset 0 -1px 0 rgba(60,25,12,.5),0 10px 28px -14px rgba(194,122,86,.6)}
+.light .btn:hover{background:var(--cu);filter:brightness(1.06)}
+.plan:not(.rec) .btn,.btn-ghost{background:none!important;color:#000!important;box-shadow:inset 0 0 0 1.5px #000!important;filter:none}
+.plan:not(.rec) .btn:hover,.btn-ghost:hover{background:#000!important;color:#fff!important}
+.plan.rec .btn{background:#000;color:#F6CDB2;box-shadow:none}
+.dm-text{background:linear-gradient(100deg,#fff 0%,#CFE0F0 28%,#F5EEFF 48%,#DDF3EF 68%,#fff 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.cu-text{background:linear-gradient(100deg,#B2643F,#F6CDB2 42%,#C27A56 70%,#E2A27F);-webkit-background-clip:text;background-clip:text;color:transparent}
+.facts dt{background:linear-gradient(100deg,#B2643F,#F6CDB2 42%,#C27A56 70%,#E2A27F);-webkit-background-clip:text;background-clip:text;color:transparent;width:fit-content}
+.score b{background:linear-gradient(100deg,#fff,#CFE0F0 35%,#F5EEFF 60%,#fff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.score b small{-webkit-text-fill-color:var(--mute)}
+.sec h2::before,.gal-head h2::before{content:"";display:block;width:56px;height:2px;margin-bottom:22px;border-radius:1px;background:linear-gradient(90deg,#B2643F,#F6CDB2 50%,#C27A56)}
+.n{background:var(--cu);color:#1A0D07;box-shadow:inset 0 1px 0 rgba(255,235,220,.55),inset 0 -1px 0 rgba(60,25,12,.5)}
+.stage{border-color:transparent;background:linear-gradient(var(--panel),var(--panel)) padding-box,linear-gradient(135deg,rgba(194,122,86,.55),rgba(42,43,47,1) 35%,rgba(42,43,47,1) 65%,rgba(207,224,240,.45)) border-box}
+.tab[aria-selected="true"]{background:linear-gradient(100deg,#fff,#CFE0F0 40%,#F5EEFF 70%,#fff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.tab[aria-selected="true"] i{background:var(--dm)}
+.cmp thead th:last-child mark{color:var(--copper-ink)}
+.order-plans input:checked+span{background:var(--cu);color:#1A0D07;border-color:transparent;box-shadow:inset 0 1px 0 rgba(255,235,220,.55),inset 0 -1px 0 rgba(60,25,12,.5)}
+.nav-buy{background:none!important;color:#fff!important;box-shadow:inset 0 0 0 1px #555!important;filter:none!important}
+@media (max-width:900px){.tab[aria-selected="true"]{background:var(--dm);-webkit-background-clip:border-box;background-clip:border-box;color:#000;border-color:transparent}}
+.js .cap.done .w.l2,html:not(.js) .cap .w.l2{background:linear-gradient(100deg,#fff 0%,#CFE0F0 30%,#F5EEFF 55%,#DDF3EF 80%,#fff 100%);background-size:400% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.js .cap.done .w.l2:nth-child(1){background-position:0 0}.js .cap.done .w.l2:nth-child(2){background-position:33% 0}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
@@ -443,7 +468,7 @@ h2,.cap,.facts dt,.price,.score b,.sc-top b,.final h2,.d-tc{font-weight:500;lett
 
 <section class="hero" id="top">
   <div class="wrap">
-    <h1 class="cap"><span class="nb"><span class="w">20</span> <span class="w">záběrů</span></span> <span class="nb"><span class="w">z</span> <span class="w">telefonu.</span></span><br><span class="nb"><span class="w">3</span> <span class="w">hotové</span></span> <span class="w">reklamy</span> <span class="nb"><span class="w">do</span> <span class="w">24</span> <span class="w">hodin.</span></span></h1>
+    <h1 class="cap"><span class="nb"><span class="w">20</span> <span class="w">záběrů</span></span> <span class="nb"><span class="w">z</span> <span class="w">telefonu.</span></span><br><span class="nb"><span class="w l2">3</span> <span class="w l2">hotové</span></span> <span class="w l2">reklamy</span> <span class="nb"><span class="w l2">do</span> <span class="w l2">24</span> <span class="w l2">hodin.</span></span></h1>
     <p class="lead">Nahraj, co máš v telefonu. Záběr z toho sestříhá reklamy i posty, u každého videa ti předem řekne, jestli má šanci prodat, a každé pondělí pošle nový balík.</p>
 
     <form class="up" data-up novalidate>
@@ -797,7 +822,7 @@ h2,.cap,.facts dt,.price,.score b,.sc-top b,.final h2,.d-tc{font-weight:500;lett
 <section class="final" id="start">
   <div class="wrap">
     <div class="final-in vf">
-      <h2><span class="nb">Nahraj 20 záběrů.</span> <span class="nb">Do 24 hodin</span> máš <span class="nb">3 hotová videa</span> zdarma.</h2>
+      <h2><span class="nb">Nahraj 20 záběrů.</span> <span class="dm-text"><span class="nb">Do 24 hodin</span> máš <span class="nb">3 hotová videa</span> zdarma.</span></h2>
       <p class="sub">Uvidíš na vlastním materiálu, co z něj dostaneme. Bez karty a bez závazku. Nebo rovnou <a href="#cenik">objednej tarif</a>.</p>
       <form class="up" data-up novalidate>
         <label class="up-drop">
