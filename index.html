@@ -3,9 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex">
-<title>Reklo | Hotové reklamy a posty z tvých vlastních záběrů</title>
-<meta name="description" content="Nahraj 20 záběrů z telefonu a do 24 hodin máš 3 hotová videa zdarma. Reklo stříhá reklamy i posty z tvých vlastních záběrů a každé video předem ohodnotí.">
+<title>Reklamní videa a reels pro firmy z tvých záběrů | Reklo</title>
+<meta name="description" content="Reklo stříhá reklamní videa, reels a posty z tvých vlastních záběrů z telefonu. Každé pondělí nový balík, u každého videa skóre před spuštěním. První 3 videa zdarma, od 1 990 Kč měsíčně.">
+<link rel="canonical" href="https://davidsiwy.github.io/zaber/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="cs_CZ">
+<meta property="og:site_name" content="Reklo">
+<meta property="og:title" content="Reklamní videa a reels pro firmy z tvých záběrů | Reklo">
+<meta property="og:description" content="Reklo stříhá reklamní videa, reels a posty z tvých vlastních záběrů z telefonu. Každé pondělí nový balík, u každého videa skóre před spuštěním. První 3 videa zdarma, od 1 990 Kč měsíčně.">
+<meta property="og:url" content="https://davidsiwy.github.io/zaber/">
+<meta property="og:image" content="https://davidsiwy.github.io/zaber/media/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#000000">
 <link rel="preload" href="fonts/instrument-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/instrument-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
@@ -440,7 +450,143 @@ h2,.cap,.facts dt,.price,.score b,.sc-top b,.final h2,.d-tc{font-weight:500;lett
   *,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
   .pane.on .d-capt span{animation:none}
 }
+
+/* ===== conversion layer ===== */
+.btn{transition:transform .16s cubic-bezier(.2,.7,.2,1),box-shadow .16s cubic-bezier(.2,.7,.2,1),filter .16s}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(1px) scale(.985)}
+.btn:not(.nav-buy):not(.btn-ghost):hover{box-shadow:inset 0 0 0 1px rgba(255,255,255,.8),0 16px 34px -12px rgba(207,224,240,.75)}
+.light .btn:not(.btn-ghost):hover{box-shadow:inset 0 1px 0 rgba(170,245,215,.45),inset 0 -1px 0 rgba(0,20,14,.5),0 16px 34px -12px rgba(19,122,96,.75)}
+.btn svg{flex:none;margin-right:9px}
+.trust{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 26px;margin-top:16px;font-size:.9375rem;color:#cfcfcf}
+.trust li{display:flex;align-items:center;gap:8px}
+.trust svg{flex:none;color:#3FB592}
+.light .trust{justify-content:flex-start;color:#222}
+.light .trust svg{color:var(--copper-ink)}
+
+.obj{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:40px;border-top:2px solid #000}
+.obj div{padding:26px 32px 4px 0}
+.obj div+div{padding-left:32px;border-left:1px solid var(--rule)}
+.obj q{display:block;quotes:"„" "“";font-size:clamp(1.1875rem,1.9vw,1.4375rem);font-weight:600;line-height:1.25}
+.obj p{margin-top:12px;color:#333}
+.obj b{color:var(--copper-ink)}
+@media (max-width:860px){.obj{grid-template-columns:minmax(0,1fr)}.obj div,.obj div+div{padding:22px 0;border-left:0;border-bottom:1px solid var(--rule)}}
+
+.pack{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:36px 72px;align-items:start;margin-top:8px}
+.pack-list{border-top:1px solid var(--line)}
+.pack-list li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:4px 14px;padding:18px 0;border-bottom:1px solid var(--line)}
+.pack-list svg{margin-top:4px;color:#3FB592}
+.pack-list b{font-size:1.1875rem;font-weight:600}
+.pack-list span{grid-column:2;color:var(--mute)}
+@media (max-width:860px){.pack{grid-template-columns:minmax(0,1fr)}}
+
+.sc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 72px;align-items:center;margin-top:44px}
+.sc-card{padding:28px;background:var(--panel);border:1px solid var(--line);border-radius:18px}
+.sc-top{display:flex;align-items:baseline;justify-content:space-between;gap:16px}
+.sc-top b{font-size:3.25rem;line-height:1;font-weight:600;letter-spacing:-.02em}
+.sc-top small{font-size:1.125rem;color:var(--mute);font-weight:500}
+.sc-bars{display:grid;gap:14px;margin-top:22px}
+.sc-bars li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;font-size:.9375rem}
+.sc-bars i{grid-column:1/-1;display:block;height:6px;border-radius:3px;background:#262626;overflow:hidden}
+.sc-bars i::after{content:"";display:block;height:100%;width:var(--v);border-radius:3px;background:linear-gradient(90deg,#C9D9E9,#fff 40%,#EEE6FF 60%,#DDF3EF 80%,#fff)}
+.sc-why{margin-top:20px;padding-top:18px;border-top:1px solid var(--line);color:#d2d2d2;font-size:.9375rem}
+.sc-note{margin-top:12px;font-size:.8125rem;color:var(--mute)}
+.sc-points{display:grid;gap:18px}
+.sc-points h3{font-size:1.1875rem}
+.sc-points p{margin-top:6px;color:var(--mute)}
+@media (max-width:860px){.sc{grid-template-columns:minmax(0,1fr)}}
+
+.calc{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:28px 56px;align-items:center;margin-top:40px;padding:clamp(22px,3vw,36px);background:#fff;border:1.5px solid #000;border-radius:20px}
+.calc label{display:block;font-weight:600;font-size:1.125rem}
+.calc output{display:block;margin-top:6px;font-size:clamp(1.75rem,3.4vw,2.5rem);font-weight:600;letter-spacing:-.015em}
+.calc input[type=range]{width:100%;margin-top:18px;accent-color:#0B5C47;height:28px;cursor:pointer}
+.calc-scale{display:flex;justify-content:space-between;font-size:.8125rem;color:var(--ink-mute)}
+.calc-out{padding:24px;border-radius:16px;background:var(--cu);color:#EFFBF6;box-shadow:inset 0 1px 0 rgba(170,245,215,.35),inset 0 -1px 0 rgba(0,20,14,.5)}
+.calc-out p{color:#D6F2E7}
+.calc-out h3{font-size:1.625rem;margin:2px 0 10px}
+.calc-out ul{display:grid;gap:6px;margin:0 0 18px;font-weight:600}
+.calc-out .btn{width:100%;background:#000!important;color:#3FB592!important;box-shadow:none!important}
+@media (max-width:860px){.calc{grid-template-columns:minmax(0,1fr)}}
+.per{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:28px;border-top:2px solid #000}
+.per div{padding:18px 18px 0 0}
+.per div+div{padding-left:18px;border-left:1px solid var(--rule)}
+.per b{display:block;font-size:clamp(1.5rem,2.6vw,2rem);font-weight:600;letter-spacing:-.01em}
+.per span{color:var(--ink-mute);font-size:.9375rem}
+@media (max-width:700px){.per{grid-template-columns:repeat(2,minmax(0,1fr))}.per div:nth-child(3){padding-left:0;border-left:0}.per div{padding-bottom:16px}}
+
+.who{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:40px;border-top:1px solid var(--line)}
+.who div{padding:24px 28px 24px 0;border-bottom:1px solid var(--line)}
+.who div:not(:nth-child(3n+1)){padding-left:28px;border-left:1px solid var(--line)}
+.who h3{font-size:1.1875rem}
+.who p{margin-top:8px;color:var(--mute);font-size:1rem}
+@media (max-width:860px){.who{grid-template-columns:minmax(0,1fr)}.who div,.who div:not(:nth-child(3n+1)){padding:20px 0;border-left:0}}
+.shoot{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:28px 72px;margin-top:8px;align-items:start}
+.shoot ol{counter-reset:s;border-top:1px solid var(--line)}
+.shoot li{counter-increment:s;display:grid;grid-template-columns:44px minmax(0,1fr);padding:16px 0;border-bottom:1px solid var(--line)}
+.shoot li::before{content:counter(s);font-weight:600;color:#3FB592;font-variant-numeric:tabular-nums}
+.shoot li b{font-weight:600}
+.shoot li span{display:block;color:var(--mute)}
+@media (max-width:860px){.shoot{grid-template-columns:minmax(0,1fr)}}
+
+.safe{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px}
+.safe div{padding:26px;background:#fff;border:1.5px solid #000;border-radius:18px}
+.safe svg{color:var(--copper-ink)}
+.safe h3{margin-top:14px;font-size:1.25rem}
+.safe p{margin-top:8px;color:#333}
+@media (max-width:860px){.safe{grid-template-columns:minmax(0,1fr)}}
+
+.order-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:28px 48px;align-items:start;margin-top:32px}
+.order-grid .order{margin-top:0;max-width:none}
+.sum{padding:24px;background:#fff;border:1.5px solid #000;border-radius:18px}
+.sum h3{font-size:1.125rem}
+.sum dl{margin:14px 0 0;border-top:1px solid var(--rule)}
+.sum dl div{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid var(--rule)}
+.sum dt{color:var(--ink-mute)}
+.sum dd{font-weight:600;text-align:right}
+.sum .tot dd{font-size:1.375rem}
+.sum .trust{margin-top:16px;gap:9px;flex-direction:column;font-size:.9375rem}
+@media (max-width:900px){.order-grid{grid-template-columns:minmax(0,1fr)}}
+
+.tl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:40px;border-top:2px solid #000}
+.tl li{padding:22px 24px 0 0;position:relative}
+.tl li+li{padding-left:24px;border-left:1px solid var(--rule)}
+.tl em{font-style:normal;font-weight:600;color:var(--copper-ink);font-size:.9375rem}
+.tl h3{margin-top:6px;font-size:1.1875rem}
+.tl p{margin-top:8px;color:#333;font-size:1rem}
+@media (max-width:860px){.tl{grid-template-columns:minmax(0,1fr)}.tl li,.tl li+li{padding:18px 0;border-left:0;border-bottom:1px solid var(--rule)}}
+
+.call{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px 72px;align-items:start}
+.call-form{display:grid;gap:10px;padding:22px;background:var(--panel);border:1px solid var(--line);border-radius:20px}
+.call-form label{font-size:.9375rem;font-weight:600}
+.call-form input,.call-form select{width:100%;height:52px;margin-top:6px;padding:0 14px;background:#000;border:1px solid var(--line);border-radius:12px;color:#fff;font:inherit}
+.call-form .btn{margin-top:6px;height:54px}
+.call-form .hp{position:absolute;left:-9999px}
+.call-form .up-msg{padding:4px 2px 0}
+.call ul{display:grid;gap:12px;margin-top:22px;color:#d2d2d2}
+.call ul li{display:grid;grid-template-columns:24px minmax(0,1fr);gap:10px}
+.call ul svg{margin-top:3px;color:#3FB592}
+@media (max-width:860px){.call{grid-template-columns:minmax(0,1fr)}}
+.about{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px 72px;margin-top:clamp(64px,8vw,104px);padding-top:clamp(40px,5vw,64px);border-top:1px solid var(--line)}
+.about p{color:#d2d2d2}
+.about p+p{margin-top:14px}
+.about h2{font-size:clamp(1.625rem,3vw,2.375rem)}
+@media (max-width:860px){.about{grid-template-columns:minmax(0,1fr)}}
+
+.mid-cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:40px}
+.mid-cta span{color:var(--mute);font-size:.9375rem}
+.light .mid-cta span{color:var(--ink-mute)}
+.btn-line{background:none!important;color:#fff!important;box-shadow:inset 0 0 0 1px #666!important;filter:none!important}
+.btn-line:hover{box-shadow:inset 0 0 0 1.5px #fff!important}
+
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:55;display:none;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(0,0,0,.86);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .24s cubic-bezier(.2,.7,.2,1)}
+.bar.on{transform:none}
+.bar .btn{flex:1;height:48px;padding:0 10px;font-size:1rem}
+@media (max-width:820px){.bar{display:flex}body{padding-bottom:0}.foot{padding-bottom:96px}}
 </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Reklo", "legalName": "STRACTLY s.r.o.", "url": "https://davidsiwy.github.io/zaber/", "logo": "https://davidsiwy.github.io/zaber/media/icon.png", "taxID": "08314641", "address": {"@type": "PostalAddress", "streetAddress": "Nad Hliníkem 1202/2", "postalCode": "150 00", "addressLocality": "Praha 5", "addressCountry": "CZ"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Reklo", "url": "https://davidsiwy.github.io/zaber/", "inLanguage": "cs"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "Reklo", "serviceType": "Tvorba reklamních videí a příspěvků na sociální sítě", "description": "Reklo stříhá reklamní videa, reels a posty z tvých vlastních záběrů z telefonu. Každé pondělí nový balík, u každého videa skóre před spuštěním. První 3 videa zdarma, od 1 990 Kč měsíčně.", "provider": {"@type": "Organization", "name": "Reklo"}, "areaServed": {"@type": "Country", "name": "Česko"}, "offers": [{"@type": "Offer", "name": "Tarif Mini", "price": "1990", "priceCurrency": "CZK", "description": "6 reklamních videí a 12 organických postů měsíčně", "url": "https://davidsiwy.github.io/zaber/#cenik"}, {"@type": "Offer", "name": "Tarif Start", "price": "3490", "priceCurrency": "CZK", "description": "15 reklamních videí a 20 organických postů měsíčně", "url": "https://davidsiwy.github.io/zaber/#cenik"}, {"@type": "Offer", "name": "Tarif Growth", "price": "6490", "priceCurrency": "CZK", "description": "40 reklamních videí a 30 organických postů měsíčně", "url": "https://davidsiwy.github.io/zaber/#cenik"}, {"@type": "Offer", "name": "Tarif Scale", "price": "12990", "priceCurrency": "CZK", "description": "100 reklamních videí a 60 organických postů měsíčně", "url": "https://davidsiwy.github.io/zaber/#cenik"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Jak rychle dostanu první videa?", "acceptedAnswer": {"@type": "Answer", "text": "U zkoušky zdarma do 24 hodin od odeslání záběrů. U předplatného najdeš první balík v aplikaci první pondělí po nahrání záběrů a pak každé další pondělí."}}, {"@type": "Question", "name": "Neumím točit. Vadí to?", "acceptedAnswer": {"@type": "Answer", "text": "Nevadí. Stačí záběry z telefonu, klidně roztřesené a dlouhé. Vybereme z nich to nejlepší a pošleme ti krátký seznam, co příště dotočit."}}, {"@type": "Question", "name": "Kolik záběrů potřebujete?", "acceptedAnswer": {"@type": "Answer", "text": "Na zkoušku stačí 20 fotek nebo videí. V předplatném nahráváš průběžně, kdy chceš. Čím víc různých záběrů, tím pestřejší reklamy."}}, {"@type": "Question", "name": "Mám jen fotky. Jde to?", "acceptedAnswer": {"@type": "Answer", "text": "Jde, z fotek uděláme video s pohybem a titulky. S pár krátkými videi z telefonu ale bude výsledek výrazně lepší."}}, {"@type": "Question", "name": "Nebude to vypadat jako od AI?", "acceptedAnswer": {"@type": "Answer", "text": "Ne. Žádné vymyšlené záběry ani umělé postavy. Stříháme jen z toho, co jsi natočil ty, takže je to pořád tvoje firma a tvoji lidé."}}, {"@type": "Question", "name": "Co když se mi video nelíbí?", "acceptedAnswer": {"@type": "Answer", "text": "Vrátíš ho v aplikaci s poznámkou, co změnit, a upravíme ho v rámci tarifu."}}, {"@type": "Question", "name": "Co přesně znamená skóre?", "acceptedAnswer": {"@type": "Answer", "text": "Je to odhad od 0 do 100, jak silné video je, postavený na datech skutečných reklam. Ke skóre dostaneš i důvod. Není to záruka prodeje, protože výsledek závisí i na nabídce, cílení a rozpočtu."}}, {"@type": "Question", "name": "Musím vám dát přístup do reklamního účtu?", "acceptedAnswer": {"@type": "Answer", "text": "Nemusíš. Kampaně si spravuješ sám. Když chceš přesnější videa, jednou měsíčně nahraješ export výsledků."}}, {"@type": "Question", "name": "Můžu videa použít kdekoli?", "acceptedAnswer": {"@type": "Answer", "text": "Ano. Hotová videa a posty můžeš po zaplacení používat bez omezení v reklamě i organicky, na Instagramu, Facebooku, TikToku, YouTube i na webu."}}, {"@type": "Question", "name": "Jak se platí a dostanu fakturu?", "acceptedAnswer": {"@type": "Answer", "text": "Kartou, Apple Pay nebo Google Pay přes platební bránu Stripe. Platí se měsíčně předem a faktura přijde e-mailem po každé platbě. Nejsme plátci DPH, cena je konečná."}}, {"@type": "Question", "name": "Můžu změnit tarif nebo to zrušit?", "acceptedAnswer": {"@type": "Answer", "text": "Ano, obojí kdykoli v aplikaci v sekci Předplatné. Zrušení platí ke konci zaplaceného měsíce, do té doby balíky normálně dostáváš."}}, {"@type": "Question", "name": "Kde jsou moje záběry?", "acceptedAnswer": {"@type": "Answer", "text": "Na serverech v EU. Používáme je jen pro tvoje videa a bez tvého souhlasu je nikomu neukazujeme. Originály mažeme 30 dní po nahrání."}}, {"@type": "Question", "name": "Děláte i pro agentury?", "acceptedAnswer": {"@type": "Answer", "text": "Ano. Tarif Scale je pro větší účty a agentury a videa můžeš klientům předávat pod vlastní značkou."}}, {"@type": "Question", "name": "Kdo za Reklem stojí?", "acceptedAnswer": {"@type": "Answer", "text": "Česká firma STRACTLY s.r.o. z Prahy, IČO 08314641, která provozuje i službu Tasker. Reklo jsme nejdřív postavili pro vlastní firmy."}}]}</script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -457,6 +603,7 @@ h2,.cap,.facts dt,.price,.score b,.sc-top b,.final h2,.d-tc{font-weight:500;lett
       <a href="#ukazky">Ukázky</a>
       <a href="#cenik">Ceník</a>
       <a href="#dotazy">Dotazy</a>
+      <a href="#hovor">Zavolejte mi</a>
     </nav>
     <a class="btn btn-s nav-buy" href="#cenik">Objednat</a>
     <a class="btn btn-s" href="#start">3 videa zdarma</a>
@@ -482,7 +629,11 @@ h2,.cap,.facts dt,.price,.score b,.sc-top b,.final h2,.d-tc{font-weight:500;lett
       <button class="btn" type="submit">Chci 3 videa zdarma</button>
       <p class="up-msg" role="status"></p>
     </form>
-    <p class="fine">Zdarma a bez karty. Stačí 20 fotek nebo videí.</p>
+    <ul class="trust">
+      <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>První 3 videa zdarma</li>
+      <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Bez karty a bez závazku</li>
+      <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Česká firma, data v EU</li>
+    </ul>
 
     <div class="stage" data-stage>
       <figure class="st-raw">
@@ -549,6 +700,17 @@ h2,.cap,.facts dt,.price,.score b,.sc-top b,.final h2,.d-tc{font-weight:500;lett
           <li>je agentura nebo střihač na tvůj rozpočet moc drahý.</li>
         </ul>
         <p class="pain-end"><mark>Získáš kreativní oddělení, které nemusíš zaměstnat.</mark></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <h2>Možná si říkáš</h2>
+      <div class="obj">
+        <div><q>Neumím točit a před kamerou se stydím.</q><p>Nemusíš umět nic. Stačí záběry z telefonu, klidně roztřesené. <b>Vybereme to nejlepší a zbytek vystřihneme.</b> Mluvit do kamery není potřeba, fungují i ruce při práci, provozovna nebo produkt.</p></div>
+        <div><q>Reklamy už jsem zkoušel a nefungovaly.</q><p>Většinou nefunguje jedno video, které běží měsíc. <b>Dostaneš každý týden nové koncepty</b> a u každého skóre, takže pouštíš jen ta nejsilnější a nepálíš rozpočet naslepo.</p></div>
+        <div><q>Nemám na to čas.</q><p>Jednou nahraješ záběry a napíšeš pár vět o firmě. <b>Zabere to asi 10 minut.</b> Pak ti každé pondělí přijde hotový balík, který jen zveřejníš.</p></div>
       </div>
     </div>
   </section>
@@ -697,8 +859,53 @@ h2,.cap,.facts dt,.price,.score b,.sc-top b,.final h2,.d-tc{font-weight:500;lett
   </div>
 </section>
 
+
+<section class="sec" id="balik">
+  <div class="wrap pack">
+    <div>
+      <h2>Co najdeš v každém pondělním balíku</h2>
+      <p class="sub">Není to jedno video. Je to hotová zásoba na celý týden, kterou jen stáhneš a zveřejníš.</p>
+      <p class="mid-cta"><a class="btn" href="#start">Chci 3 videa zdarma</a><a class="btn btn-line" href="#cenik">Zobrazit ceník</a></p>
+    </div>
+    <ul class="pack-list">
+      <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Reklamní videa ve dvou formátech</b><span>Na výšku 9:16 pro Reels, Stories a TikTok a 4:5 do feedu. Každé video je jiný koncept.</span></li>
+      <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Organické posty</b><span>Reels, karusely a příběhy, aby profil žil i ve dnech, kdy neplatíš reklamu.</span></li>
+      <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Popisky a hashtagy</b><span>Ke každému postu hotový text a návrh, kdy ho zveřejnit. Zkopíruješ jedním klikem.</span></li>
+      <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Skóre a důvod u každého videa</b><span>Víš předem, které video pustit do reklamy jako první a proč.</span></li>
+      <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Seznam, co příště dotočit</b><span>Krátké tipy, jaké záběry ti chybí, aby další balík byl ještě silnější.</span></li>
+      <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Úpravy v ceně</b><span>Co se ti nelíbí, vrátíš s poznámkou a upravíme to.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec" id="skore">
+  <div class="wrap">
+    <h2>Jak funguje skóre před spuštěním</h2>
+    <p class="sub">Každé video projde hodnocením dřív, než za něj zaplatíš jedinou korunu v reklamě.</p>
+    <div class="sc">
+      <div class="sc-card" aria-label="Ukázka hodnocení videa">
+        <div class="sc-top"><span>Reklama na vouchery, 9:16</span><b>87<small>/100</small></b></div>
+        <ul class="sc-bars">
+          <li><span>Háček v první vteřině</span><span>92</span><i style="--v:92%"></i></li>
+          <li><span>Tempo a střih</span><span>84</span><i style="--v:84%"></i></li>
+          <li><span>Srozumitelná nabídka</span><span>88</span><i style="--v:88%"></i></li>
+          <li><span>Titulky a čitelnost bez zvuku</span><span>81</span><i style="--v:81%"></i></li>
+        </ul>
+        <p class="sc-why">Proč by mělo prodávat: nabídka zazní do 5 vteřin, v záběru je člověk a cena je vidět po celou dobu.</p>
+        <p class="sc-note">Ukázka, jak hodnocení vypadá.</p>
+      </div>
+      <div class="sc-points">
+        <div><h3>Vychází ze skutečných reklam</h3><p>Hodnocení jsme postavili na datech reklam Vista Resortu, Taskeru a Magu. Sledujeme, co mají společného videa, která přinesla nákupy a poptávky.</p></div>
+        <div><h3>Hodnotí to, co rozhoduje</h3><p>První vteřinu, tempo, to, jestli je jasné co prodáváš, a jestli video funguje i bez zvuku.</p></div>
+        <div><h3>Učí se na tvých výsledcích</h3><p>Jednou měsíčně nahraješ export z Ads Manageru a hodnocení se zpřesní podle toho, co prodává právě tobě.</p></div>
+        <div><h3>Je to odhad, ne slib</h3><p>Výsledek kampaně závisí i na nabídce, cílení a rozpočtu. Skóre ti řekne, kterým videem začít.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <div class="light">
-  <section class="sec">
+  <section class="sec" id="srovnani">
     <div class="wrap">
       <h2>Agentura nebo střihač vs. Reklo</h2>
       <table class="cmp">
@@ -714,6 +921,33 @@ h2,.cap,.facts dt,.price,.score b,.sc-top b,.final h2,.d-tc{font-weight:500;lett
         </tbody>
       </table>
       <p class="cmp-cta"><a class="btn" href="#cenik">Vybrat tarif</a> <a class="btn btn-ghost" href="#start">Chci 3 videa zdarma</a></p>
+    </div>
+  </section>
+
+  <section class="sec" id="kalkulacka">
+    <div class="wrap">
+      <h2>Kolik tě vyjde jedno video</h2>
+      <p class="sub">Posuň jezdcem podle toho, kolik dáváš měsíčně do reklamy. Ukážeme ti tarif, který dává smysl.</p>
+      <div class="calc" data-calc>
+        <div>
+          <label for="spend">Měsíční rozpočet na reklamu</label>
+          <output for="spend" data-spend>50 000 Kč</output>
+          <input id="spend" type="range" min="0" max="300" step="5" value="50" aria-describedby="spend-scale">
+          <div class="calc-scale" id="spend-scale"><span>jen organika</span><span>300 tis. Kč a víc</span></div>
+        </div>
+        <div class="calc-out" aria-live="polite">
+          <p>Doporučený tarif</p>
+          <h3 data-c-name>Start, 3 490 Kč měsíčně</h3>
+          <ul><li data-c-ads>15 reklamních videí</li><li data-c-posts>20 organických postů</li><li data-c-per>Jedno video nebo post za 100 Kč</li></ul>
+          <a class="btn" href="#objednat" data-plan="start" data-c-btn>Objednat Start</a>
+        </div>
+      </div>
+      <div class="per">
+        <div><b>111 Kč</b><span>za kus v tarifu Mini</span></div>
+        <div><b>100 Kč</b><span>za kus v tarifu Start</span></div>
+        <div><b>93 Kč</b><span>za kus v tarifu Growth</span></div>
+        <div><b>81 Kč</b><span>za kus v tarifu Scale</span></div>
+      </div>
     </div>
   </section>
 </div>
@@ -736,6 +970,39 @@ h2,.cap,.facts dt,.price,.score b,.sc-top b,.final h2,.d-tc{font-weight:500;lett
     <figure><div class="frame"><video src="media/g-novorocni.mp4" poster="media/g-novorocni.jpg" muted loop playsinline preload="none" aria-label="Reklama na novoroční večírky"></video></div><figcaption>Poptávky na leden<span>Novoroční večírky</span></figcaption></figure>
     <figure><div class="frame"><video src="media/g-nabor.mp4" poster="media/g-nabor.jpg" muted loop playsinline preload="none" aria-label="Náborová reklama na ředitele hotelu"></video></div><figcaption>Nábor ředitele hotelu<span>Jeden hotel převezmete</span></figcaption></figure>
     <figure><div class="frame"><video src="media/g-nabor2.mp4" poster="media/g-nabor2.jpg" muted loop playsinline preload="none" aria-label="Náborová reklama 19 pokojů, ne 300"></video></div><figcaption>Nábor ředitele hotelu<span>19 pokojů. Ne 300.</span></figcaption></figure>
+  </div>
+</section>
+
+<section class="sec" id="pro-koho">
+  <div class="wrap">
+    <h2>Pro jaké firmy Reklo funguje</h2>
+    <p class="sub">Pro každého, kdo má co ukázat a nemá čas to stříhat. Ke každému oboru tip, co natočit.</p>
+    <div class="who">
+      <div><h3>Restaurace a kavárny</h3><p>Servírování jídla, příprava v kuchyni, plný sál večer. Reklamy na denní menu, akce a rezervace.</p></div>
+      <div><h3>Salony, wellness a kosmetika</h3><p>Proměna před a po, detail práce, prostor salonu. Reklamy na volné termíny a vouchery.</p></div>
+      <div><h3>E-shopy</h3><p>Rozbalení balíčku, produkt v ruce a při použití. Reklamy na konkrétní produkty a sezónní akce.</p></div>
+      <div><h3>Řemeslníci a služby</h3><p>Práce na zakázce, výsledek před a po, spokojený zákazník. Reklamy, které nosí poptávky.</p></div>
+      <div><h3>Hotely a penziony</h3><p>Pokoj, snídaně, okolí, příjezd hostů. Reklamy na víkendové pobyty a firemní akce.</p></div>
+      <div><h3>Fitness a trenéři</h3><p>Trénink s klientem, cvik s komentářem, atmosféra lekce. Reklamy na první lekci a členství.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="co-natocit">
+  <div class="wrap shoot">
+    <div>
+      <h2>Co natočit, aby z toho byla dobrá reklama</h2>
+      <p class="sub">Dvacet záběrů zvládneš telefonem za jedno odpoledne. Tenhle seznam stačí.</p>
+      <p class="mid-cta"><a class="btn" href="#start">Nahrát záběry zdarma</a></p>
+    </div>
+    <ol>
+      <li><div><b>Produkt nebo služba v akci</b><span>5 krátkých videí, jak to vypadá, když to někdo používá.</span></div></li>
+      <li><div><b>Lidé</b><span>3 záběry tebe nebo týmu při práci. Tváře prodávají víc než věci.</span></div></li>
+      <li><div><b>Detaily</b><span>4 záběry zblízka. Ruce, materiál, jídlo, výsledek práce.</span></div></li>
+      <li><div><b>Místo</b><span>3 záběry provozovny, výlohy nebo dílny, ať je jasné, kde jsi.</span></div></li>
+      <li><div><b>Před a po</b><span>2 dvojice záběrů, pokud tvoje práce něco mění.</span></div></li>
+      <li><div><b>Zákazník</b><span>1 až 3 krátké reakce nebo záběry spokojeného zákazníka, když souhlasí.</span></div></li>
+    </ol>
   </div>
 </section>
 
@@ -782,10 +1049,23 @@ h2,.cap,.facts dt,.price,.score b,.sc-top b,.final h2,.d-tc{font-weight:500;lett
     </div>
   </section>
 
+
+  <section class="sec" id="pojistky">
+    <div class="wrap">
+      <h2>Tři pojistky, ať neriskuješ</h2>
+      <div class="safe">
+        <div><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Nejdřív zdarma</h3><p>První 3 videa uděláme z tvých záběrů zadarmo a bez karty. Uvidíš výsledek dřív, než cokoli zaplatíš.</p></div>
+        <div><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Úpravy v ceně</h3><p>Když se ti video nelíbí, vrátíš ho v aplikaci s poznámkou a upravíme ho v rámci tarifu.</p></div>
+        <div><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Zrušíš na 2 kliknutí</h3><p>Žádná smlouva na rok. Předplatné zrušíš kdykoli v profilu a doběhne jen zaplacený měsíc.</p></div>
+      </div>
+    </div>
+  </section>
+
   <section class="sec" id="objednat">
     <div class="wrap">
-      <h2>Objednávka</h2>
-      <p class="sub">Vyber tarif a napiš e-mail. Pak už jen pár vět o firmě a platba kartou.</p>
+      <h2>Objednej si Reklo</h2>
+      <p class="sub">Vyber tarif a napiš e-mail. Účet ti založíme bez hesla, pak už jen platba kartou.</p>
+      <div class="order-grid">
       <form class="order" data-order novalidate>
         <fieldset class="order-plans">
           <legend class="sr">Tarif</legend>
@@ -802,18 +1082,88 @@ h2,.cap,.facts dt,.price,.score b,.sc-top b,.final h2,.d-tc{font-weight:500;lett
         <p class="order-terms">Objednáním souhlasíš s <a href="podminky.html">obchodními podmínkami</a>. Jak nakládáme s údaji, najdeš v <a href="ochrana-udaju.html">ochraně osobních údajů</a>.</p>
         <p class="up-msg" role="status"></p>
       </form>
+        <aside class="sum" aria-live="polite">
+          <h3>Shrnutí objednávky</h3>
+          <dl>
+            <div><dt>Tarif</dt><dd data-s-name>Start</dd></div>
+            <div><dt>Každý měsíc dostaneš</dt><dd data-s-what>15 reklam a 20 postů</dd></div>
+            <div><dt>Další platba</dt><dd>za měsíc, zrušíš kdykoli</dd></div>
+            <div class="tot"><dt>Dnes zaplatíš</dt><dd data-s-price>3 490 Kč</dd></div>
+          </dl>
+          <ul class="trust">
+            <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><rect x="3.5" y="8" width="11" height="7.5" rx="1.6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M6 8V5.8a3 3 0 016 0V8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Platba přes Stripe. Číslo karty nevidíme ani neukládáme.</li>
+            <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Karta, Apple Pay nebo Google Pay. Faktura přijde e-mailem.</li>
+            <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Cena je konečná, nejsme plátci DPH.</li>
+            <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Prodávající STRACTLY s.r.o., IČO 08314641, Praha.</li>
+          </ul>
+        </aside>
+      </div>
     </div>
   </section>
 
+  <section class="sec" id="po-objednavce">
+    <div class="wrap">
+      <h2>Co se stane, když klikneš na Objednat</h2>
+      <ol class="tl">
+        <li><em>Za 2 minuty</em><h3>Účet a platba</h3><p>Přihlásíš se e-mailem nebo přes Google, bez hesla. Zaplatíš kartou přes Stripe.</p></li>
+        <li><em>Ještě dnes</em><h3>Záběry a zadání</h3><p>Nahraješ fotky a videa a napíšeš pár vět, co prodáváš a komu.</p></li>
+        <li><em>První pondělí</em><h3>První balík</h3><p>V aplikaci najdeš reklamy a posty se skóre. Stáhneš je a zveřejníš.</p></li>
+        <li><em>Každý další týden</em><h3>Nový balík</h3><p>Nové koncepty z tvých záběrů. Tarif změníš nebo zrušíš kdykoli v profilu.</p></li>
+      </ol>
+    </div>
+  </section>
+</div>
+
+<section class="sec" id="hovor">
+  <div class="wrap">
+    <div class="call">
+      <div>
+        <h2>Chceš si to nejdřív probrat?</h2>
+        <p class="sub">Nech nám číslo a zavoláme ti. Za 15 minut ti ukážeme, jak Reklo funguje, a řekneme, jestli dává smysl pro tvůj obor.</p>
+        <ul>
+          <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Zavoláme do jednoho pracovního dne.</li>
+          <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Projdeme, co natočit a který tarif ti sedí.</li>
+          <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Nic neprodáváme po telefonu. Rozhodneš se sám.</li>
+        </ul>
+      </div>
+      <form class="call-form" data-call novalidate>
+        <label>Jméno a firma<input type="text" name="name" autocomplete="name" required maxlength="120"></label>
+        <label>Telefon<input type="tel" name="phone" autocomplete="tel" inputmode="tel" required maxlength="30" placeholder="+420"></label>
+        <label>Kdy ti to vyhovuje<select name="when"><option>Kdykoli během dne</option><option>Dopoledne</option><option>Odpoledne</option><option>Po 17. hodině</option></select></label>
+        <label class="hp" aria-hidden="true">Web<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+        <button class="btn" type="submit">Zavolejte mi</button>
+        <p class="up-msg" role="status"></p>
+      </form>
+    </div>
+    <div class="about" id="o-nas">
+      <h2>Kdo za Reklem stojí</h2>
+      <div>
+        <p>Reklo provozuje česká firma STRACTLY s.r.o., která stojí i za úklidovou službou Tasker. Nevzniklo u stolu jako nápad na produkt. Potřebovali jsme reklamy pro vlastní firmy a agentury byly pomalé a drahé.</p>
+        <p>Začali jsme si videa stříhat sami a u každého sledovat, co přineslo nákupy a poptávky. Z těch dat vzniklo hodnocení, které dnes dostáváš ke každému videu. Stejný postup, jakým děláme reklamy pro Vista Resort, teď nabízíme ostatním firmám.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="light">
   <section class="sec" id="dotazy">
     <div class="wrap">
       <h2>Na co se ptáte nejčastěji</h2>
       <div class="faq">
+        <details><summary>Jak rychle dostanu první videa?</summary><p>U zkoušky zdarma do 24 hodin od odeslání záběrů. U předplatného najdeš první balík v aplikaci první pondělí po nahrání záběrů a pak každé další pondělí.</p></details>
         <details><summary>Neumím točit. Vadí to?</summary><p>Nevadí. Stačí záběry z telefonu, klidně roztřesené a dlouhé. Vybereme z nich to nejlepší a pošleme ti krátký seznam, co příště dotočit.</p></details>
+        <details><summary>Kolik záběrů potřebujete?</summary><p>Na zkoušku stačí 20 fotek nebo videí. V předplatném nahráváš průběžně, kdy chceš. Čím víc různých záběrů, tím pestřejší reklamy.</p></details>
         <details><summary>Mám jen fotky. Jde to?</summary><p>Jde, z fotek uděláme video s pohybem a titulky. S pár krátkými videi z telefonu ale bude výsledek výrazně lepší.</p></details>
         <details><summary>Nebude to vypadat jako od AI?</summary><p>Ne. Žádné vymyšlené záběry ani umělé postavy. Stříháme jen z toho, co jsi natočil ty, takže je to pořád tvoje firma a tvoji lidé.</p></details>
+        <details><summary>Co když se mi video nelíbí?</summary><p>Vrátíš ho v aplikaci s poznámkou, co změnit, a upravíme ho v rámci tarifu.</p></details>
+        <details><summary>Co přesně znamená skóre?</summary><p>Je to odhad od 0 do 100, jak silné video je, postavený na datech skutečných reklam. Ke skóre dostaneš i důvod. Není to záruka prodeje, protože výsledek závisí i na nabídce, cílení a rozpočtu.</p></details>
         <details><summary>Musím vám dát přístup do reklamního účtu?</summary><p>Nemusíš. Kampaně si spravuješ sám. Když chceš přesnější videa, jednou měsíčně nahraješ export výsledků.</p></details>
-        <details><summary>Kde jsou moje záběry a můžu to zrušit?</summary><p>Záběry jsou uložené v EU a používáme je jen pro tvoje videa. Předplatné zrušíš na 2 kliknutí v profilu.</p></details>
+        <details><summary>Můžu videa použít kdekoli?</summary><p>Ano. Hotová videa a posty můžeš po zaplacení používat bez omezení v reklamě i organicky, na Instagramu, Facebooku, TikToku, YouTube i na webu.</p></details>
+        <details><summary>Jak se platí a dostanu fakturu?</summary><p>Kartou, Apple Pay nebo Google Pay přes platební bránu Stripe. Platí se měsíčně předem a faktura přijde e-mailem po každé platbě. Nejsme plátci DPH, cena je konečná.</p></details>
+        <details><summary>Můžu změnit tarif nebo to zrušit?</summary><p>Ano, obojí kdykoli v aplikaci v sekci Předplatné. Zrušení platí ke konci zaplaceného měsíce, do té doby balíky normálně dostáváš.</p></details>
+        <details><summary>Kde jsou moje záběry?</summary><p>Na serverech v EU. Používáme je jen pro tvoje videa a bez tvého souhlasu je nikomu neukazujeme. Originály mažeme 30 dní po nahrání.</p></details>
+        <details><summary>Děláte i pro agentury?</summary><p>Ano. Tarif Scale je pro větší účty a agentury a videa můžeš klientům předávat pod vlastní značkou.</p></details>
+        <details><summary>Kdo za Reklem stojí?</summary><p>Česká firma STRACTLY s.r.o. z Prahy, IČO 08314641, která provozuje i službu Tasker. Reklo jsme nejdřív postavili pro vlastní firmy.</p></details>
       </div>
     </div>
   </section>
@@ -841,11 +1191,13 @@ h2,.cap,.facts dt,.price,.score b,.sc-top b,.final h2,.d-tc{font-weight:500;lett
 
 </main>
 
+<div class="bar" data-bar><a class="btn btn-line" href="#cenik">Ceník</a><a class="btn" href="#start">3 videa zdarma</a></div>
+
 <footer class="foot">
   <div class="wrap foot-in">
     <a class="logo" href="#top" aria-label="Reklo, zpět nahoru"><svg viewBox="0 0 3218 750" aria-hidden="true"><use href="#zlogo"/></svg></a>
-    <span>Videa, která mají záběr.</span>
-    <nav aria-label="Patička"><a href="#cenik">Ceník</a><a href="podminky.html">Obchodní podmínky</a><a href="ochrana-udaju.html">Ochrana osobních údajů</a></nav>
+    <span>Reklamy, které prodávají.</span>
+    <nav aria-label="Patička"><a href="#cenik">Ceník</a><a href="#hovor">Zavolejte mi</a><a href="podminky.html">Obchodní podmínky</a><a href="ochrana-udaju.html">Ochrana osobních údajů</a></nav>
     <p class="foot-co">Službu provozuje STRACTLY s.r.o., IČO 08314641, Nad Hliníkem 1202/2, 150 00 Praha 5, zapsaná u Městského soudu v Praze, oddíl C, vložka 316800. Nejsme plátci DPH.</p>
   </div>
 </footer>
@@ -952,6 +1304,48 @@ h2,.cap,.facts dt,.price,.score b,.sc-top b,.final h2,.d-tc{font-weight:500;lett
       om.textContent='Objednávky spouštíme brzy. Nic jsme ti nestrhli a e-mail se zatím nikam neodeslal.';
     });
   }
+
+
+  /* order summary */
+  var PL={mini:['Mini',1990,6,12],start:['Start',3490,15,20],growth:['Growth',6490,40,30],scale:['Scale',12990,100,60]};
+  function kc(n){return String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'\u00a0')+'\u00a0Kč'}
+  var sum=d.querySelector('.sum');
+  function fillSum(){var r=d.querySelector('[data-order] input[name=plan]:checked');if(!r||!sum)return;var q=PL[r.value];
+    sum.querySelector('[data-s-name]').textContent=q[0];sum.querySelector('[data-s-what]').textContent=q[2]+' reklam a '+q[3]+' postů';sum.querySelector('[data-s-price]').textContent=kc(q[1])}
+  all('[data-order] input[name=plan]').forEach(function(r){r.addEventListener("change",fillSum)});fillSum();
+
+  /* plan calculator */
+  var calc=d.querySelector('[data-calc]');
+  if(calc){
+    var rg=calc.querySelector('input[type=range]');
+    function updCalc(){var v=+rg.value,k=v<30?'mini':v<80?'start':v<250?'growth':'scale',q=PL[k];
+      calc.querySelector('[data-spend]').textContent=v===0?'Jen organika':v>=300?'300 000 Kč a víc':kc(v*1000);
+      calc.querySelector('[data-c-name]').textContent=q[0]+', '+kc(q[1])+' měsíčně';
+      calc.querySelector('[data-c-ads]').textContent=q[2]+' reklamních videí';
+      calc.querySelector('[data-c-posts]').textContent=q[3]+' organických postů';
+      calc.querySelector('[data-c-per]').textContent='Jedno video nebo post za '+Math.round(q[1]/(q[2]+q[3]))+' Kč';
+      var b=calc.querySelector('[data-c-btn]');b.textContent='Objednat '+q[0];b.setAttribute('data-plan',k)}
+    rg.addEventListener("input",updCalc);updCalc();
+  }
+
+  /* call me back */
+  var cf=d.querySelector('[data-call]');
+  if(cf){cf.addEventListener('submit',function(e){
+    e.preventDefault();var m=cf.querySelector('.up-msg'),b=cf.querySelector('button'),n=cf.name.value.trim(),ph=cf.phone.value.trim();
+    if(n.length<2){m.textContent='Doplň jméno.';cf.name.focus();return}
+    if(ph.replace(/\D/g,'').length<9){m.textContent='Doplň telefon, na který ti zavoláme.';cf.phone.focus();return}
+    b.disabled=true;b.textContent='Odesílám…';m.textContent='';
+    fetch('https://europe-west3-zaber-1ae55.cloudfunctions.net/callRequest',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:n,phone:ph,when:cf.when.value,website:cf.website.value})})
+      .then(function(r){if(!r.ok)throw 0;cf.reset();b.textContent='Odesláno';m.textContent='Máme to. Zavoláme ti do jednoho pracovního dne.'})
+      .catch(function(){b.disabled=false;b.textContent='Zavolejte mi';m.textContent='Nepodařilo se to odeslat. Zkus to prosím za chvíli znovu.'});
+  })}
+
+  /* mobile bar */
+  var mbar=d.querySelector('[data-bar]'),heroS=d.querySelector('.hero'),finS=d.querySelector('.final');
+  if(mbar&&'IntersectionObserver' in window){var mhv=true,mfv=false;
+    function mbs(){mbar.classList.toggle('on',!mhv&&!mfv)}
+    new IntersectionObserver(function(e){mhv=e[0].isIntersecting;mbs()}).observe(heroS.querySelector('.up'));
+    new IntersectionObserver(function(e){mfv=e[0].isIntersecting;mbs()}).observe(finS);}
 
   /* feature tabs */
   var feat=d.querySelector('[data-feat]');

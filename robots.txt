@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://davidsiwy.github.io/zaber/sitemap.xml
