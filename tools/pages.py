@@ -67,7 +67,7 @@ def page(slug, title, desc, h1, lead, body, faq, cta='trial'):
 {body}
 <section class="box">
 <h2>Vyzkoušejte to na svých záběrech</h2>
-<p>Nahrajte pár záběrů z telefonu a do 24 hodin máte první reklamu zdarma, se skóre a scénářem, co natočit příště. Reklo stříhá podle toho, co nám v kampaních za přes 300 milionů korun skutečně prodávalo.</p>
+<p>Nahrajte pár záběrů z telefonu a za pár minut máte první reklamu zdarma, se skóre a scénářem, co natočit příště. Reklo stříhá podle toho, co nám v kampaních za přes 300 milionů korun skutečně prodávalo.</p>
 <div class="cta">{cta_html}</div>
 </section>
 <section class="faq">
