@@ -22,6 +22,7 @@
 <link rel="icon" href="media/icon.svg?v=3" type="image/svg+xml">
 <link rel="apple-touch-icon" href="media/icon.png?v=3">
 <script>document.documentElement.className='js'</script>
+<script src="/t.js" defer></script>
 <style>
 @font-face{font-family:"Instrument Sans";font-style:normal;font-display:swap;font-weight:400 700;font-stretch:75% 100%;src:url(fonts/instrument-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
 @font-face{font-family:"Instrument Sans";font-style:normal;font-display:swap;font-weight:400 700;font-stretch:75% 100%;src:url(fonts/instrument-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
@@ -651,6 +652,7 @@ h2,.cap,.facts dt,.price,.score b,.sc-top b,.final h2,.d-tc{font-weight:500;lett
 .con figcaption span:last-child{display:block;margin-top:6px;color:var(--mute)}
 @media (max-width:820px){.con{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;margin-inline:calc(var(--pad)*-1);padding-inline:var(--pad)}.con figure{flex:0 0 72%;scroll-snap-align:start}}
 .stack-t{width:100%;border-collapse:collapse;margin:28px 0 10px;font-size:1rem}.stack-t th{text-align:left;font-weight:500;padding:12px 0;border-bottom:1px solid rgba(127,127,127,.25)}.stack-t td{text-align:right;padding:12px 0;border-bottom:1px solid rgba(127,127,127,.25);white-space:nowrap}.stack-sum th,.stack-sum td{text-decoration:line-through;opacity:.6}.stack-you th,.stack-you td{font-weight:700;font-size:1.15rem;border-bottom:0}
+.lm{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between;margin-top:48px;padding:26px 28px;background:var(--panel);border:1px solid var(--line);border-radius:20px}.lm h3{margin:0 0 6px;font-size:1.25rem}.lm p{margin:0;color:#cfcfcf;max-width:56ch}.who h3 a{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Reklo", "legalName": "STRACTLY s.r.o.", "url": "https://reklo.cz/", "logo": "https://reklo.cz/media/icon.png", "taxID": "08314641", "address": {"@type": "PostalAddress", "streetAddress": "Nad Hliníkem 1202/2", "postalCode": "150 00", "addressLocality": "Praha 5", "addressCountry": "CZ"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Reklo", "url": "https://reklo.cz/", "inLanguage": "cs"}</script>
@@ -1001,6 +1003,10 @@ h2,.cap,.facts dt,.price,.score b,.sc-top b,.final h2,.d-tc{font-weight:500;lett
         <div><h3>Je to odhad, ne slib</h3><p>Výsledek kampaně závisí i na nabídce, cílení a rozpočtu. Skóre vám řekne, kterým videem začít.</p></div>
       </div>
     </div>
+    <div class="lm">
+      <div><h3>Máte už reklamu, která nejede?</h3><p>Nahrajte ji a do pár minut uvidíte její skóre a tři konkrétní opravy, které jí nejvíc pomůžou prodávat. Zdarma a bez karty.</p></div>
+      <a class="btn" href="https://app.reklo.cz/hodnoceni">Ohodnotit reklamu zdarma</a>
+    </div>
   </div>
 </section>
 
@@ -1060,10 +1066,10 @@ h2,.cap,.facts dt,.price,.score b,.sc-top b,.final h2,.d-tc{font-weight:500;lett
     <h2>Reklamní videa pro restaurace, salony, e-shopy i řemeslníky</h2>
     <p class="sub">Pro každého, kdo má co ukázat a nemá čas to stříhat. Ke každému oboru tip, co natočit.</p>
     <div class="who">
-      <div><h3>Restaurace a kavárny</h3><p>Servírování jídla, příprava v kuchyni, plný sál večer. Reklamy na denní menu, akce a rezervace.</p></div>
-      <div><h3>Salony, wellness a kosmetika</h3><p>Proměna před a po, detail práce, prostor salonu. Reklamy na volné termíny a vouchery.</p></div>
-      <div><h3>E-shopy</h3><p>Rozbalení balíčku, produkt v ruce a při použití. Reklamy na konkrétní produkty a sezónní akce.</p></div>
-      <div><h3>Řemeslníci a služby</h3><p>Práce na zakázce, výsledek před a po, spokojený zákazník. Reklamy, které nosí poptávky.</p></div>
+      <div><h3><a href="/reklamni-videa-pro-restaurace/">Restaurace a kavárny</a></h3><p>Servírování jídla, příprava v kuchyni, plný sál večer. Reklamy na denní menu, akce a rezervace.</p></div>
+      <div><h3><a href="/reklamni-videa-pro-salony/">Salony, wellness a kosmetika</a></h3><p>Proměna před a po, detail práce, prostor salonu. Reklamy na volné termíny a vouchery.</p></div>
+      <div><h3><a href="/reklamni-videa-pro-e-shopy/">E-shopy</a></h3><p>Rozbalení balíčku, produkt v ruce a při použití. Reklamy na konkrétní produkty a sezónní akce.</p></div>
+      <div><h3><a href="/reklamni-videa-pro-remeslniky/">Řemeslníci a služby</a></h3><p>Práce na zakázce, výsledek před a po, spokojený zákazník. Reklamy, které nosí poptávky.</p></div>
       <div><h3>Hotely a penziony</h3><p>Pokoj, snídaně, okolí, příjezd hostů. Reklamy na víkendové pobyty a firemní akce.</p></div>
       <div><h3>Fitness a trenéři</h3><p>Trénink s klientem, cvik s komentářem, atmosféra lekce. Reklamy na první lekci a členství.</p></div>
     </div>
@@ -1236,7 +1242,7 @@ h2,.cap,.facts dt,.price,.score b,.sc-top b,.final h2,.d-tc{font-weight:500;lett
   <div class="wrap foot-in">
     <a class="logo" href="#top" aria-label="Reklo, zpět nahoru"><svg viewBox="0 0 3218 750" aria-hidden="true"><use href="#zlogo"/></svg></a>
     <span>Reklamy, které prodávají.</span>
-    <nav aria-label="Patička"><a href="#cenik">Ceník</a><a href="#hovor">Zavolejte nám</a><a href="podminky.html">Obchodní podmínky</a><a href="ochrana-udaju.html">Ochrana osobních údajů</a><a href="https://app.reklo.cz/">Přihlásit se do aplikace</a></nav>
+    <nav aria-label="Patička"><a href="#cenik">Ceník</a><a href="#hovor">Zavolejte nám</a><a href="podminky.html">Obchodní podmínky</a><a href="ochrana-udaju.html">Ochrana osobních údajů</a><a href="/jak-natocit-reklamu-na-mobil/">Jak natočit reklamu</a><a href="/kolik-stoji-reklamni-video/">Kolik stojí reklamní video</a><a href="/hodnoceni-reklamy-zdarma/">Hodnocení reklamy zdarma</a><a href="https://app.reklo.cz/">Přihlásit se do aplikace</a></nav>
     <p class="foot-co">Službu provozuje STRACTLY s.r.o., IČO 08314641, Nad Hliníkem 1202/2, 150 00 Praha 5, zapsaná u Městského soudu v Praze, oddíl C, vložka 316800. Nejsme plátci DPH.</p>
   </div>
 </footer>
@@ -1318,7 +1324,7 @@ h2,.cap,.facts dt,.price,.score b,.sc-top b,.final h2,.d-tc{font-weight:500;lett
     f.addEventListener('submit',function(e){
       e.preventDefault();
       if(!mail.value||!mail.checkValidity()){msg.textContent='Doplňte e-mail, kam vám videa pošleme.';mail.focus();return}
-      if(APP){location.href=APP+'/prihlaseni?email='+encodeURIComponent(mail.value);return}
+      if(APP){var go=APP+'/prihlaseni?email='+encodeURIComponent(mail.value);if(window.rkTrack)rkTrack('Lead',{content_name:'video zdarma'});setTimeout(function(){location.href=go},250);return}
       msg.textContent='Nahrávání spouštíme brzy. Vaše soubory ani e-mail se zatím nikam neodeslaly.';
     });
   });
@@ -1334,6 +1340,7 @@ h2,.cap,.facts dt,.price,.score b,.sc-top b,.final h2,.d-tc{font-weight:500;lett
       e.preventDefault();
       var r=ord.querySelector('input[name=plan]:checked');
       var u=APP+'/objednat?tarif='+(r?r.value:'start');
+      if(window.rkTrack)rkTrack('InitiateCheckout',{content_name:r?r.value:'start',currency:'CZK'});
       var w=window.open(u,'_blank');
       if(!w)location.href=u;
     });
@@ -1370,7 +1377,7 @@ h2,.cap,.facts dt,.price,.score b,.sc-top b,.final h2,.d-tc{font-weight:500;lett
     if(ph.replace(/\D/g,'').length<9){m.textContent='Doplňte telefon, na který vám zavoláme.';cf.phone.focus();return}
     b.disabled=true;b.textContent='Odesílám…';m.textContent='';
     fetch('https://europe-west3-zaber-1ae55.cloudfunctions.net/callRequest',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:n,phone:ph,when:cf.when.value,website:cf.website.value})})
-      .then(function(r){if(!r.ok)throw 0;cf.reset();b.textContent='Odesláno';m.textContent='Máme to. Zavoláme vám do jednoho pracovního dne.'})
+      .then(function(r){if(!r.ok)throw 0;if(window.rkTrack)rkTrack('Contact');cf.reset();b.textContent='Odesláno';m.textContent='Máme to. Zavoláme vám do jednoho pracovního dne.'})
       .catch(function(){b.disabled=false;b.textContent='Domluvit hovor';m.textContent='Nepodařilo se to odeslat. Zkuste to prosím za chvíli znovu.'});
   })}
 
