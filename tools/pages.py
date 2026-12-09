@@ -57,7 +57,7 @@ def page(slug, title, desc, h1, lead, body, faq, cta='trial'):
 <script type="application/ld+json">{json.dumps(crumbs, ensure_ascii=False)}</script>
 </head>
 <body>
-<header class="top"><div class="in"><a class="logo" href="/">reklo<i></i></a><a class="btn btn-s" href="{SITE}/#top">Video zdarma</a></div></header>
+<header class="top"><div class="in"><a class="logo" href="/">reklo<i></i></a><a class="login" href="https://app.reklo.cz/">Přihlásit</a><a class="btn btn-s" href="{SITE}/#top">Video zdarma</a></div></header>
 <main>
 <article class="in">
 <nav class="crumbs" aria-label="Drobečková navigace"><a href="/">Reklo</a> <span aria-hidden="true">/</span> <span>{html.escape(h1)}</span></nav>
