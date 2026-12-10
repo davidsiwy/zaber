@@ -24,7 +24,18 @@ VIDEOS = {
     'restaurace': ('g-euphemia.mp4', 'g-euphemia.jpg', 'Vista Resort: restaurace jen pro váš tým', 'Poptávky firemních večírků. Prodává soukromí.'),
     'novorocni': ('g-novorocni.mp4', 'g-novorocni.jpg', 'Vista Resort: novoroční večírky', 'Konkrétní příležitost a volné termíny v lednu.'),
     'nabor': ('g-nabor.mp4', 'g-nabor.jpg', 'Vista Resort: nábor ředitele hotelu', 'Náborová reklama, která mluví ke konkrétnímu člověku.'),
+    # English-captioned cuts for /en/ pages.
+    'en-couples': ('en-vista-couples.mp4', 'en-vista-couples.jpg', '', ''),
+    'en-me-time': ('en-vista-me-time.mp4', 'en-vista-me-time.jpg', '', ''),
+    'en-dinner': ('en-vista-dinner.mp4', 'en-vista-dinner.jpg', '', ''),
+    'en-sport': ('en-vista-sport.mp4', 'en-vista-sport.jpg', '', ''),
+    'en-value': ('en-vista-value.mp4', 'en-vista-value.jpg', '', ''),
 }
+# English pages show only English-captioned ads: each Czech key maps to its closest English cut.
+EN_SWAP = {'vouchery': 'en-value', 'vecirek': 'en-dinner', 'restaurace': 'en-dinner', 'novorocni': 'en-me-time', 'nabor': 'en-sport',
+           'tasker-auto': 'en-couples', 'tasker-recenze': 'en-me-time', 'tasker-detaily': 'en-sport',
+           'magu-julie': 'en-couples', 'magu-nikola': 'en-me-time', 'magu-tereza': 'en-value'}
+EN_ORDER = ['en-value', 'en-couples', 'en-dinner', 'en-me-time', 'en-sport']
 
 VIDEOS_EN = {
     'vouchery': ('Vista Resort: Christmas vouchers', 'A spa gift voucher ad. Calm opening, a person talking, the offer after the situation.'),
@@ -38,6 +49,11 @@ VIDEOS_EN = {
     'restaurace': ('Vista Resort: the restaurant just for your team', 'Company party leads. Sells privacy.'),
     'novorocni': ('Vista Resort: New Year parties', 'A specific occasion and open dates in January.'),
     'nabor': ('Vista Resort: hiring a hotel manager', 'A hiring ad that speaks to one specific person.'),
+    'en-couples': ('Vista Resort: a gift for two', 'A spa day and a night in the forest, sold through the person who gets it.'),
+    'en-me-time': ('Vista Resort: time for yourself', 'Aimed at one kind of person: someone who never takes a day off.'),
+    'en-dinner': ('Vista Resort: dinner in the forest', 'Restaurant gift voucher. Food close up, then the place.'),
+    'en-sport': ('Vista Resort: for the athlete', 'The same voucher pitched to people who play tennis and train.'),
+    'en-value': ('Vista Resort: one voucher, their choice', 'Shows everything the voucher covers in 14 seconds.'),
 }
 L = {
     'cs': dict(hub='navody', hubName='Návody', videos='Ukázky z našich kampaní', vidIntro='Skutečné reklamy firem naší skupiny, natočené telefonem. Pusťte si je se zvukem.',
@@ -46,7 +62,7 @@ L = {
                faq='Časté otázky', related='Mohlo by vás zajímat', updated='Reklo, aktualizováno', login='Přihlásit', free='Video zdarma', pricing='Ceník', terms='Obchodní podmínky', privacy='Ochrana osobních údajů',
                termsUrl='/podminky.html', privacyUrl='/ochrana-udaju.html', home='/', footer='Službu provozuje STRACTLY s.r.o., IČO 08314641, Nad Hliníkem 1202/2, 150 00 Praha 5.', crumbs='Drobečková navigace',
                locale='cs_CZ', switch=('/en/guides/', 'English', 'en'), q=''),
-    'en': dict(hub='en/guides', hubName='Guides', videos='Examples from our campaigns', vidIntro='Real ads from our own companies, filmed on a phone. Play them with sound.',
+    'en': dict(hub='en/guides', hubName='Guides', videos='Examples from our campaigns', vidIntro='Real ads for Vista Resort in Prague, one of our own companies, with English captions.',
                trial='Get a free video', score='Score an ad I already have', scoreOnly='Score my ad for free', scoreNote='Just an e-mail, no card.',
                boxH='Try it on your own footage', boxP='Upload a few clips from your phone and within minutes you get your first ad for free, with a score and a script for your next shoot. Reklo edits by what actually sold in our own campaigns, more than $13 million of ad spend.',
                faq='Frequently asked questions', related='You might also like', updated='Reklo, updated', login='Sign in', free='Free video', pricing='Pricing', terms='Terms of service', privacy='Privacy policy',
@@ -67,6 +83,13 @@ def video_block(keys, lang='cs'):
     if not keys:
         return '', []
     figs, ld = [], []
+    if lang == 'en':
+        out = []
+        for k in keys:
+            e = EN_SWAP.get(k, k)
+            if e in out: e = next(x for x in EN_ORDER if x not in out)
+            out.append(e)
+        keys = out
     for k in keys:
         mp4, jpg, name, desc = VIDEOS[k]
         if lang == 'en': name, desc = VIDEOS_EN[k]

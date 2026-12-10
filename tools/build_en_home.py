@@ -106,6 +106,36 @@ def ld(m):
     return '<script type="application/ld+json">' + json.dumps(j, ensure_ascii=False) + '</script>'
 s = re.sub(r'<script type="application/ld\+json">(.*?)</script>', ld, s, flags=re.S)
 
+# English homepage shows only English-captioned ads (cut from the Vista voucher shoot).
+EN_ADS = [('en-vista-value', 'Buy voucher', 'Gift voucher sales', 'One voucher, their choice'),
+          ('en-vista-couples', 'Buy voucher', 'Gift voucher sales', 'A gift for two'),
+          ('en-vista-dinner', 'Book a table', 'Restaurant vouchers', 'Dinner in the forest'),
+          ('en-vista-me-time', 'Buy voucher', 'Gift voucher sales', 'Time for yourself'),
+          ('en-vista-sport', 'Buy voucher', 'Gift voucher sales', 'For the athlete')]
+ARROW = '<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M5 2.5L9.5 7 5 11.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+must('<video src="/media/vouchery.mp4" poster="/media/g-vouchery.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Finished Christmas voucher ad for Vista Resort">',
+     '<video src="/media/en-vista-value.mp4" poster="/media/en-vista-value.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Finished gift voucher ad for Vista Resort">')
+def ph(f, cta, hidden=False):
+    return (f'<figure class="ph"{" aria-hidden=\"true\"" if hidden else ""}><div class="ph-scr"><video data-src="/media/{f}.mp4" poster="/media/{f}.jpg" muted loop playsinline preload="none"></video>'
+            f'<div class="ph-top"><span class="ph-av"></span><span><b>vistaresort</b><small>Sponsored</small></span></div><div class="ph-cta"><span>{cta}</span>{ARROW}</div></div></figure>')
+feed = ''.join(ph(f, c) for f, c, _, _ in EN_ADS) + ''.join(ph(f, c, True) for f, c, _, _ in EN_ADS)
+s, n = re.subn(r'(<div class="feed-track">).*?(</div></div>\n)', lambda m: m.group(1) + feed + m.group(2), s, count=1, flags=re.S); assert n
+must('All three came from the same footage of one company party.', 'All three came from the same footage of one gift voucher shoot.')
+con = [('en-vista-couples', 'Concept 1: experience', 'A gift for two', 'Sells a day at the spa and a night in the forest.'),
+       ('en-vista-value', 'Concept 2: choice', 'One voucher, their choice', 'Sells everything the voucher covers.'),
+       ('en-vista-me-time', 'Concept 3: one person', 'Time for yourself', 'Speaks to someone who never takes a day off.')]
+conh = ''.join(f'      <figure><div class="frame"><video data-src="/media/{f}.mp4" poster="/media/{f}.jpg" muted loop playsinline preload="none" aria-label="Ad: {b}"></video></div><figcaption><span class="con-k">{k}</span><b>{b}</b><span>{d}</span></figcaption></figure>\n' for f, k, b, d in con)
+s, n = re.subn(r'(<div class="con">\n)(?:\s*<figure>.*?</figure>\n){3}', lambda m: m.group(1) + conh, s, count=1, flags=re.S); assert n
+must('These are real ads running right now for our group: Vista Resort, the Tasker app and the Magu online store.',
+     'These are real ads we run for Vista Resort, our hotel and spa in Prague. The Tasker app and the Magu online store run on the same system.')
+gal = ''.join(f'    <figure><div class="frame"><video src="/media/{f}.mp4" poster="/media/{f}.jpg" muted loop playsinline preload="none" aria-label="Vista Resort ad: {t}"></video></div><figcaption>{g}<span>{t}</span></figcaption></figure>\n' for f, _, g, t in EN_ADS)
+s, n = re.subn(r'(<div class="gal" data-gallery[^>]*>\n)(?:\s*<figure>.*?</figure>\n)+', lambda m: m.group(1) + gal, s, count=1, flags=re.S); assert n
+
+for a, b in [('<img src="/media/g-nabor.jpg"', '<img src="/media/en-vista-sport.jpg"'), ('<img src="/media/g-vouchery.jpg"', '<img src="/media/en-vista-value.jpg"'),
+             ('<img src="/media/g-euphemia.jpg"', '<img src="/media/en-vista-dinner.jpg"')]:
+    must(a, b)
+s = s.replace('<img src="/media/g-vecirek.jpg"', '<img src="/media/en-vista-couples.jpg"')
+
 left = [x for x in re.findall(r'>([^<>]+)<', re.sub(r'(?is)<(script|style)\b.*?</\1>', '', s)) if re.search(r'[ěščřžýáíéůúňťď]', x)]
 print('untranslated nodes:', missing[:20], left[:10])
 open(os.path.join(ROOT, 'en', 'index.html'), 'w', encoding='utf-8').write(s)
