@@ -118,7 +118,20 @@ must('<video src="/media/vouchery.mp4" poster="/media/g-vouchery.jpg" muted loop
 def ph(f, cta, hidden=False):
     return (f'<figure class="ph"{" aria-hidden=\"true\"" if hidden else ""}><div class="ph-scr"><video data-src="/media/{f}.mp4" poster="/media/{f}.jpg" muted loop playsinline preload="none"></video>'
             f'<div class="ph-top"><span class="ph-av"></span><span><b>vistaresort</b><small>Sponsored</small></span></div><div class="ph-cta"><span>{cta}</span>{ARROW}</div></div></figure>')
-feed = ''.join(ph(f, c) for f, c, _, _ in EN_ADS) + ''.join(ph(f, c, True) for f, c, _, _ in EN_ADS)
+CZ_ADS = [('g-tasker-basic1', 'Install now', 'tasker.cz', 'Tasker app installs', 'Filmed on a phone in a car'),
+          ('g-magu-julie', 'Shop now', 'magu.co', 'Magu online store sales', 'Magu gets over 10,000 orders a month from ads'),
+          ('g-tasker-recenze', 'Install now', 'tasker.cz', 'Tasker app installs', 'Customer review, before and after'),
+          ('g-magu-nikola', 'Shop now', 'magu.co', 'Magu online store sales', 'An evening without alcohol'),
+          ('g-tasker-detaily', 'Install now', 'tasker.cz', 'Tasker app installs', '15 s of cleaning details'),
+          ('g-magu-tereza', 'Shop now', 'magu.co', 'Magu online store sales', 'Pre-Christmas campaign')]
+MIX = []
+for i in range(len(EN_ADS)):
+    MIX.append((EN_ADS[i][0], EN_ADS[i][1], 'vistaresort', EN_ADS[i][2], EN_ADS[i][3]))
+    if i < len(CZ_ADS): MIX.append(CZ_ADS[i])
+MIX += CZ_ADS[len(EN_ADS):]
+def ph2(f, cta, who, hidden=False):
+    return ph(f, cta, hidden).replace('<b>vistaresort</b>', f'<b>{who}</b>')
+feed = ''.join(ph2(f, c, w) for f, c, w, _, _ in MIX) + ''.join(ph2(f, c, w, True) for f, c, w, _, _ in MIX[:6])
 s, n = re.subn(r'(<div class="feed-track">).*?(</div></div>\n)', lambda m: m.group(1) + feed + m.group(2), s, count=1, flags=re.S); assert n
 must('All three came from the same footage of one company party.', 'All three came from the same footage of one gift voucher shoot.')
 con = [('en-vista-couples', 'Concept 1: experience', 'A gift for two', 'Sells a day at the spa and a night in the forest.'),
@@ -127,8 +140,8 @@ con = [('en-vista-couples', 'Concept 1: experience', 'A gift for two', 'Sells a 
 conh = ''.join(f'      <figure><div class="frame"><video data-src="/media/{f}.mp4" poster="/media/{f}.jpg" muted loop playsinline preload="none" aria-label="Ad: {b}"></video></div><figcaption><span class="con-k">{k}</span><b>{b}</b><span>{d}</span></figcaption></figure>\n' for f, k, b, d in con)
 s, n = re.subn(r'(<div class="con">\n)(?:\s*<figure>.*?</figure>\n){3}', lambda m: m.group(1) + conh, s, count=1, flags=re.S); assert n
 must('These are real ads running right now for our group: Vista Resort, the Tasker app and the Magu online store.',
-     'These are real ads we run for Vista Resort, our hotel and spa in Prague. The Tasker app and the Magu online store run on the same system.')
-gal = ''.join(f'    <figure><div class="frame"><video src="/media/{f}.mp4" poster="/media/{f}.jpg" muted loop playsinline preload="none" aria-label="Vista Resort ad: {t}"></video></div><figcaption>{g}<span>{t}</span></figcaption></figure>\n' for f, _, g, t in EN_ADS)
+     'These are real ads running right now for our group: Vista Resort, the Tasker app and the Magu online store.')
+gal = ''.join(f'    <figure><div class="frame"><video src="/media/{f}.mp4" poster="/media/{f}.jpg" muted loop playsinline preload="none" aria-label="{w} ad: {t}"></video></div><figcaption>{g}<span>{t}</span></figcaption></figure>\n' for f, _, w, g, t in MIX)
 s, n = re.subn(r'(<div class="gal" data-gallery[^>]*>\n)(?:\s*<figure>.*?</figure>\n)+', lambda m: m.group(1) + gal, s, count=1, flags=re.S); assert n
 
 for a, b in [('<img src="/media/g-nabor.jpg"', '<img src="/media/en-vista-sport.jpg"'), ('<img src="/media/g-vouchery.jpg"', '<img src="/media/en-vista-value.jpg"'),

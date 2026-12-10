@@ -32,9 +32,7 @@ VIDEOS = {
     'en-value': ('en-vista-value.mp4', 'en-vista-value.jpg', '', ''),
 }
 # English pages show only English-captioned ads: each Czech key maps to its closest English cut.
-EN_SWAP = {'vouchery': 'en-value', 'vecirek': 'en-dinner', 'restaurace': 'en-dinner', 'novorocni': 'en-me-time', 'nabor': 'en-sport',
-           'tasker-auto': 'en-couples', 'tasker-recenze': 'en-me-time', 'tasker-detaily': 'en-sport',
-           'magu-julie': 'en-couples', 'magu-nikola': 'en-me-time', 'magu-tereza': 'en-value'}
+EN_SWAP = {'vouchery': 'en-value', 'vecirek': 'en-dinner', 'restaurace': 'en-dinner', 'novorocni': 'en-me-time', 'nabor': 'en-sport'}
 EN_ORDER = ['en-value', 'en-couples', 'en-dinner', 'en-me-time', 'en-sport']
 
 VIDEOS_EN = {
@@ -62,7 +60,7 @@ L = {
                faq='Časté otázky', related='Mohlo by vás zajímat', updated='Reklo, aktualizováno', login='Přihlásit', free='Video zdarma', pricing='Ceník', terms='Obchodní podmínky', privacy='Ochrana osobních údajů',
                termsUrl='/podminky.html', privacyUrl='/ochrana-udaju.html', home='/', footer='Službu provozuje STRACTLY s.r.o., IČO 08314641, Nad Hliníkem 1202/2, 150 00 Praha 5.', crumbs='Drobečková navigace',
                locale='cs_CZ', switch=('/en/guides/', 'English', 'en'), q=''),
-    'en': dict(hub='en/guides', hubName='Guides', videos='Examples from our campaigns', vidIntro='Real ads for Vista Resort in Prague, one of our own companies, with English captions.',
+    'en': dict(hub='en/guides', hubName='Guides', videos='Examples from our campaigns', vidIntro='Real ads from our own companies: Vista Resort, the Tasker app and the Magu online store.',
                trial='Get a free video', score='Score an ad I already have', scoreOnly='Score my ad for free', scoreNote='Just an e-mail, no card.',
                boxH='Try it on your own footage', boxP='Upload a few clips from your phone and within minutes you get your first ad for free, with a score and a script for your next shoot. Reklo edits by what actually sold in our own campaigns, more than $13 million of ad spend.',
                faq='Frequently asked questions', related='You might also like', updated='Reklo, updated', login='Sign in', free='Free video', pricing='Pricing', terms='Terms of service', privacy='Privacy policy',
