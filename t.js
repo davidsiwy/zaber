@@ -1,8 +1,9 @@
 /* Měření webu Reklo: GA4 a Meta Pixel, spustí se až po souhlasu s cookies. */
 (function () {
-  var GA_ID = '';     // G-XXXXXXX
+  var GA_ID = 'G-WHVMFFFCEC';
+  var CLARITY_ID = ''; // Microsoft Clarity
   var PIXEL_ID = '';  // 15místné číslo pixelu
-  if (!GA_ID && !PIXEL_ID) { window.rkTrack = function () {}; return; }
+  if (!GA_ID && !PIXEL_ID && !CLARITY_ID) { window.rkTrack = function () {}; return; }
 
   var KEY = 'reklo-consent';
   var store = { get: function () { try { return localStorage.getItem(KEY); } catch (e) { return null; } },
@@ -17,6 +18,10 @@
       window.dataLayer = window.dataLayer || [];
       window.gtag = function () { dataLayer.push(arguments); };
       gtag('js', new Date()); gtag('config', GA_ID, { anonymize_ip: true });
+    }
+    if (CLARITY_ID) {
+      (function (c, l, a, r, i, t, y) { c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
+        t = l.createElement(r); t.async = 1; t.src = 'https://www.clarity.ms/tag/' + i; y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y); })(window, document, 'clarity', 'script', CLARITY_ID);
     }
     if (PIXEL_ID) {
       !function (f, b, e, v, n, t, s) { if (f.fbq) return; n = f.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); };
@@ -46,8 +51,12 @@
   var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
   var bar = document.createElement('div');
   bar.className = 'ck-bar'; bar.setAttribute('role', 'dialog'); bar.setAttribute('aria-label', 'Souhlas s cookies');
-  bar.innerHTML = '<p>Používáme cookies na měření návštěvnosti a reklam. Bez vašeho souhlasu je nespustíme. <a href="/ochrana-udaju.html">Víc o ochraně údajů</a></p>' +
-    '<div class="ck-row"><button type="button" class="ck-yes">Povolit</button><button type="button" class="ck-no">Jen nezbytné</button></div>';
+  var en = /^en/.test(document.documentElement.lang || '');
+  bar.innerHTML = en
+    ? '<p>We use cookies to measure visits and ads. We only turn them on with your consent. <a href="/ochrana-udaju.html">Privacy</a></p>' +
+      '<div class="ck-row"><button type="button" class="ck-yes">Allow</button><button type="button" class="ck-no">Essential only</button></div>'
+    : '<p>Používáme cookies na měření návštěvnosti a reklam. Bez vašeho souhlasu je nespustíme. <a href="/ochrana-udaju.html">Víc o ochraně údajů</a></p>' +
+      '<div class="ck-row"><button type="button" class="ck-yes">Povolit</button><button type="button" class="ck-no">Jen nezbytné</button></div>';
   function done(v) { store.set(v); bar.remove(); if (v === 'yes') load(); }
   bar.querySelector('.ck-yes').onclick = function () { done('yes'); };
   bar.querySelector('.ck-no').onclick = function () { done('no'); };
