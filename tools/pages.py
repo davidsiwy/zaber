@@ -150,7 +150,7 @@ def page(slug, title, desc, h1, lead, body, faq, videos=(), cta='trial', kind='n
 <link rel="preload" href="/fonts/instrument-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="/media/icon.svg?v=3" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/media/icon.png?v=3">
-<script src="/t.js" defer></script>
+<script src="/t.js?v=2" defer></script>
 <style>{CSS}</style>
 {''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in lds)}
 </head>
