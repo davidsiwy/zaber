@@ -1,7 +1,7 @@
 /* Měření webu Reklo: GA4 a Meta Pixel, spustí se až po souhlasu s cookies. */
 (function () {
   var GA_ID = 'G-WHVMFFFCEC';
-  var CLARITY_ID = ''; // Microsoft Clarity
+  var CLARITY_ID = 'zr490unx04'; // Microsoft Clarity
   var PIXEL_ID = '';  // 15místné číslo pixelu
   if (!GA_ID && !PIXEL_ID && !CLARITY_ID) { window.rkTrack = function () {}; return; }
 
