@@ -1,0 +1,32 @@
+name: Zveřejnit naplánované stránky
+
+on:
+  schedule:
+    - cron: '17 5 * * *'   # každý den v 6:17 (zimní čas), 7:17 (letní čas)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Postavit stránky podle dnešního data
+        run: python3 tools/build.py
+      - name: Zveřejnit, pokud přibylo něco nového
+        run: |
+          git config user.name "Reklo publisher"
+          git config user.email "info@reklo.cz"
+          git add -A
+          if git diff --cached --quiet; then echo "Dnes nic nového."; exit 0; fi
+          git commit -m "Nové stránky $(date +%Y-%m-%d)"
+          git push
+          # Make sure GitHub Pages rebuilds from the new commit.
+          curl -s -X POST -H "Authorization: Bearer ${{ github.token }}" -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/${{ github.repository }}/pages/builds" || true

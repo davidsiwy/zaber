@@ -7,7 +7,7 @@ SITE = 'https://reklo.cz'
 APP = 'https://app.reklo.cz'
 import datetime as _dt
 TODAY_FIXED = '2026-12-10'          # date of the launch content
-NOW = _dt.datetime.now(_dt.timezone(_dt.timedelta(hours=1))).date().isoformat()  # build date, Prague (winter time is enough for a daily job)
+NOW = os.environ.get('REKLO_DATE') or _dt.datetime.now(_dt.timezone(_dt.timedelta(hours=1))).date().isoformat()  # build date, Prague (winter time is enough for a daily job)
 TODAY = TODAY_FIXED
 CSS = open(os.path.join(ROOT, 'tools', 'page.css')).read()
 
