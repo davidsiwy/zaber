@@ -3,30 +3,44 @@ name: Zveřejnit naplánované stránky
 on:
   schedule:
     - cron: '17 5 * * *'   # každý den v 6:17 (zimní čas), 7:17 (letní čas)
+  push:                    # po ruční úpravě webu hned přepočítá bezpečnostní politiku (tools/csp.py)
+    branches: [main]
+    paths: ['**.html', 'tools/**']
   workflow_dispatch:
 
-permissions:
-  contents: write
-  pages: write
+# Výchozí stav: job nemá žádná práva. Co potřebuje, má vypsané u sebe.
+permissions: {}
+
+# Vždy jen jeden běh najednou, další počká.
+concurrency:
+  group: publish
+  cancel-in-progress: false
 
 jobs:
   publish:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write   # commit nových stránek
+      pages: write      # vyžádání nového sestavení GitHub Pages
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
+      # Akce je připnutá na konkrétní commit, ne na značku, kterou jde přepsat.
+      # Aktualizace: git ls-remote --tags https://github.com/actions/checkout a sem dát SHA nové verze.
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262   # v4.4.0
       - name: Postavit stránky podle dnešního data
         run: python3 tools/build.py
       - name: Zveřejnit, pokud přibylo něco nového
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
         run: |
           git config user.name "Reklo publisher"
           git config user.email "info@reklo.cz"
           git add -A
           if git diff --cached --quiet; then echo "Dnes nic nového."; exit 0; fi
           git commit -m "Nové stránky $(date +%Y-%m-%d)"
-          git push
+          git pull --rebase origin main
+          git push origin HEAD:main
           # Make sure GitHub Pages rebuilds from the new commit.
-          curl -s -X POST -H "Authorization: Bearer ${{ github.token }}" -H "Accept: application/vnd.github+json" \
-            "https://api.github.com/repos/${{ github.repository }}/pages/builds" || true
+          curl -s -X POST -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/$REPO/pages/builds" || true
