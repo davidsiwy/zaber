@@ -5,3 +5,5 @@ import pages
 import content_obory, content_navody, content_data, content_en, plan_cs, plan_en  # noqa: F401
 for u in pages.finish():
     print(u)
+import csp  # bezpečnostní politika do všech stránek, viz tools/csp.py
+print('CSP:', len(csp.run()), 'stránek upraveno')
