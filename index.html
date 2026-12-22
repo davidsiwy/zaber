@@ -363,14 +363,15 @@ mark{background:none;color:var(--copper-text);padding:0}
 
 .four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(56px,7vw,88px);border-top:1px solid var(--line)}
 .four div{padding:24px 26px 0;border-left:1px solid var(--line)}
-.four div:first-child{padding-left:0;border-left:0}
+.four{row-gap:36px}
+.four div:nth-child(4n+1){padding-left:0;border-left:0}
 .four h3{font-size:1.125rem}
 .four p{margin-top:8px;color:var(--mute);font-size:1rem;line-height:1.45}
 @media (max-width:900px){
   .four{grid-template-columns:repeat(2,minmax(0,1fr));border-top:0}
-  .four div,.four div:first-child{padding:20px 20px 20px 0;border-left:0;border-top:1px solid var(--line)}
+  .four{row-gap:0}.four div,.four div:nth-child(n){padding:20px 20px 20px 0;border-left:0;border-top:1px solid var(--line)}
 }
-@media (max-width:520px){.four{grid-template-columns:minmax(0,1fr)}.four div,.four div:first-child{padding-right:0}}
+@media (max-width:520px){.four{grid-template-columns:minmax(0,1fr)}.four div,.four div:nth-child(n){padding-right:0}}
 
 /* comparison */
 .cmp{width:100%;margin-top:40px;border-collapse:collapse;text-align:left}
@@ -1042,6 +1043,8 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});})();
 
     <div class="four">
       <div><h3>Jen z vašich záběrů</h3><p>Nic se negeneruje z ničeho. Žádné vymyšlené postavy, pořád je to vaše firma a vaši lidé.</p></div>
+      <div><h3>Stačí jen váš hlas</h3><p>Nechcete na kameru? Reklo vám napíše pár vět, přečtete je do telefonu a obraz k nim vybere samo.</p></div>
+      <div><h3>Světlo a barvy sladí</h3><p>Záběry z různých telefonů vyrovná, ať vypadají jako z jednoho natáčení. Že má být obraz teplejší, řeknete jednou větou.</p></div>
       <div><h3>Každé video jiný koncept</h3><p>Z jednoho materiálu dostanete různé nápady, ne deset verzí téhož.</p></div>
       <div><h3>Každý týden samo</h3><p>Vyberete den a co má vzniknout. Reklo z nových záběrů udělá videa na celý týden a ozve se, až na vás čekají.</p></div>
       <div><h3>Schválení bez účtu</h3><p>Šéfovi nebo klientovi pošlete odkaz. Video jen schválí nebo k němu napíše poznámku a vy ji jedním klepnutím necháte zapracovat.</p></div>

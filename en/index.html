@@ -363,14 +363,15 @@ mark{background:none;color:var(--copper-text);padding:0}
 
 .four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(56px,7vw,88px);border-top:1px solid var(--line)}
 .four div{padding:24px 26px 0;border-left:1px solid var(--line)}
-.four div:first-child{padding-left:0;border-left:0}
+.four{row-gap:36px}
+.four div:nth-child(4n+1){padding-left:0;border-left:0}
 .four h3{font-size:1.125rem}
 .four p{margin-top:8px;color:var(--mute);font-size:1rem;line-height:1.45}
 @media (max-width:900px){
   .four{grid-template-columns:repeat(2,minmax(0,1fr));border-top:0}
-  .four div,.four div:first-child{padding:20px 20px 20px 0;border-left:0;border-top:1px solid var(--line)}
+  .four{row-gap:0}.four div,.four div:nth-child(n){padding:20px 20px 20px 0;border-left:0;border-top:1px solid var(--line)}
 }
-@media (max-width:520px){.four{grid-template-columns:minmax(0,1fr)}.four div,.four div:first-child{padding-right:0}}
+@media (max-width:520px){.four{grid-template-columns:minmax(0,1fr)}.four div,.four div:nth-child(n){padding-right:0}}
 
 /* comparison */
 .cmp{width:100%;margin-top:40px;border-collapse:collapse;text-align:left}
@@ -1042,6 +1043,8 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});})();
 
     <div class="four">
       <div><h3>Only your footage</h3><p>Nothing is generated from thin air. No fake people, it is always your business and your team.</p></div>
+      <div><h3>Your voice is enough</h3><p>Camera shy? Reklo writes a few sentences, you read them into your phone and it picks the pictures.</p></div>
+      <div><h3>Matched light and colour</h3><p>Clips from different phones are balanced to look like one shoot. Want it warmer? Say so in one sentence.</p></div>
       <div><h3>A different concept every time</h3><p>One shoot gives you different ideas, not ten versions of the same one.</p></div>
       <div><h3>Every week by itself</h3><p>Choose a day and what to make. Reklo turns new clips into videos for the whole week and tells you when they are waiting.</p></div>
       <div><h3>Approval without an account</h3><p>Send your boss or client a link. They approve the video or leave a note, and you have it worked in with one tap.</p></div>
