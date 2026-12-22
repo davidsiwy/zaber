@@ -21,11 +21,11 @@ def section(l):
     D, t, p = DATA[l], W[l], 'en-' if l == 'en' else ''
     own = D.get('soubory', {})
     pics = ''.join(f'<li><img src="media/z-webu/{own.get(str(i+1), f"z{i+1}")}.jpg" alt="" loading="lazy" width="160" height="160">{f"<b>{x}</b>" if x else ""}</li>' for i, x in enumerate(D['zdroje']))
-    slides = ''.join(f'<img src="media/z-webu/{p}k{i+1}.jpg" alt="{A(a)}" width="720" height="900"{"" if i == 0 else chr(32) + "loading=" + chr(34) + "lazy" + chr(34)}>' for i, a in enumerate(D['karusel']['texty']))
+    slides = ''.join(f'<img src="media/z-webu/{p}k{i+1}.jpg" alt="{A(a)}" width="720" height="900" loading="lazy">' for i, a in enumerate(D['karusel']['texty']))
     def vid(k):
         v = D[k]
         return f'''        <figure class="zw-vid">
-          <div class="frame"><video data-src="media/z-webu/{p}{k}.mp4" poster="media/z-webu/{p}{k}.jpg" muted loop playsinline preload="none" aria-label="{A(v['popis'])}"></video></div>
+          <div class="frame"><video data-src="media/z-webu/{p}{k}.mp4" data-poster="media/z-webu/{p}{k}.jpg" muted loop playsinline preload="none" aria-label="{A(v['popis'])}"></video></div>
           <figcaption><span>{v['druh']}<br><small>{v['nazev']}</small></span><b>{v['skore']}<small>/100</small></b></figcaption>
         </figure>
 '''

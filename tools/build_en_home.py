@@ -119,7 +119,7 @@ ARROW = '<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><pat
 must('<video src="/media/vouchery.mp4" poster="/media/g-vouchery.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Finished Christmas voucher ad for Vista Resort">',
      '<video src="/media/en-vista-value.mp4" poster="/media/en-vista-value.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Finished gift voucher ad for Vista Resort">')
 def ph(f, cta, hidden=False):
-    return (f'<figure class="ph"{" aria-hidden=\"true\"" if hidden else ""}><div class="ph-scr"><video data-src="/media/{f}.mp4" poster="/media/{f}.jpg" muted loop playsinline preload="none"></video>'
+    return (f'<figure class="ph"{" aria-hidden=\"true\"" if hidden else ""}><div class="ph-scr"><video data-src="/media/{f}.mp4" data-poster="/media/{f}.jpg" muted loop playsinline preload="none"></video>'
             f'<div class="ph-top"><span class="ph-av"></span><span><b>vistaresort</b><small>Sponsored</small></span></div><div class="ph-cta"><span>{cta}</span>{ARROW}</div></div></figure>')
 CZ_ADS = [('g-tasker-basic1', 'Install now', 'tasker.cz', 'Tasker app installs', 'Filmed on a phone in a car'),
           ('g-magu-julie', 'Shop now', 'magu.co', 'Magu online store sales', 'Magu gets over 10,000 orders a month from ads'),
@@ -140,11 +140,11 @@ must('All three came from the same footage of one company party.', 'All three ca
 con = [('en-vista-couples', 'Concept 1: experience', 'A gift for two', 'Sells a day at the spa and a night in the forest.'),
        ('en-vista-value', 'Concept 2: choice', 'One voucher, their choice', 'Sells everything the voucher covers.'),
        ('en-vista-me-time', 'Concept 3: one person', 'Time for yourself', 'Speaks to someone who never takes a day off.')]
-conh = ''.join(f'      <figure><div class="frame"><video data-src="/media/{f}.mp4" poster="/media/{f}.jpg" muted loop playsinline preload="none" aria-label="Ad: {b}"></video></div><figcaption><span class="con-k">{k}</span><b>{b}</b><span>{d}</span></figcaption></figure>\n' for f, k, b, d in con)
+conh = ''.join(f'      <figure><div class="frame"><video data-src="/media/{f}.mp4" data-poster="/media/{f}.jpg" muted loop playsinline preload="none" aria-label="Ad: {b}"></video></div><figcaption><span class="con-k">{k}</span><b>{b}</b><span>{d}</span></figcaption></figure>\n' for f, k, b, d in con)
 s, n = re.subn(r'(<div class="con">\n)(?:\s*<figure>.*?</figure>\n){3}', lambda m: m.group(1) + conh, s, count=1, flags=re.S); assert n
 must('These are real ads running right now for our group: Vista Resort, the Tasker app and the Magu online store.',
      'These are real ads running right now for our group: Vista Resort, the Tasker app and the Magu online store.')
-gal = ''.join(f'    <figure><div class="frame"><video src="/media/{f}.mp4" poster="/media/{f}.jpg" muted loop playsinline preload="none" aria-label="{w} ad: {t}"></video></div><figcaption>{g}<span>{t}</span></figcaption></figure>\n' for f, _, w, g, t in MIX)
+gal = ''.join(f'    <figure><div class="frame"><video src="/media/{f}.mp4" data-poster="/media/{f}.jpg" muted loop playsinline preload="none" aria-label="{w} ad: {t}"></video></div><figcaption>{g}<span>{t}</span></figcaption></figure>\n' for f, _, w, g, t in MIX)
 s, n = re.subn(r'(<div class="gal" data-gallery[^>]*>\n)(?:\s*<figure>.*?</figure>\n)+', lambda m: m.group(1) + gal, s, count=1, flags=re.S); assert n
 
 for a, b in [('<img src="/media/g-nabor.jpg"', '<img src="/media/en-vista-sport.jpg"'), ('<img src="/media/g-vouchery.jpg"', '<img src="/media/en-vista-value.jpg"'),
