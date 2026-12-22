@@ -1,0 +1,99 @@
+{
+ "nadpis": "Tohle vzniklo jen z adresy webu",
+ "uvod": "Napsali jsme www.vistaresort.cz a nic dalšího. Reklo si přečetlo, co resort prodává, vybralo z jeho stránek fotky a videa a udělalo z nich reklamy, reely a karusely. Tady jsou tři z nich. Každá sada trvala necelých pět minut a ručně jsme na nich nezměnili nic.",
+ "zdroje": [
+  "0:16",
+  "0:29",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "zdrojeText": "Dvě videa a šest fotek ze stránek resortu. Loga, jídlo a pokoje vynechalo, protože k téhle nabídce nepatří.",
+ "zadani": "„Prodáváme čtyřhodinový vstup do našeho wellness v lese, osm minut od centra Prahy. Čeká vás biotop, 3 sauny, pára a jacuzzi a standardně pouštíme nejvýš 13 lidí.“",
+ "reklama": {
+  "druh": "Reklama",
+  "nazev": "Ruce bez telefonu",
+  "popis": "Reklama Ruce bez telefonu, kterou Reklo udělalo z adresy webu",
+  "skore": 55,
+  "dily": [
+   [
+    "Příběh se zvratem",
+    52
+   ],
+   [
+    "Mluvící člověk",
+    28
+   ],
+   [
+    "Začátek v první vteřině",
+    68
+   ],
+   [
+    "Tempo",
+    70
+   ],
+   [
+    "Kdy zazní nabídka",
+    72
+   ],
+   [
+    "Množství textu",
+    40
+   ]
+  ],
+  "karta": [
+   [
+    true,
+    "První vteřina zastaví"
+   ],
+   [
+    true,
+    "Nabídka je jasná"
+   ],
+   [
+    false,
+    "Nikdo v ní nemluví"
+   ]
+  ],
+  "proc": "Video začíná detailem rukou a větou o telefonu, ve které se pozná skoro každý, a pak rychle ukáže, co ho u vás čeká a kolik zaplatí. Nejvíc by mu pomohlo dotočit na telefon člověka v županu, který telefon odloží a vlastními slovy řekne, jak se po čtyřech hodinách u vás cítí.",
+  "poznamka": "Skutečné hodnocení reklamy, která vznikla jen z webu. Když jsme pro stejný resort přidali jeden záběr, kde někdo mluví, dostala reklama 72."
+ },
+ "reel": {
+  "druh": "Reel",
+  "nazev": "Kde máme kečup",
+  "popis": "Reel Kde máme kečup, který Reklo udělalo z adresy webu",
+  "skore": 69
+ },
+ "karusel": {
+  "druh": "Karusel, 7 obrázků",
+  "nazev": "Středa místo soboty",
+  "skore": 79,
+  "texty": [
+   "Stejný les je ve středu o 450 Kč levnější",
+   "Jenže ve středu se pracuje",
+   "Celý den volna ale nepotřebujete",
+   "Do půldne se vejde i nicnedělání",
+   "Vezměte někoho, ušetříte dohromady 900 Kč",
+   "Tomu někomu pošlete tuhle zprávu",
+   "Stejný les. Která středa bude vaše?"
+  ]
+ },
+ "pohled": [
+  [
+   "Zastavil by se u karuselu?",
+   "„Ano, věta ‚Stejný les je ve středu o 450 Kč levnější‘ je zvláštní a konkrétní, takže chci vědět, o co jde, i když fotka sama je spíš běžná hezká fotka resortu.“"
+  ],
+  [
+   "Čemu v něm nerozuměl?",
+   "„‚Rozdíl zaplatíte volnem‘ jsem musel číst dvakrát, než mi došlo, že si mám kvůli slevě vzít dovolenou.“"
+  ],
+  [
+   "Komu by poslal reel?",
+   "„Poslal bych to partnerce nebo kamarádce s malými dětmi, protože zprávy ‚Kde máme větší hadr?‘ a ‚Jsme u babičky‘ zná asi každá máma, která na chvíli odjela.“"
+  ]
+ ],
+ "dovetek": "Video i karusel zdarma, bez karty."
+}

@@ -33,7 +33,7 @@ page(
 <p>Pokud nemáte čas stříhat, Reklo z vašich záběrů udělá několik konceptů naráz, každý ohodnotí a k tomu napíše scénář, co natočit příště. Víc v návodu {link('jak-udelat-reklamu-na-facebooku', 'jak udělat reklamu na Facebooku')}.</p>''',
     [('Kolik stojí reklamní video pro restauraci?', 'Se střihačem obvykle od 1 500 Kč za krátké video, s agenturou a natáčením desítky tisíc. ' + PLANS),
      ('Musím mít profesionální kameru?', 'Ne. Stačí telefon. Reklamy natočené telefonem v přirozeném světle v našich kampaních fungovaly lépe než vyleštěná produkce.'),
-     ('Jak dlouhá má být reklama pro restauraci?', 'Mezi 12 a 25 vteřinami. Organický post na Instagram nebo TikTok kratší, 7 až 15 vteřin.'),
+     ('Jak dlouhá má být reklama pro restauraci?', 'Mezi 12 a 25 vteřinami. Reels nebo TikTok na profil může mít i minutu, když ukazuje celý postup a někdo k němu mluví.'),
      ('Kolik dát do reklamy restaurace?', 'Pro místní restauraci stačí na začátek pár set korun denně na týden a pak nechat běžet jen tu verzi, která nosí rezervace.')],
     videos=['restaurace', 'vecirek', 'vouchery'], kind='obor', label='Restaurace a kavárny')
 
@@ -202,5 +202,5 @@ page(
 <!--videa-->''',
     [('Kolik stojí reklamní video pro pekárnu?', 'U střihače obvykle od 1 500 Kč za video. ' + PLANS),
      ('Kdy natáčet?', 'Ráno při pečení. Světlo z pece a pára jsou nejlepší záběry dne.'),
-     ('Jak dlouhé video udělat?', 'Reklamu 12 až 25 vteřin, organický post na Instagram nebo TikTok 7 až 15 vteřin.')],
+     ('Jak dlouhé video udělat?', 'Reklamu 12 až 25 vteřin. Reels nebo TikTok na profil může mít i minutu, když ukazuje celý postup a někdo k němu mluví.')],
     videos=['magu-tereza', 'restaurace'], kind='obor', label='Pekárny a cukrárny')

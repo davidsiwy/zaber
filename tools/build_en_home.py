@@ -3,6 +3,7 @@ import os, re, sys, json
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 from home_en import T, A
+import z_webu
 
 s = open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read()
 s = re.sub(r'\n<link rel="alternate" hreflang=[^>]*>', '', s)
@@ -22,6 +23,9 @@ blocks = []
 def keep(m):
     blocks.append(m.group(0)); return f'\x00{len(blocks)-1}\x00'
 s = re.sub(r'(?is)<(script|style)\b.*?</\1>', keep, s)
+
+# What was made from a website address has its own English pieces, not a translation.
+s = z_webu.apply(s, 'en', lambda b: (blocks.append(b), f'\x00{len(blocks) - 1}\x00')[1])
 
 missing = []
 def node(m):

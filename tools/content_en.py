@@ -1,4 +1,4 @@
-from pages import page, ul, ol, RULES_EN as RULES
+from pages import page, ul, ol, RULES_EN as RULES, REEL_RULES_EN as REEL_RULES
 
 E = dict(lang='en')
 PLANS = 'Plans start at $89 a month and your first video is free, no card needed.'
@@ -36,7 +36,7 @@ page('video-ads-for-restaurants',
 <p>One video running for a month is a gamble. Facebook and Instagram reward ads that differ from each other. For company parties at Vista Resort we ran three videos from the same shoot: one sold the experience in the forest, one the privacy of the whole restaurant, one the open dates in January. Within days it was clear which brought leads, and the budget went there. Next step: {link('how-to-make-a-facebook-ad', 'how to make a Facebook ad')}.</p>''',
      [('How much does a restaurant video ad cost?', 'A freelance editor typically charges from $70 for a short video, an agency with filming thousands. ' + PLANS),
       ('Do I need a professional camera?', 'No. A phone is enough. In our campaigns ads filmed on a phone in natural light did better than polished production.'),
-      ('How long should a restaurant ad be?', 'Between 12 and 25 seconds. Organic posts shorter, 7 to 15 seconds.')],
+      ('How long should a restaurant ad be?', 'Between 12 and 25 seconds. A Reel or TikTok on your profile can run up to a minute if it shows a whole process and somebody talks through it.')],
      videos=['restaurace', 'vecirek', 'vouchery'], kind='obor', label='Restaurants and cafes', alt='reklamni-videa-pro-restaurace', **E)
 
 page('video-ads-for-salons',
@@ -190,28 +190,38 @@ page('instagram-ads',
 <p>Ads work better when the profile is alive. Someone who clicks often checks the profile, and if the last post is from last year, they leave. A few Reels a week is enough. See {link('how-to-make-reels-for-business', 'how to make Reels for your business')}.</p>''',
      [('How much do Instagram ads cost?', 'You set the budget yourself. Cost per customer depends mostly on the quality of the video.'),
       ('What video format should I use?', 'Vertical 9:16 for Reels and Stories and 4:5 for the feed.'),
-      ('How long should an Instagram ad be?', '12 to 25 seconds in our data, organic Reels 7 to 15 seconds.')],
+      ('How long should an Instagram ad be?', '12 to 25 seconds in our data. A Reel on your profile can be longer as long as something keeps changing in it.')],
      videos=['magu-nikola', 'tasker-recenze', 'vecirek'], label='Instagram ads', alt='reklama-na-instagramu', **E)
 
 page('how-to-make-reels-for-business',
-     'How to make Reels for your business: script, shots and length | Reklo',
-     'How to film Instagram Reels for a business on your phone. What to film, how to open, how long a Reel should be and how to turn one shoot into a month of content.',
+     'How to make Reels for your business: what the ones that took off have in common | Reklo',
+     'How to film Reels for a business on your phone. We compared videos of small companies that got about a hundred times more views than their others. What is in them, how they start and how long they are.',
      'How to make Reels for your business',
-     'Reels are the fastest way to show your business to people who do not know you yet. No trending dances or expensive gear needed. You need a phone, ten minutes and to know what to film.',
-     f'''<h2>Five Reels that work for almost any business</h2>
-{ol(['<b>How it is made.</b> Production, preparation, work on a job. People love seeing behind the scenes.', '<b>Before and after.</b> The result rewards watching to the end.', '<b>One tip.</b> One useful piece of advice from your field in fifteen seconds.', '<b>Someone from the team.</b> Who works with you and what they do.', '<b>A customer.</b> A short reaction or line from a happy customer, with consent.'])}
-<h2>A simple 15-second script</h2>
-{ol(['0 to 1 s: a detail in motion, quiet.', '1 to 4 s: a person says what the video is about in one sentence.', '4 to 12 s: show it in practice.', '12 to 15 s: one line on what to do or remember.'])}
-<h2>Rules from our campaigns</h2>
-{RULES}
+     'A Reel is not a short ad. An ad has to sell, a Reel has to be watched to the end by a stranger and sent to somebody. We looked at how videos of small companies that took off differ from the ones nobody saw.',
+     f'''<h2>How we found out</h2>
+<p>We took profiles of small companies: a hairdresser, a car service, a cleaning company, heating engineers, bakeries, a restaurant. Every video was compared only with other videos of the same profile, so the number of followers did not matter. We left out paid reach, news and famous faces. What remained were videos with many times more views than the company usually gets, mostly fifty to three hundred times.</p>
+<h2>What the videos that took off have in common</h2>
+{REEL_RULES}
+<table><thead><tr><th>What is in it</th><th>Took off (11 videos)</th><th>Ordinary (8 videos)</th></tr></thead><tbody>
+<tr><td>Tension or a problem in the first second</td><td>9</td><td>0</td></tr>
+<tr><td>Something changes until the result at the end</td><td>9</td><td>1 to 2</td></tr>
+<tr><td>Somebody tells it</td><td>9</td><td>3</td></tr>
+<tr><td>It is for one kind of person</td><td>7</td><td>1</td></tr>
+<tr><td>It sells or ends with a logo</td><td>1</td><td>5</td></tr>
+</tbody></table>
+<p class="note">This is a small sample, taken apart by hand. Treat it as a direction, not a law. Almost every video had a title at the start, so the title alone did not decide.</p>
+<h2>What to write in the caption</h2>
+<p>For captions we had more numbers: 458 videos from eight profiles. Videos whose caption offered the company (price, "order now", address) got on average half the views of the other videos on the same profile. Videos with a question in the caption were twice as likely to be among the most watched. So ask your viewers something. People find your address and link on your profile.</p>
+<h2>A simple 40-second script</h2>
+{ol(['0 to 2 s: show the problem and say who the video is for.', '2 to 8 s: why it happens or what people do wrong.', '8 to 32 s: three to five steps, one shot and one sentence each.', '32 to 40 s: the finished result next to what it looked like at the start. End.'])}
 <h2>Technique</h2>
-{ul(['Film vertically and wipe the lens.', 'Face the window.', 'Speak close to the phone, sound matters more than picture.', 'Each clip five to ten seconds, with a few spare seconds before and after.', 'Keep captions short and at the bottom. Many people watch muted.'])}
+{ul(['Film vertically and wipe the lens.', 'Face the window.', 'Speak close to the phone, sound matters more than picture.', 'Each clip five to ten seconds, with a few spare seconds before and after.', 'Put a short title at the start, three to seven words.'])}
 <!--videa-->
-<h2>One shoot, a month of content</h2>
-<p>One afternoon with a phone gives you ten to twenty short clips. That is eight to twelve Reels plus several ad versions. Reklo does the editing: upload the clips, write a few lines about your business and get posts with captions and hashtags, ads in two formats and a script for your next shoot.</p>''',
-     [('How long should a Reel be?', 'Organic Reels 7 to 15 seconds, ads 12 to 25 seconds.'),
-      ('How often should I post?', 'Two or three a week is enough if you are consistent.'),
-      ('Do I need trending music?', 'No. For businesses a person talking sold more than music in our data.')],
+<h2>How Reklo helps</h2>
+<p>Upload clips from your phone and write a few lines about your business. Reklo makes Reels by these rules, ads by the rules for ads, and a script for what to film next. It also scores a Reel you already have, for free, at {link('free-ad-score', 'free score')}.</p>''',
+     [('How long should a Reel be?', 'It depends on the story. A joke or one answer 8 to 20 seconds, advice or a whole process with a voice 25 to 70 seconds. In our sample half of the videos that took off were over a minute.'),
+      ('How often should I post?', 'Two or three a week is enough if you are consistent. One with a clear reason to send it on does more than five pretty shots.'),
+      ('Do I need trending music?', 'No. Most videos that took off were carried by a voice. Montages set to music were among the ordinary ones.')],
      videos=['tasker-detaily', 'magu-julie'], label='How to make Reels', alt='jak-natocit-reels', **E)
 
 page('tiktok-ads-for-business',
@@ -258,7 +268,8 @@ page('how-long-should-a-video-ad-be',
      f'''<h2>Lengths that worked for us</h2>
 <table><thead><tr><th>Video</th><th>Length</th></tr></thead><tbody>
 <tr><td>Ad on Facebook, Instagram, TikTok</td><td>12 to 25 seconds</td></tr>
-<tr><td>Organic post, Reel, TikTok</td><td>7 to 15 seconds</td></tr>
+<tr><td>Reel or TikTok on your profile: a joke or one answer</td><td>8 to 20 seconds</td></tr>
+<tr><td>Reel or TikTok on your profile: advice or a whole process with a voice</td><td>25 to 70 seconds</td></tr>
 <tr><td>When the offer or price lands</td><td>around the 6th to 8th second</td></tr>
 <tr><td>The first second</td><td>a detail in motion, quiet, no face, no logo</td></tr>
 </tbody></table>
@@ -269,24 +280,27 @@ page('how-long-should-a-video-ad-be',
 <h2>Rules that apply at any length</h2>
 {RULES}
 <!--videa-->''',
-     [('How long should an Instagram ad be?', '12 to 25 seconds in our data, organic posts 7 to 15 seconds.'),
+     [('How long should an Instagram ad be?', '12 to 25 seconds in our data. A Reel on your profile: 8 to 20 seconds for a joke or one answer, 25 to 70 seconds for advice or a whole process with a voice.'),
       ('When should I mention the price?', 'After the problem, around the sixth to eighth second.')],
      videos=['tasker-detaily', 'novorocni'], label='How long a video ad should be', alt='jak-dlouhe-ma-byt-reklamni-video', **E)
 
 page('free-ad-score',
-     'Free video ad score: a score and 3 fixes in minutes | Reklo',
-     'Upload an ad you already have and get a free score based on data from more than $13 million in ad spend, plus the three fixes that will help it sell most.',
-     'Score your video ad for free',
-     'Got an ad that is not working and do not know why? Upload it and within minutes you see a score based on more than $13 million in ad spend and three specific fixes, ranked by how much they will help sales.',
+     'Free ad and Reel score: a score and 3 fixes in minutes | Reklo',
+     'Upload an ad or a Reel you already have and get a free score with three specific fixes. Ads are measured by data from more than $13 million in ad spend, Reels by what people send on.',
+     'Score your ad or Reel for free',
+     'Got an ad that is not working or a Reel nobody sees and do not know why? Upload it and within minutes you see a score and three specific fixes, ranked by how much they will help.',
      f'''<h2>What you get</h2>
-{ul(['<b>A score from 0 to 100</b> for how well it should sell.', '<b>Part scores</b>: the first-second hook, story, a person talking, amount of text, when the offer lands, pace.', '<b>Three fixes</b>, each one specific sentence.', 'The result by e-mail too.'])}
-<h2>How we score</h2>
+{ul(['<b>A score from 0 to 100</b>: for an ad how well it should sell, for a Reel whether people watch it to the end and send it on.', '<b>Part scores</b> that show what holds the video back most.', '<b>Three fixes</b>, each one specific sentence.', 'The result by e-mail too.'])}
+<h2>How we score ads</h2>
 {RULES}
+<h2>How we score Reels and TikToks</h2>
+<p>What sells in an ad hurts a Reel. That is why it has its own scale, built on videos of small companies that took off.</p>
+{REEL_RULES}
 <h2>How it works</h2>
-{ol(['Sign in with your e-mail, no password needed.', 'Upload a video, up to 3 minutes and 300 MB.', 'Within minutes you see the score and fixes. Three ads are free.', 'If you like, Reklo makes a better version of it with one click. The first one is free.'])}''',
-     [('Is it really free?', 'Yes, three ads free and no card. You only pay if you want Reklo to edit your ads for you.'),
+{ol(['Sign in with your e-mail, no password needed.', 'Say whether it is an ad or a Reel and upload the video, up to 3 minutes and 300 MB.', 'Within minutes you see the score and fixes. Three videos are free.', 'If you like, Reklo makes a better version of it with one click. The first one is free.'])}''',
+     [('Is it really free?', 'Yes, three videos free and no card. You only pay if you want Reklo to edit your ads for you.'),
       ('What happens to my video?', 'We keep it for up to 7 days so you can make a better version of it with one click. Then we delete it and keep only the result.')],
-     cta='score', label='Free ad score', alt='hodnoceni-reklamy-zdarma', **E)
+     cta='score', label='Free ad and Reel score', alt='hodnoceni-reklamy-zdarma', **E)
 
 # ---------- data and costs ----------
 
@@ -300,12 +314,15 @@ page('what-sells-in-video-ads',
 <p>We kept only what repeated across all three businesses. What worked for just one could be chance or specific to that industry.</p>
 <h2>Ten rules</h2>
 {RULES}
+<h2>What did not matter</h2>
+<p>Across all three brands it made no difference how good looking or well dressed the person was, how luxurious the room looked, whether it was filmed indoors or outdoors, how colourful the picture was or whether the video mentioned a discount. So do not wait for a better backdrop.</p>
 <h2>What did not work</h2>
 {ul(['Montages of nice shots with music, no person and no story.', 'A discount or price in the first second.', 'Big blocks of text covering half the screen.', 'A studio look that reads as a TV ad.', 'Loud sound at the start.'])}
 <!--videa-->
 <p>Reklo is built on these rules. Upload your footage and it edits ads by them and scores every version. You can run an ad you already have through the same scoring at {link('free-ad-score', 'free ad score')}.</p>
 <p class="note">Writing about this data? Feel free to quote this page with a link to reklo.cz.</p>''',
      [('Do these rules apply to every industry?', 'We kept only what repeated across three businesses in different industries, so we treat them as general rules. It still pays to test several versions in your field.'),
+      ('Does it hold for Reels on my profile?', 'No. A Reel is there to entertain or help and follows other rules, see our guide on making Reels.'),
       ('Is it a guarantee?', 'No. Results also depend on your offer, targeting and budget. The rules raise the chance that a video stops people and convinces them.')],
      videos=['vouchery', 'tasker-recenze', 'magu-julie'], kind='data', label='What sells in video ads', alt='co-prodava-ve-video-reklamach', **E)
 

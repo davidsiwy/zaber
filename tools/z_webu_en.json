@@ -1,0 +1,103 @@
+{
+ "nadpis": "All of this came from a website address",
+ "uvod": "We typed in www.vistaresort.cz and nothing else. Reklo read what the resort sells, picked photos and videos from its pages and made an ad, a reel and a carousel. It took about five minutes and we did not change a thing by hand.",
+ "zdroje": [
+  "0:16",
+  "0:29",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "soubory": {
+  "7": "en-z7"
+ },
+ "zdrojeText": "Two videos and six photos from the resort's own pages. It left out logos, food and rooms, because they do not belong to this offer.",
+ "zadani": "“We offer 4 hours in our private wellness in the Košíře forest park, with a natural swimming pond, 3 saunas, a steam room and a jacuzzi, less than 8 minutes from central Prague.”",
+ "reklama": {
+  "druh": "Ad",
+  "nazev": "My calendar says dentist",
+  "popis": "Ad My calendar says dentist, made by Reklo from a website address",
+  "skore": 57,
+  "dily": [
+   [
+    "Story with a turn",
+    60
+   ],
+   [
+    "Person talking",
+    27
+   ],
+   [
+    "First-second hook",
+    64
+   ],
+   [
+    "Pace",
+    74
+   ],
+   [
+    "When the offer lands",
+    76
+   ],
+   [
+    "Amount of on-screen text",
+    38
+   ]
+  ],
+  "karta": [
+   [
+    true,
+    "The first second stops you"
+   ],
+   [
+    true,
+    "The offer is clear"
+   ],
+   [
+    false,
+    "Nobody speaks in it"
+   ]
+  ],
+  "proc": "The fake “dentist” appointment is a joke anyone with a packed calendar gets right away, and it leads naturally to four quiet hours and a clear weekday price. What holds it back is that nobody appears or speaks: film one person on a phone telling this story in their own words, plus short clips of someone getting into the pond, the sauna and the jacuzzi.",
+  "poznamka": "The real rating of an ad made only from the website. When we added one clip of somebody talking for the same resort, the ad scored 72."
+ },
+ "reel": {
+  "druh": "Reel",
+  "nazev": "The introvert's fever",
+  "popis": "Reel The introvert's fever, made by Reklo from a website address",
+  "skore": 68
+ },
+ "karusel": {
+  "druh": "Carousel, 8 images",
+  "nazev": "Day 3 in Prague",
+  "skore": 80,
+  "texty": [
+   "Day 3 in Prague. Your feet just quit.",
+   "Push through, or stay in bed?",
+   "There's a third option, under the trees",
+   "First, heat. You only have to sit.",
+   "Now your feet get cool water",
+   "Only then, lie down and do nothing",
+   "Day 3 isn't lost. Save this plan.",
+   "Get your feet back for day 4"
+  ]
+ },
+ "pohled": [
+  [
+   "Would they stop at the carousel?",
+   "“Yes, ‘Day 3 in Prague. Your feet just quit.’ is specific and I know that feeling, though the photo of a quiet garden cabin doesn't show Prague or tired feet.”"
+  ],
+  [
+   "What did they not understand?",
+   "“The plan has prices and 4 hours, but not how to get there from the center or what's included, such as towels.”"
+  ],
+  [
+   "Who would they send the reel to?",
+   "“I'd send it to my friend who always cancels at the last minute, because the fever that fades with every message is exactly her.”"
+  ]
+ ],
+ "dovetek": "A video and a carousel for free, no card."
+}

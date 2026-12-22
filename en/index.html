@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-PtdI6/36DhPdMEgjNWV5ExIEqFovVcjUHPeOyApfBhs=' 'sha256-aOYRHVBDBEpMGSXhdsUtsmrzPZF9XlVnqbUT+RTKsTI=' 'sha256-AH4PM7/loKexql8AV6Swch/0VJX9VQfthTneVVDvdy8=' https://www.googletagmanager.com https://*.clarity.ms https://connect.facebook.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://www.googletagmanager.com https://*.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com https://*.g.doubleclick.net https://*.clarity.ms https://c.bing.com https://www.facebook.com https://www.google.com https://www.google.cz https://www.google.sk https://www.google.de https://www.google.at https://www.google.pl https://www.google.co.uk https://www.google.ie https://www.google.fr https://www.google.es https://www.google.it https://www.google.nl https://www.google.ca https://www.google.com.au; media-src 'self'; font-src 'self'; connect-src 'self' https://europe-west3-zaber-1ae55.cloudfunctions.net https://www.googletagmanager.com https://*.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com https://*.g.doubleclick.net https://*.clarity.ms https://c.bing.com https://www.facebook.com https://www.google.com https://www.google.cz https://www.google.sk https://www.google.de https://www.google.at https://www.google.pl https://www.google.co.uk https://www.google.ie https://www.google.fr https://www.google.es https://www.google.it https://www.google.nl https://www.google.ca https://www.google.com.au; frame-src https://app.reklo.cz https://td.doubleclick.net https://www.googletagmanager.com https://www.facebook.com; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://app.reklo.cz; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-PtdI6/36DhPdMEgjNWV5ExIEqFovVcjUHPeOyApfBhs=' 'sha256-aOYRHVBDBEpMGSXhdsUtsmrzPZF9XlVnqbUT+RTKsTI=' 'sha256-tide+0bsw32blmB3g7Fyv8gl4pu+QU0NuD6ScIGFSaE=' https://www.googletagmanager.com https://*.clarity.ms https://connect.facebook.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://www.googletagmanager.com https://*.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com https://*.g.doubleclick.net https://*.clarity.ms https://c.bing.com https://www.facebook.com https://www.google.com https://www.google.cz https://www.google.sk https://www.google.de https://www.google.at https://www.google.pl https://www.google.co.uk https://www.google.ie https://www.google.fr https://www.google.es https://www.google.it https://www.google.nl https://www.google.ca https://www.google.com.au; media-src 'self'; font-src 'self'; connect-src 'self' https://europe-west3-zaber-1ae55.cloudfunctions.net https://www.googletagmanager.com https://*.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com https://*.g.doubleclick.net https://*.clarity.ms https://c.bing.com https://www.facebook.com https://www.google.com https://www.google.cz https://www.google.sk https://www.google.de https://www.google.at https://www.google.pl https://www.google.co.uk https://www.google.ie https://www.google.fr https://www.google.es https://www.google.it https://www.google.nl https://www.google.ca https://www.google.com.au; frame-src https://app.reklo.cz https://td.doubleclick.net https://www.googletagmanager.com https://www.facebook.com; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://app.reklo.cz; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Video ads that sell, made from your phone footage | Reklo</title>
@@ -228,6 +228,49 @@ mark{background:none;color:var(--copper-text);padding:0}
   .duo div + div{padding:22px 0 0;border-left:0;border-top:1px solid var(--rule)}
 }
 
+/* z adresy webu */
+.zw{display:grid;grid-template-columns:minmax(0,29fr) minmax(0,20fr) minmax(0,20fr) minmax(0,31fr);gap:clamp(20px,2.3vw,30px);align-items:start;margin-top:44px}
+.zw-adr{display:flex;align-items:center;gap:10px;height:54px;padding:0 18px;border:1.5px solid #000;border-radius:14px;background:#fff;font-weight:600}
+.zw-adr svg{flex:none;color:var(--ink-mute)}
+.zw-pics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:10px}
+.zw-pics li{position:relative;aspect-ratio:1;overflow:hidden;border-radius:9px;background:#ddd}
+.zw-pics img{width:100%;height:100%;object-fit:cover}
+.zw-pics b{position:absolute;left:5px;bottom:5px;padding:3px 6px;border-radius:5px;background:rgba(0,0,0,.74);color:#fff;font-size:.6875rem;line-height:1}
+.zw h3{font-size:1.0625rem}
+.zw-in h3{margin-top:22px}
+.zw-in p{margin-top:8px;color:#333}
+.zw-in .zw-adr{margin-top:0;color:#000}
+.zw .frame{border-radius:18px}
+.zw figcaption{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;margin-top:12px;font-weight:600;line-height:1.3}
+.zw figcaption b{flex:none;font-size:1.625rem;font-weight:600;line-height:1;font-variant-numeric:tabular-nums}
+.zw figcaption small{font-size:.875rem;font-weight:600;color:var(--ink-mute)}
+.zw-kar{position:relative}
+.zw-run{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:18px}
+.zw-run::-webkit-scrollbar{display:none}
+.zw-run img{flex:0 0 91%;height:auto;aspect-ratio:4/5;object-fit:cover;scroll-snap-align:start;border-radius:18px;background:#ddd}
+.zw-kar button{position:absolute;top:calc((100% - 44px)/2);transform:translateY(-50%);display:grid;place-items:center;width:46px;height:46px;border:0;border-radius:50%;background:#fff;color:#000;box-shadow:0 6px 20px rgba(0,0,0,.25);cursor:pointer}
+.zw-kar button:hover{background:#e6e6e8}
+.zw-kar [data-run="-1"]{left:-14px}.zw-kar [data-run="1"]{right:-14px}
+.zw-say{display:grid;grid-template-columns:minmax(0,34fr) minmax(0,66fr);gap:20px clamp(24px,3.4vw,44px);margin-top:clamp(36px,4.4vw,56px);padding-top:26px;border-top:2px solid #000}
+.zw-say h3{font-size:clamp(1.25rem,2vw,1.5rem);text-wrap:balance}
+.zw-say p{max-width:62ch;color:#333}
+.zw-say dl{display:grid;gap:14px}
+.zw-say dt{font-weight:700}
+.zw-say dd{max-width:66ch;margin-top:2px;color:#333}
+@media (max-width:960px){
+  .zw{grid-template-columns:minmax(0,5fr) minmax(0,5fr) minmax(0,8fr)}
+  .zw-in{grid-column:1/-1}
+  .zw-pics{grid-template-columns:repeat(8,minmax(0,1fr))}
+}
+@media (max-width:640px){
+  .zw{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 14px}
+  .zw-pics{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .zw-kar{order:-1;grid-column:1/-1}.zw-in{order:-2}
+  .zw-run{margin-inline:calc(var(--pad)*-1);padding-inline:var(--pad);scroll-padding-inline:var(--pad);border-radius:0}
+  .zw-run img{flex-basis:84%}
+  .zw-kar button{display:none}
+  .zw-say{grid-template-columns:minmax(0,1fr)}
+}
 /* features */
 .feat-grid{display:grid;grid-template-columns:minmax(0,1fr) 300px minmax(0,1fr);gap:clamp(28px,4.4vw,64px);align-items:center;margin-top:48px}
 .tabs{display:grid;gap:2px}
@@ -302,11 +345,13 @@ mark{background:none;color:var(--copper-text);padding:0}
 .d-fmt b{position:absolute;left:10px;top:10px;padding:4px 9px;border-radius:6px;font-size:.75rem;font-weight:700;line-height:1.2}
 .d-fmt .f916 b{background:#fff;color:#000}
 .d-fmt .f45 b{background:var(--dm);color:#000}
+.d-still{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.d-still+.d-card{z-index:1}
+.ck.no{background:#4a4a4a url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M3.5 3.5l5 5M8.5 3.5l-5 5' fill='none' stroke='%23fff' stroke-width='1.7' stroke-linecap='round'/%3E%3C/svg%3E") center/9px no-repeat}
 .sc-top{display:flex;align-items:flex-end;justify-content:space-between;font-weight:600}
 .sc-top b{font-size:2.5rem;font-weight:600;line-height:.86;font-variant-numeric:tabular-nums}
 .sc-top small{font-size:.9375rem;font-weight:600;color:var(--mute)}
 .sc-bar{height:6px;margin-top:12px;border-radius:3px;background:#3a3a3a;overflow:hidden}
-.sc-bar i{display:block;width:87%;height:100%;background:var(--dm);transform-origin:left}
+.sc-bar i{display:block;height:100%;background:var(--dm);transform-origin:left}
 .pane.on .sc-bar i{animation:fill .9s .2s cubic-bezier(.3,.8,.3,1) both}
 .sc-why{display:grid;gap:7px;margin-top:13px;font-size:.875rem;line-height:1.25}
 .sc-why li{display:flex;gap:8px;align-items:center}
@@ -674,7 +719,7 @@ h2,.cap,.facts dt,.price,.score b,.sc-top b,.final h2,.d-tc{font-weight:500;lett
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Reklo", "legalName": "STRACTLY s.r.o.", "url": "https://reklo.cz/", "logo": "https://reklo.cz/media/icon.png", "taxID": "08314641", "address": {"@type": "PostalAddress", "streetAddress": "Nad Hliníkem 1202/2", "postalCode": "150 00", "addressLocality": "Praha 5", "addressCountry": "CZ"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Reklo", "url": "https://reklo.cz/en/", "inLanguage": "en"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "Reklo", "serviceType": "Video ads and social media posts", "description": "Reklo edits phone footage into video ads and posts built on data from more than $13 million in ad spend, scores each one before launch and writes the script for your next shoot.", "provider": {"@type": "Organization", "name": "Reklo"}, "areaServed": "Worldwide", "offers": [{"@type": "Offer", "name": "Mini plan", "price": "89", "priceCurrency": "USD", "description": "6 ad videos and 12 organic posts a month", "url": "https://reklo.cz/en/#cenik"}, {"@type": "Offer", "name": "Start plan", "price": "159", "priceCurrency": "USD", "description": "15 ad videos and 20 organic posts a month", "url": "https://reklo.cz/en/#cenik"}, {"@type": "Offer", "name": "Growth plan", "price": "289", "priceCurrency": "USD", "description": "40 ad videos and 30 organic posts a month", "url": "https://reklo.cz/en/#cenik"}, {"@type": "Offer", "name": "Scale plan", "price": "579", "priceCurrency": "USD", "description": "100 ad videos and 60 organic posts a month", "url": "https://reklo.cz/en/#cenik"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How fast do I get my first videos?", "acceptedAnswer": {"@type": "Answer", "text": "Usually within minutes of uploading, for the free trial and on a plan alike. We also e-mail you when it is ready."}}, {"@type": "Question", "name": "I cannot film. Is that a problem?", "acceptedAnswer": {"@type": "Answer", "text": "Not at all. Phone footage is enough, shaky and long is fine. We pick the best parts and send you a short list of what to film next."}}, {"@type": "Question", "name": "How much footage do you need?", "acceptedAnswer": {"@type": "Answer", "text": "For the trial a few videos or photos is enough, three is fine. On a plan you upload whenever you like, and a few new clips are enough for more videos. The more varied the footage, the more varied the ads."}}, {"@type": "Question", "name": "I only have photos. Does that work?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, and you do not even have to upload them. Enter your website, Reklo takes the photos and what you sell from it and makes a video and a carousel. With one short clip of somebody talking the result will be much better, though."}}, {"@type": "Question", "name": "Will it look AI-made?", "acceptedAnswer": {"@type": "Answer", "text": "No. No made-up shots or fake people. We only edit what you filmed, so it is always your business and your people."}}, {"@type": "Question", "name": "What if I do not like a video?", "acceptedAnswer": {"@type": "Answer", "text": "Send it back in the app with a note on what to change and a new version is usually ready within minutes. Your plan includes five changes for every video."}}, {"@type": "Question", "name": "What exactly does the score mean?", "acceptedAnswer": {"@type": "Answer", "text": "It is an estimate from 0 to 100 of how strong a video is, based on data from more than $13 million in ad spend. You also get the reason. It is not a sales guarantee, because results also depend on your offer, targeting and budget."}}, {"@type": "Question", "name": "Do I have to give you access to my ad account?", "acceptedAnswer": {"@type": "Answer", "text": "No. You run your campaigns yourself, we just deliver the finished videos."}}, {"@type": "Question", "name": "Can I use the videos anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Once paid, you can use the videos and posts without limits in ads and organically, on Instagram, Facebook, TikTok, YouTube and your website."}}, {"@type": "Question", "name": "How do I pay, and do I get an invoice?", "acceptedAnswer": {"@type": "Answer", "text": "By card, Apple Pay or Google Pay through Stripe. You pay monthly in advance in USD and get an invoice by e-mail after every payment."}}, {"@type": "Question", "name": "Can I change or cancel my plan?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, both any time in the app under Plan. Cancellation takes effect at the end of the paid month, until then you can keep using the app."}}, {"@type": "Question", "name": "Where is my footage stored?", "acceptedAnswer": {"@type": "Answer", "text": "On servers in the EU. We only use it for your videos and never show it to anyone without your consent. Originals are deleted 30 days after upload."}}, {"@type": "Question", "name": "Do you work with agencies?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The Scale plan is for larger accounts and agencies, and you can deliver the videos to clients under your own brand."}}, {"@type": "Question", "name": "Who is behind Reklo?", "acceptedAnswer": {"@type": "Answer", "text": "A group of companies from Prague, Czech Republic, including Vista Resort and Tasker. The service is run by STRACTLY s.r.o., company ID 08314641. We first built Reklo for our own campaigns, which have taken more than $13 million in ad spend."}}, {"@type": "Question", "name": "What are tokens?", "acceptedAnswer": {"@type": "Answer", "text": "Tokens are your plan's monthly credit. An ad costs 10 tokens, an organic post 5, whether it is a video, a carousel or a story. Improving to the best score and changes from your notes are included. What you do not use moves to the next month, up to one month of your plan. Extra tokens never expire and are used once monthly tokens run out."}}, {"@type": "Question", "name": "How much does a video ad cost?", "acceptedAnswer": {"@type": "Answer", "text": "A freelance editor typically charges from $70 for one short video. Reklo plans start at $89 a month for up to 6 ads and 12 posts, with a score and a filming script included. Your first video is free."}}, {"@type": "Question", "name": "What kind of video sells best on Instagram or Facebook?", "acceptedAnswer": {"@type": "Answer", "text": "In our data from more than $13 million in ad spend: a person talking naturally, a story with a turn, a calm opening, a real setting, and the offer only after the problem, around the sixth to eighth second. Reklo builds these elements into your videos automatically."}}, {"@type": "Question", "name": "Will I be charged after the trial?", "acceptedAnswer": {"@type": "Answer", "text": "No. We never ask for a card in the free trial, so there is nothing to charge. You pick a plan yourself when you want one and cancel it in the app in two clicks, without a single e-mail."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How fast do I get my first videos?", "acceptedAnswer": {"@type": "Answer", "text": "Usually within minutes of uploading, for the free trial and on a plan alike. We also e-mail you when it is ready."}}, {"@type": "Question", "name": "I cannot film. Is that a problem?", "acceptedAnswer": {"@type": "Answer", "text": "Not at all. Phone footage is enough, shaky and long is fine. We pick the best parts and send you a short list of what to film next."}}, {"@type": "Question", "name": "How much footage do you need?", "acceptedAnswer": {"@type": "Answer", "text": "For the trial a few videos or photos is enough, three is fine. On a plan you upload whenever you like, and a few new clips are enough for more videos. The more varied the footage, the more varied the ads."}}, {"@type": "Question", "name": "I only have photos. Does that work?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, and you do not even have to upload them. Enter your website, Reklo takes the photos, the videos and what you sell from it and makes a video and a carousel. With one short clip of somebody talking the result will be much better, though."}}, {"@type": "Question", "name": "Will it look AI-made?", "acceptedAnswer": {"@type": "Answer", "text": "No. No made-up shots or fake people. We only edit what you filmed, so it is always your business and your people."}}, {"@type": "Question", "name": "What if I do not like a video?", "acceptedAnswer": {"@type": "Answer", "text": "Send it back in the app with a note on what to change and a new version is usually ready within minutes. Your plan includes five changes for every video."}}, {"@type": "Question", "name": "What exactly does the score mean?", "acceptedAnswer": {"@type": "Answer", "text": "It is an estimate from 0 to 100 of how strong a video is, based on data from more than $13 million in ad spend. You also get the reason. It is not a sales guarantee, because results also depend on your offer, targeting and budget."}}, {"@type": "Question", "name": "Do I have to give you access to my ad account?", "acceptedAnswer": {"@type": "Answer", "text": "No. You run your campaigns yourself, we just deliver the finished videos."}}, {"@type": "Question", "name": "Can I use the videos anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Once paid, you can use the videos and posts without limits in ads and organically, on Instagram, Facebook, TikTok, YouTube and your website."}}, {"@type": "Question", "name": "How do I pay, and do I get an invoice?", "acceptedAnswer": {"@type": "Answer", "text": "By card, Apple Pay or Google Pay through Stripe. You pay monthly in advance in USD and get an invoice by e-mail after every payment."}}, {"@type": "Question", "name": "Can I change or cancel my plan?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, both any time in the app under Plan. Cancellation takes effect at the end of the paid month, until then you can keep using the app."}}, {"@type": "Question", "name": "Where is my footage stored?", "acceptedAnswer": {"@type": "Answer", "text": "On servers in the EU. We only use it for your videos and never show it to anyone without your consent. Originals are deleted 30 days after upload."}}, {"@type": "Question", "name": "Do you work with agencies?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The Scale plan is for larger accounts and agencies, and you can deliver the videos to clients under your own brand."}}, {"@type": "Question", "name": "Who is behind Reklo?", "acceptedAnswer": {"@type": "Answer", "text": "A group of companies from Prague, Czech Republic, including Vista Resort and Tasker. The service is run by STRACTLY s.r.o., company ID 08314641. We first built Reklo for our own campaigns, which have taken more than $13 million in ad spend."}}, {"@type": "Question", "name": "What are tokens?", "acceptedAnswer": {"@type": "Answer", "text": "Tokens are your plan's monthly credit. An ad costs 10 tokens, an organic post 5, whether it is a video, a carousel or a story. Improving to the best score and changes from your notes are included. What you do not use moves to the next month, up to one month of your plan. Extra tokens never expire and are used once monthly tokens run out."}}, {"@type": "Question", "name": "How much does a video ad cost?", "acceptedAnswer": {"@type": "Answer", "text": "A freelance editor typically charges from $70 for one short video. Reklo plans start at $89 a month for up to 6 ads and 12 posts, with a score and a filming script included. Your first video is free."}}, {"@type": "Question", "name": "What kind of video sells best on Instagram or Facebook?", "acceptedAnswer": {"@type": "Answer", "text": "In our data from more than $13 million in ad spend: a person talking naturally, a story with a turn, a calm opening, a real setting, and the offer only after the problem, around the sixth to eighth second. Reklo builds these elements into your videos automatically."}}, {"@type": "Question", "name": "Will I be charged after the trial?", "acceptedAnswer": {"@type": "Answer", "text": "No. We never ask for a card in the free trial, so there is nothing to charge. You pick a plan yourself when you want one and cancel it in the app in two clicks, without a single e-mail."}}]}</script>
 <style id="ox">html,body{overflow-x:clip;max-width:100%}@media(max-width:430px){.btn-s{padding:0 12px;font-size:.875rem;white-space:nowrap}.top .login{margin-right:12px;font-size:.875rem}.top .login+.login{margin-left:0}}</style></head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -748,7 +793,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});})();
       </figure>
 
       <div class="st-mid">
-        <p class="st-h">What Reklo made of it</p>
+        <p class="st-h">What Reklo does with your footage</p>
         <ul class="ticks">
           <li><span class="ck"></span>The elements that sold best for us</li>
           <li><span class="ck"></span>Hook in the first second</li>
@@ -758,8 +803,8 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});})();
         </ul>
         <div class="score">
           <span>Score before launch</span>
-          <b>87<small>/100</small></b>
-          <em>Example of a score</em>
+          <b>80<small>/100</small></b>
+          <em>The real score of a carousel made from just a website address. <a href="#z-webu">Take a look</a></em>
         </div>
       </div>
 
@@ -827,7 +872,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});})();
             <p class="m-more">and 17 more files</p>
           </div>
           <h3><span class="n">1</span>Enter your website or upload clips</h3>
-          <p>Photos and videos from your phone or computer, no sorting. Nothing filmed yet? We take the photos and what you sell from your website.</p>
+          <p>Photos and videos from your phone or computer, no sorting. Nothing filmed yet? We take photos, videos and what you sell from your website.</p>
         </li>
         <li>
           <div class="mock" aria-hidden="true">
@@ -844,11 +889,11 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});})();
             <div class="m-thumbs">
               <span><img src="/media/en-vista-value.jpg" alt="" loading="lazy"><em>Ad 9:16</em></span>
               <span><img src="/media/en-vista-couples.jpg" alt="" loading="lazy"><em>Ad 4:5</em></span>
-              <span><img src="/media/en-vista-dinner.jpg" alt="" loading="lazy"><em>Post with caption</em></span>
+              <span><img src="/media/en-vista-dinner.jpg" alt="" loading="lazy"><em>Post</em></span>
             </div>
           </div>
           <h3><span class="n">3</span>Your videos are ready in minutes</h3>
-          <p>Ads in 9:16 and 4:5, posts with captions and hashtags. Run the campaigns yourself or hand them to your agency.</p>
+          <p>Ads in 9:16 and 4:5, each with three texts for Ads Manager, and posts with captions and hashtags. Run the campaigns yourself or hand them to your agency.</p>
         </li>
       </ol>
 
@@ -860,10 +905,48 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});})();
         </div>
         <div>
           <span class="duo-kind"><mark>Organic</mark></span>
-          <h3>Posts that keep your profile alive without ad spend</h3>
-          <p>Reels, TikTok, Shorts, carousels and stories. Each with a caption, hashtags and a suggested time to post.</p>
+          <h3>Posts people send to each other</h3>
+          <p>Reels, TikTok, carousels and stories. They are not there to sell but to be watched to the end and sent on, so Reklo builds them by other rules than ads. Each comes with a caption, hashtags and a time to post.</p>
         </div>
       </div>
+    </div>
+  </section>
+
+  <section class="sec" id="z-webu">
+    <div class="wrap">
+      <h2>All of this came from a website address</h2>
+      <p class="sub">We typed in www.vistaresort.cz and nothing else. Reklo read what the resort sells, picked photos and videos from its pages and made an ad, a reel and a carousel. It took about five minutes and we did not change a thing by hand.</p>
+      <div class="zw">
+        <div class="zw-in">
+          <p class="zw-adr"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><rect x="3.5" y="8" width="11" height="7.5" rx="1.6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M6 8V5.8a3 3 0 016 0V8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>www.vistaresort.cz</p>
+          <ul class="zw-pics" aria-hidden="true"><li><img src="/media/z-webu/z1.jpg" alt="" loading="lazy" width="160" height="160"><b>0:16</b></li><li><img src="/media/z-webu/z2.jpg" alt="" loading="lazy" width="160" height="160"><b>0:29</b></li><li><img src="/media/z-webu/z3.jpg" alt="" loading="lazy" width="160" height="160"></li><li><img src="/media/z-webu/z4.jpg" alt="" loading="lazy" width="160" height="160"></li><li><img src="/media/z-webu/z5.jpg" alt="" loading="lazy" width="160" height="160"></li><li><img src="/media/z-webu/z6.jpg" alt="" loading="lazy" width="160" height="160"></li><li><img src="/media/z-webu/en-z7.jpg" alt="" loading="lazy" width="160" height="160"></li><li><img src="/media/z-webu/z8.jpg" alt="" loading="lazy" width="160" height="160"></li></ul>
+          <h3>Footage it picked by itself</h3>
+          <p>Two videos and six photos from the resort's own pages. It left out logos, food and rooms, because they do not belong to this offer.</p>
+          <h3>The brief it wrote by itself</h3>
+          <p>“We offer 4 hours in our private wellness in the Košíře forest park, with a natural swimming pond, 3 saunas, a steam room and a jacuzzi, less than 8 minutes from central Prague.”</p>
+        </div>
+        <figure class="zw-vid">
+          <div class="frame"><video data-src="/media/z-webu/en-reklama.mp4" poster="/media/z-webu/en-reklama.jpg" muted loop playsinline preload="none" aria-label="Ad My calendar says dentist, made by Reklo from a website address"></video></div>
+          <figcaption><span>Ad<br><small>My calendar says dentist</small></span><b>57<small>/100</small></b></figcaption>
+        </figure>
+        <figure class="zw-vid">
+          <div class="frame"><video data-src="/media/z-webu/en-reel.mp4" poster="/media/z-webu/en-reel.jpg" muted loop playsinline preload="none" aria-label="Reel The introvert's fever, made by Reklo from a website address"></video></div>
+          <figcaption><span>Reel<br><small>The introvert's fever</small></span><b>68<small>/100</small></b></figcaption>
+        </figure>
+        <figure class="zw-kar">
+          <div class="zw-run" id="zw-run" tabindex="0" role="group" aria-label="Carousel, 8 images, swipe sideways"><img src="/media/z-webu/en-k1.jpg" alt="Day 3 in Prague. Your feet just quit." width="720" height="900"><img src="/media/z-webu/en-k2.jpg" alt="Push through, or stay in bed?" width="720" height="900" loading="lazy"><img src="/media/z-webu/en-k3.jpg" alt="There's a third option, under the trees" width="720" height="900" loading="lazy"><img src="/media/z-webu/en-k4.jpg" alt="First, heat. You only have to sit." width="720" height="900" loading="lazy"><img src="/media/z-webu/en-k5.jpg" alt="Now your feet get cool water" width="720" height="900" loading="lazy"><img src="/media/z-webu/en-k6.jpg" alt="Only then, lie down and do nothing" width="720" height="900" loading="lazy"><img src="/media/z-webu/en-k7.jpg" alt="Day 3 isn't lost. Save this plan." width="720" height="900" loading="lazy"><img src="/media/z-webu/en-k8.jpg" alt="Get your feet back for day 4" width="720" height="900" loading="lazy"></div>
+          <button type="button" data-run="-1" aria-controls="zw-run" aria-label="Previous image"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M11 3L5 9l6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <button type="button" data-run="1" aria-controls="zw-run" aria-label="Next image"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M7 3l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <figcaption><span>Carousel, 8 images<br><small>Day 3 in Prague</small></span><b>80<small>/100</small></b></figcaption>
+        </figure>
+      </div>
+      <div class="zw-say">
+        <div><h3>Reklo looks at every piece once more, through a stranger's eyes</h3></div>
+        <dl>
+          <div><dt>Would they stop at the carousel?</dt><dd>“Yes, ‘Day 3 in Prague. Your feet just quit.’ is specific and I know that feeling, though the photo of a quiet garden cabin doesn't show Prague or tired feet.”</dd></div><div><dt>What did they not understand?</dt><dd>“The plan has prices and 4 hours, but not how to get there from the center or what's included, such as towels.”</dd></div><div><dt>Who would they send the reel to?</dt><dd>“I'd send it to my friend who always cancels at the last minute, because the fever that fades with every message is exactly her.”</dd></div>
+        </dl>
+      </div>
+      <p class="mid-cta"><a class="btn" href="#top">Try it with your website</a><span>A video and a carousel for free, no card.</span></p>
     </div>
   </section>
 </div>
@@ -910,15 +993,14 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});})();
           <div class="d-fmt"><div class="f916"><b>9:16</b></div><div class="f45"><b>4:5</b></div></div>
         </div>
         <div class="pane">
+          <img class="d-still" src="/media/z-webu/en-reklama.jpg" alt="" loading="lazy">
           <div class="d-bottom d-card">
-            <div class="sc-top"><span>Score</span><b>87<small>/100</small></b></div>
-            <div class="sc-bar"><i></i></div>
+            <div class="sc-top"><span>Score</span><b>57<small>/100</small></b></div>
+            <div class="sc-bar"><i style="width:57%"></i></div>
             <ul class="sc-why">
-              <li><span class="ck"></span>Hook within the first second</li>
-              <li><span class="ck"></span>A face on screen</li>
-              <li><span class="ck"></span>Offer within 5 seconds</li>
+              <li><span class="ck"></span>The first second stops you</li><li><span class="ck"></span>The offer is clear</li><li><span class="ck no"></span>Nobody speaks in it</li>
             </ul>
-            <p class="d-note">Example of a score</p>
+            <p class="d-note">The real rating of an ad made from a website address</p>
           </div>
         </div>
         <div class="pane">
@@ -949,7 +1031,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});})();
         </div>
         <div class="desc" role="tabpanel" id="p4" aria-labelledby="t4">
           <h3>Scores it before launch</h3>
-          <p>Every video gets a score and a reason. You know which to run first and stop paying to test blind.</p>
+          <p>Reklo watches every piece once more as a stranger who does not know you. You get a score, the reason and the spot where they would leave.</p>
         </div>
         <div class="desc" role="tabpanel" id="p5" aria-labelledby="t5">
           <h3>Writes the post caption</h3>
@@ -1015,27 +1097,25 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});})();
     <h2>How the pre-launch score works</h2>
     <p class="sub">Every video is scored before you spend a single dollar on ads.</p>
     <div class="sc">
-      <div class="sc-card" aria-label="Example video score">
-        <div class="sc-top"><span>Voucher ad, 9:16</span><b>87<small>/100</small></b></div>
+      <div class="sc-card" aria-label="A real rating of an ad">
+        <div class="sc-top"><span>Ad made from a website address</span><b>57<small>/100</small></b></div>
         <ul class="sc-bars">
-          <li><span>Hook in the first second</span><span>92</span><i style="--v:92%"></i></li>
-          <li><span>Pace and editing</span><span>84</span><i style="--v:84%"></i></li>
-          <li><span>A clear offer</span><span>88</span><i style="--v:88%"></i></li>
-          <li><span>Captions and muted readability</span><span>81</span><i style="--v:81%"></i></li>
+          <li><span>Story with a turn</span><span>60</span><i style="--v:60%"></i></li><li><span>Person talking</span><span>27</span><i style="--v:27%"></i></li><li><span>First-second hook</span><span>64</span><i style="--v:64%"></i></li><li><span>Pace</span><span>74</span><i style="--v:74%"></i></li><li><span>When the offer lands</span><span>76</span><i style="--v:76%"></i></li><li><span>Amount of on-screen text</span><span>38</span><i style="--v:38%"></i></li>
         </ul>
-        <p class="sc-why">Why it should sell: the offer lands within 5 seconds, a person is on screen and the price is visible throughout.</p>
-        <p class="sc-note">Example of a score.</p>
+        <p class="sc-why">The fake “dentist” appointment is a joke anyone with a packed calendar gets right away, and it leads naturally to four quiet hours and a clear weekday price. What holds it back is that nobody appears or speaks: film one person on a phone telling this story in their own words, plus short clips of someone getting into the pond, the sauna and the jacuzzi.</p>
+        <p class="sc-note">The real rating of an ad made only from the website. When we added one clip of somebody talking for the same resort, the ad scored 72.</p>
       </div>
       <div class="sc-points">
         <div><h3>Based on real ads</h3><p>Our group has spent more than $13 million on its own campaigns. From that data we know what the videos that brought sales and leads have in common, and we score yours the same way.</p></div>
-        <div><h3>It scores what matters</h3><p>The first second, the pace, whether it is clear what you sell, and whether it works muted.</p></div>
+        <div><h3>It looks through a stranger's eyes</h3><p>Before it gives a score, it watches the video once more without your brief. It tells you whether they would stop, where they would leave and what they did not understand.</p></div>
+        <div><h3>Reels are measured differently from ads</h3><p>An ad depends on the story, a person talking and when the offer lands. A Reel depends on whether people watch it to the end and have a reason to send it to somebody.</p></div>
         <div><h3>It scores your own videos too</h3><p>Upload a video you made yourself and get a score with specific fixes. Reklo then makes a better version of it with one click.</p></div>
         <div><h3>An estimate, not a promise</h3><p>Results also depend on your offer, targeting and budget. The score tells you which video to start with.</p></div>
       </div>
     </div>
     <div class="lm">
-      <div><h3>Got an ad that is not working?</h3><p>Upload it and within minutes you see its score and the three fixes that will help it sell most. Free, no card.</p></div>
-      <a class="btn" href="https://app.reklo.cz/hodnoceni?lang=en">Score my ad for free</a>
+      <div><h3>Got an ad or a Reel that is not working?</h3><p>Upload the video and within minutes you see its score and the three fixes that will help it most. Free, no card.</p></div>
+      <a class="btn" href="https://app.reklo.cz/hodnoceni?lang=en">Score a video for free</a>
     </div>
   </div>
 </section>
@@ -1167,7 +1247,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});})();
     <div class="wrap">
       <h2>We take the risk, not you</h2>
       <div class="safe">
-        <div><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Free video, no card</h3><p>We make your first video and carousel for free, from your clips or the photos on your website. We do not ask for a card, so there is nothing to charge after the trial. You pay only once you have seen the result and picked a plan yourself.</p></div>
+        <div><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Free video, no card</h3><p>We make your first video and carousel for free, from your clips or the photos and videos on your website. We do not ask for a card, so there is nothing to charge after the trial. You pay only once you have seen the result and picked a plan yourself.</p></div>
         <div><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Best score guarantee</h3><p>We edit and score every video again and again until it reaches the best score your footage allows. If a video fails, your tokens come back.</p></div>
         <div><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Cancel in 2 clicks</h3><p>No annual contract. Cancel any time in your account and the paid month simply runs out.</p></div>
       </div>
@@ -1197,7 +1277,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});})();
         <details><summary>How fast do I get my first videos?</summary><p>Usually within minutes of uploading, for the free trial and on a plan alike. We also e-mail you when it is ready.</p></details>
         <details><summary>I cannot film. Is that a problem?</summary><p>Not at all. Phone footage is enough, shaky and long is fine. We pick the best parts and send you a short list of what to film next.</p></details>
         <details><summary>How much footage do you need?</summary><p>For the trial a few videos or photos is enough, three is fine. On a plan you upload whenever you like, and a few new clips are enough for more videos. The more varied the footage, the more varied the ads.</p></details>
-        <details><summary>I only have photos. Does that work?</summary><p>Yes, and you do not even have to upload them. Enter your website, Reklo takes the photos and what you sell from it and makes a video and a carousel. With one short clip of somebody talking the result will be much better, though.</p></details>
+        <details><summary>I only have photos. Does that work?</summary><p>Yes, and you do not even have to upload them. Enter your website, Reklo takes the photos, the videos and what you sell from it and makes a video and a carousel. With one short clip of somebody talking the result will be much better, though.</p></details>
         <details><summary>Will it look AI-made?</summary><p>No. No made-up shots or fake people. We only edit what you filmed, so it is always your business and your people.</p></details>
         <details><summary>Will I be charged after the trial?</summary><p>No. We never ask for a card in the free trial, so there is nothing to charge. You pick a plan yourself when you want one and cancel it in the app in two clicks, without a single e-mail.</p></details>
         <details><summary>What if I do not like a video?</summary><p>Send it back in the app with a note on what to change and a new version is usually ready within minutes. Your plan includes five changes for every video.</p></details>
@@ -1471,6 +1551,11 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});})();
   }
 
   /* gallery */
+  /* karusel z adresy webu */
+  all('[data-run]').forEach(function(b){b.addEventListener('click',function(){
+    var r=d.getElementById(b.getAttribute('aria-controls'));
+    r.scrollBy({left:(r.firstElementChild.offsetWidth+10)*Number(b.getAttribute('data-run')),behavior:rm?'auto':'smooth'});
+  })});
   var gal=d.querySelector('[data-gallery]');
   if(gal){
     if('IntersectionObserver' in window && !rm){

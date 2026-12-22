@@ -281,28 +281,46 @@ def finish():
 
 RULES_LIST = [
     '<b>Příběh s posunem.</b> Člověk, problém, změna. Ze všeho, co jsme měřili, to nejvíc rozhodovalo o tom, jestli se divák zastaví a klikne. Montáž hezkých záběrů bez příběhu prohrávala.',
-    '<b>Člověk, který mluví živě a přirozeně.</b> Zvedal proklik u všech tří značek. Když mluví s proměnlivou intonací, ne jako hlasatel, klesá i cena za nákup.',
+    '<b>Člověk, který mluví živě a z vlastní zkušenosti.</b> „U nás…“ nebo „já jsem…“ zvedalo proklik u všech tří značek. Pomáhala i živá intonace, tišší a hlasitější místa.',
+    '<b>Jeden konkrétní přínos.</b> Obecná věta o kvalitě ani řečnická otázka nefungovaly. Platí to i pro text nad videem: stejné video dostalo s konkrétním přínosem 73 % rozpočtu, s obecnou větou 14 %.',
+    '<b>Téma, které právě teď řeší hodně lidí.</b> Čím víc lidí se pozná v první větě, tím víc peněz má do videa smysl pustit.',
+    '<b>První vteřina v pohybu.</b> Začněte detailem (ruce, jídlo, nástroj) nebo člověkem uprostřed děje. Pouhé předvádění produktu zastavení snižovalo.',
+    '<b>Nabídka až po problému.</b> Produkt nebo cenu ukažte zhruba ve třetině videa, ne hned na začátku.',
     '<b>Málo textu v obraze.</b> Krátké titulky dole stačí. Velké texty přes půl obrazovky, které visí dlouho, nákup prodražovaly.',
-    '<b>První vteřina bez obličeje.</b> Začněte detailem v pohybu: ruce, produkt, jídlo, nástroj. Obličej až od druhé vteřiny. Pohyb v prvních třech vteřinách drží diváka.',
-    '<b>Nabídka až po problému.</b> Produkt nebo cenu ukažte zhruba v šesté až osmé vteřině, ne hned na začátku.',
+    '<b>Skutečné prostředí a měkké světlo.</b> Příliš vyleštěné video působí jako reklama a lidé ho rychleji odscrollují. Tvrdý kontrast proklik snižoval.',
     '<b>Tichý začátek.</b> Žádný hlasitý zvuk ani hudba naplno v první vteřině. Nástup přijde až potom.',
-    '<b>Skutečné prostředí.</b> Žádné reklamní studio. Příliš vyleštěné video působí jako reklama a lidé ho rychleji odscrollují.',
-    '<b>Měkké teplé světlo.</b> Nízký kontrast a teplé světlo fungovaly lépe než tvrdé kontrastní záběry.',
-    '<b>Interiér.</b> Záběry uvnitř měly v našich datech lepší cenu za nákup než záběry venku.',
-    '<b>Správná délka a jasný konec.</b> Reklama 12 až 25 vteřin, organický post 7 až 15. Na konci jedna věta, co má divák udělat.',
+    '<b>Správná délka a jasný konec.</b> Reklama 12 až 25 vteřin a na konci jedna věta, co má divák udělat.',
 ]
 RULES = ol(RULES_LIST)
 
 RULES_EN_LIST = [
     '<b>A story with a turn.</b> A person, a problem, a change. Of everything we measured, this decided most often whether people stopped and clicked. Montages of nice shots without a story lost.',
-    '<b>A person talking, live and natural.</b> It lifted click-through in all three brands. When they speak with a varied tone, not like an announcer, cost per purchase drops too.',
+    '<b>A person talking, live and from their own experience.</b> Lines like "at our place" or "I did this" lifted click-through in all three brands. So did a lively voice with quieter and louder moments.',
+    '<b>One concrete benefit.</b> Neither a general line about quality nor a rhetorical question worked. The same goes for the text above the video: with a concrete benefit the same video got 73% of the budget, with a general line 14%.',
+    '<b>A topic many people care about right now.</b> The more people recognise themselves in the first sentence, the more money it makes sense to put behind the video.',
+    '<b>The first second in motion.</b> Open with a detail (hands, food, a tool) or a person in the middle of doing something. Simply presenting the product made fewer people stop.',
+    '<b>The offer after the problem.</b> Show the product or price about a third of the way in, not right at the start.',
     '<b>Little text on screen.</b> Short captions at the bottom are enough. Big blocks of text covering half the screen for a long time made purchases more expensive.',
-    '<b>No face in the first second.</b> Open with a detail in motion: hands, the product, food, a tool. The face comes from the second second. Movement in the first three seconds holds viewers.',
-    '<b>The offer after the problem.</b> Show the product or price around the sixth to eighth second, not right at the start.',
+    '<b>A real setting and soft light.</b> Videos that look too polished read as ads and get scrolled past faster. Hard contrast lowered click-through.',
     '<b>A quiet start.</b> No loud sound or full-volume music in the first second. Build up after that.',
-    '<b>A real setting.</b> No ad studio. Videos that look too polished read as ads and get scrolled past faster.',
-    '<b>Soft, warm light.</b> Low contrast and warm light worked better than hard, high-contrast shots.',
-    '<b>Indoors.</b> Indoor shots had a lower cost per purchase than outdoor shots in our data.',
-    '<b>The right length and a clear ending.</b> Ads 12 to 25 seconds, organic posts 7 to 15. End with one line telling viewers what to do.',
+    '<b>The right length and a clear ending.</b> Ads 12 to 25 seconds, ending with one line telling viewers what to do.',
 ]
 RULES_EN = ol(RULES_EN_LIST)
+
+# What made reels of small companies travel. Not the rules for ads: see the guide on filming reels.
+REEL_RULES = ol([
+    '<b>Víte, kdo to pošle komu.</b> Reels se šíří tím, že ho lidé posílají. Vyberte jednoho konkrétního člověka: „Tip pro ty, kteří plešatí“, „Pokud často jezdíte na rezervu“.',
+    '<b>Problém v první vteřině.</b> Zákaz, otázka, něco rozbitého nebo špinavého, začátek děje. Ne pozdrav, logo ani hezký celek.',
+    '<b>Pořád se něco mění.</b> Každý střih posune děj a výsledek přijde až na konci. Když jdou záběry prohodit a nic se nestane, je to sestřih a ten nikdo nedokouká.',
+    '<b>Vypráví hlas.</b> Vy mluvíte a ruce, postup a detaily běží přes to.',
+    '<b>Neprodáváte.</b> Žádná cena, žádné „objednejte“, žádné logo na konci. Službu ukažte nejvýš jako řešení.',
+    '<b>Konec hned po pointě.</b> Žádné loučení. Video skončí odpovědí nebo hotovým výsledkem.',
+])
+REEL_RULES_EN = ol([
+    '<b>You know who will send it to whom.</b> Reels spread because people send them. Pick one kind of person: "A tip for men who are losing hair", "If you often drive on an empty tank".',
+    '<b>The problem in the first second.</b> A ban, a question, something broken or dirty, the start of the action. Not a greeting, a logo or a pretty wide shot.',
+    '<b>Something keeps changing.</b> Every cut moves the story on and the result comes at the end. If you can swap the shots and nothing happens, it is a montage, and nobody watches those to the end.',
+    '<b>A voice tells it.</b> You talk while hands, steps and details run over it.',
+    '<b>You are not selling.</b> No price, no "order now", no logo at the end. Show your service as the solution at most.',
+    '<b>It ends right after the point.</b> No goodbyes. The video stops on the answer or the finished result.',
+])

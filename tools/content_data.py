@@ -12,7 +12,9 @@ page(
 <h2>Deset pravidel</h2>
 {RULES}
 <h2>Co z toho plyne pro malou firmu</h2>
-{ul(['<b>Nejlepší reklamu natočíte telefonem.</b> Pravidla 2, 7 a 8 jdou proti drahé produkci. Člověk z vaší firmy v přirozeném prostředí a v teplém světle je přesně to, co prodávalo.', '<b>Začátek je důležitější než konec.</b> Pravidla 4 a 6 říkají, že první vteřina má být klidná a v pohybu. Logo a hlasité intro jsou nejdražší vteřina reklamy.', '<b>Nespěchejte s nabídkou.</b> Pravidlo 5: lidé musí nejdřív poznat situaci, teprve pak chtějí řešení.', '<b>Méně textu.</b> Pravidlo 3: titulky ano, plakát přes video ne.'])}
+{ul(['<b>Nejlepší reklamu natočíte telefonem.</b> Pravidla 2 a 8 jdou proti drahé produkci. Člověk z vaší firmy ve skutečném prostředí je přesně to, co prodávalo.', '<b>Začátek je důležitější než konec.</b> Pravidla 5 a 9 říkají, že první vteřina má být tichá a v pohybu. Logo a hlasité intro jsou nejdražší vteřina reklamy.', '<b>Nespěchejte s nabídkou.</b> Pravidlo 6: lidé musí nejdřív poznat situaci, teprve pak chtějí řešení.', '<b>Méně textu.</b> Pravidlo 7: titulky ano, plakát přes video ne.', '<b>Dejte si záležet na textu nad videem.</b> Pravidlo 3: konkrétní přínos v prvních slovech udělal větší rozdíl než jiný střih.'])}
+<h2>Na čem nezáleželo</h2>
+<p>Napříč všemi třemi značkami nerozhodovalo, jak je člověk hezký nebo oblečený, jak luxusní je místnost, jestli se točilo venku nebo uvnitř, jak je obraz barevný ani jestli ve videu zazněla sleva. Nemusíte tedy čekat na lepší kulisu.</p>
 <h2>Co nefungovalo</h2>
 {ul(['Montáž hezkých záběrů s hudbou, bez člověka a bez příběhu.', 'Sleva nebo cena hned v první vteřině.', 'Velké texty přes půl obrazovky.', 'Studiový vzhled, který působí jako televizní reklama.', 'Hlasitý zvuk na začátku.'])}
 <!--videa-->
@@ -21,6 +23,7 @@ page(
 <p class="note">Pokud o datech píšete, klidně z této stránky citujte s odkazem na reklo.cz.</p>''',
     [('Platí tato pravidla pro každý obor?', 'Vybrali jsme jen to, co se opakovalo u všech tří firem z různých oborů. Proto je bereme jako obecná pravidla, ale v každém oboru se vyplatí testovat víc verzí.'),
      ('Je to záruka, že reklama bude prodávat?', 'Ne. Výsledek závisí i na nabídce, cílení a rozpočtu. Pravidla zvyšují šanci, že video lidi zastaví a přesvědčí.'),
+     ('Platí to i pro Reels na profil?', 'Ne. Reels má lidi pobavit nebo jim pomoct a řídí se jinými pravidly, rozebíráme je v návodu, jak natočit Reels.'),
      ('Platí to i pro TikTok?', 'Data jsou z Facebooku a Instagramu. Na TikToku se podle zkušeností platformy pravidla jako přirozenost a silná první vteřina projevují ještě víc.')],
     videos=['vouchery', 'tasker-recenze', 'magu-julie'], kind='data', label='Co prodává ve video reklamách')
 

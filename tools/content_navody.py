@@ -1,4 +1,4 @@
-from pages import page, ul, ol, link, RULES
+from pages import page, ul, ol, link, RULES, REEL_RULES
 
 PLANS = 'Plány začínají na 1 990 Kč měsíčně a první video je zdarma, bez karty.'
 
@@ -59,33 +59,50 @@ page(
     [('Kolik stojí reklama na Instagramu?', 'Rozpočet si určujete sami, začít jde s pár stovkami korun denně. Cena za zákazníka záleží hlavně na kvalitě videa.'),
      ('Potřebuji kvůli reklamě na Instagramu i Facebook?', 'Pro propagaci přímo v aplikaci ne. Pro Správce reklam ano, protože se reklamy spravují přes Meta Business Suite.'),
      ('Jaký formát videa použít?', 'Na výšku 9:16 pro Reels a Stories a 4:5 pro feed.'),
-     ('Jak dlouhá má být reklama na Instagramu?', 'Podle našich dat 12 až 25 vteřin, organický Reels 7 až 15 vteřin.')],
+     ('Jak dlouhá má být reklama na Instagramu?', 'Podle našich dat 12 až 25 vteřin. Reels na profil může být i delší, když se v něm pořád něco děje.')],
     videos=['magu-nikola', 'tasker-recenze', 'vecirek'], label='Reklama na Instagramu')
 
 page(
     'jak-natocit-reels',
-    'Jak natočit Reels pro firmu: scénář, záběry a délka | Reklo',
-    'Jak natočit Reels na Instagram pro firmu telefonem. Co natočit, jak začít, jak dlouhý má Reels být a jak z jednoho natáčení udělat obsah na celý měsíc.',
+    'Jak natočit Reels pro firmu: co mají společného videa, která se rozjela | Reklo',
+    'Jak natočit Reels pro firmu telefonem. Porovnali jsme videa malých firem, která měla zhruba stokrát víc zhlédnutí než jejich ostatní. Co v nich je, jak začínají a jak mají být dlouhá.',
     'Jak natočit Reels pro firmu',
-    'Reels je dnes nejrychlejší způsob, jak firmu ukázat lidem, kteří vás ještě neznají. Nepotřebujete trendy tance ani drahou techniku. Potřebujete telefon, deset minut a vědět, co natočit.',
-    f'''<h2>Co je dobrý firemní Reels</h2>
-<p>Dobrý Reels je krátký, má jednu myšlenku a ukazuje skutečné lidi a skutečný provoz. Nemusí být vtipný ani virální. Musí být užitečný nebo zajímavý pro člověka, který by u vás mohl nakoupit.</p>
-<h2>Pět typů Reelsů, které fungují skoro v každé firmě</h2>
-{ol(['<b>Jak to vzniká.</b> Výroba, příprava, práce na zakázce. Lidé rádi vidí, co je za oponou.', '<b>Před a po.</b> Proměna, oprava, úklid, úprava. Výsledek je odměna za dokoukání.', '<b>Jeden tip.</b> Jedna užitečná rada z vašeho oboru v patnácti vteřinách.', '<b>Člověk z týmu.</b> Kdo u vás pracuje a co dělá. Buduje důvěru.', '<b>Zákazník.</b> Krátká reakce nebo věta spokojeného zákazníka, se souhlasem.'])}
-<h2>Jednoduchý scénář na 15 vteřin</h2>
-{ol(['0 až 1 s: detail v pohybu, potichu. Ruce, produkt, nástroj.', '1 až 4 s: člověk řekne, o čem video je. Jednou větou.', '4 až 12 s: ukázka, jak to vypadá v praxi.', '12 až 15 s: jedna věta, co má divák udělat nebo si zapamatovat.'])}
-<h2>Pravidla z našich kampaní</h2>
-<p>Organický Reels a reklama se řídí skoro stejnými pravidly. Rozdíl je hlavně v délce: organický post 7 až 15 vteřin, reklama 12 až 25.</p>
-{RULES}
+    'Reels není krátká reklama. Reklama má prodat, Reels má cizí člověk dokoukat a někomu poslat. Podívali jsme se, čím se liší videa malých firem, která se rozjela, od těch, která nikdo neviděl.',
+    f'''<h2>Jak jsme to zjišťovali</h2>
+<p>Vzali jsme profily malých firem: kadeřnictví, autoservis, úklidová firma, topenáři, pekárny, restaurace. Každé video jsme porovnali jen s ostatními videi stejného profilu, takže nerozhodovalo, kolik má kdo sledujících. Vyřadili jsme zaplacený dosah, novinky a známé tváře. Zbyla videa, která měla mnohonásobně víc zhlédnutí než to, co firma běžně dává, nejčastěji padesátkrát až třistakrát.</p>
+<h2>Co mají videa, která se rozjela</h2>
+{REEL_RULES}
+<table><thead><tr><th>Co v něm je</th><th>Rozjelo se (11 videí)</th><th>Běžné (8 videí)</th></tr></thead><tbody>
+<tr><td>Napětí nebo problém v první vteřině</td><td>9</td><td>0</td></tr>
+<tr><td>Něco se mění až do výsledku na konci</td><td>9</td><td>1 až 2</td></tr>
+<tr><td>Někdo vypráví</td><td>9</td><td>3</td></tr>
+<tr><td>Je pro jeden konkrétní typ člověka</td><td>7</td><td>1</td></tr>
+<tr><td>Prodává nebo končí logem</td><td>1</td><td>5</td></tr>
+</tbody></table>
+<p class="note">Je to malý vzorek, rozebíraný ručně. Berte ho jako směr, ne jako zákon. Titulek na začátku měla skoro všechna videa, sám o sobě nerozhodoval.</p>
+<h2>Co psát do popisku</h2>
+<p>U popisků jsme měli čísel víc: 458 videí z osmi profilů. Videa, která v popisku nabízela firmu (cena, „objednejte“, adresa), měla v průměru poloviční zhlédnutí než ostatní videa stejného profilu. Videa s otázkou v popisku byla mezi těmi nejsledovanějšími dvakrát častěji. Do popisku tedy patří otázka na diváka. Adresu a odkaz mají lidé na vašem profilu.</p>
+<h2>Nápady, které má každá firma</h2>
+{ul(['<b>Rada pro jeden typ zákazníka.</b> Ne „Jak pečovat o vlasy“, ale „Když vám řídnou vlasy na temeni“.', '<b>Co se nesmí nebo co lidé dělají špatně.</b> Co u vás odmítnete udělat a proč.', '<b>Od hrozného k hotovému.</b> Opravdu špinavé, rozbité nebo zanedbané. Malý rozdíl nikoho nezajímá.', '<b>Co je uvnitř.</b> Rozebraný stroj, zákulisí kuchyně, co se děje, než přijdou hosté.', '<b>Když se něco nepovede.</b> Dort se cestou zbortil a za hodinu je svatba.', '<b>Situace, kterou zná každý z oboru.</b> Vtip je o divácích, ne o tom, jak jste dobří.'])}
+<h2>Jednoduchý scénář na 40 vteřin</h2>
+{ol(['0 až 2 s: ukážete problém a řeknete, pro koho video je.', '2 až 8 s: proč se to děje nebo co lidé dělají špatně.', '8 až 32 s: tři až pět kroků, u každého jeden záběr a jedna věta.', '32 až 40 s: hotový výsledek vedle toho, jak to vypadalo na začátku. Konec.'])}
+<h2>Čím se Reels liší od reklamy</h2>
+<table><thead><tr><th></th><th>Reels na profil</th><th>Reklama</th></tr></thead><tbody>
+<tr><td>Cíl</td><td>dokoukat a poslat</td><td>kliknout a koupit</td></tr>
+<tr><td>Délka</td><td>vtip 8 až 20 vteřin, rada nebo postup 25 až 70</td><td>12 až 25 vteřin</td></tr>
+<tr><td>Nabídka</td><td>nepatří do videa ani do popisku</td><td>zhruba ve třetině</td></tr>
+<tr><td>Konec</td><td>hned po pointě</td><td>jasná výzva, co udělat</td></tr>
+</tbody></table>
+<p>Co prodává v reklamě, rozebíráme na stránce {link('co-prodava-ve-video-reklamach', 'co prodává ve video reklamách')}.</p>
 <h2>Technika</h2>
-{ul(['Točte na výšku a otřete čočku.', 'Stoupněte si čelem k oknu.', 'Mluvte blízko telefonu, zvuk je důležitější než obraz.', 'Každý záběr pět až deset vteřin a pár vteřin navíc před a po.', 'Titulky dávejte krátké a dole. Spousta lidí kouká bez zvuku.'])}
+{ul(['Točte na výšku a otřete čočku.', 'Stoupněte si čelem k oknu.', 'Mluvte blízko telefonu, zvuk je důležitější než obraz.', 'Každý záběr pět až deset vteřin a pár vteřin navíc před a po.', 'Na začátek dejte krátký titulek, tři až sedm slov.'])}
 <!--videa-->
-<h2>Jak z jednoho natáčení udělat obsah na měsíc</h2>
-<p>Jedno odpoledne s telefonem dá deset až dvacet krátkých záběrů. Z nich jde sestříhat osm až dvanáct Reelsů a k tomu několik verzí reklamy. Reklo to udělá za vás: nahrajete záběry, napíšete pár vět o firmě a dostanete posty s popisky a hashtagy, reklamy ve dvou formátech a scénář, co natočit příště.</p>''',
-    [('Jak dlouhý má být Reels?', 'Organický Reels 7 až 15 vteřin, reklama 12 až 25 vteřin.'),
-     ('Jak často dávat Reels?', 'Dva až tři týdně stačí, pokud jsou pravidelné.'),
-     ('Musím do Reelsu dávat trendovou hudbu?', 'Ne. U firem v našich datech prodával víc člověk, který mluví, než hudba.'),
-     ('Můžu Reels použít jako reklamu?', 'Ano. Reels, který dobře funguje organicky, je dobrý kandidát na reklamu.')],
+<h2>Jak s tím pomůže Reklo</h2>
+<p>Nahrajete záběry z telefonu a napíšete pár vět o firmě. Reklo z nich udělá Reels podle těchto pravidel, reklamy podle pravidel pro reklamu a ke každému natáčení scénář, co natočit příště. Hotový Reels, který už máte, vám ohodnotí zdarma na stránce {link('hodnoceni-reklamy-zdarma', 'hodnocení zdarma')}.</p>''',
+    [('Jak dlouhý má být Reels?', 'Podle děje. Vtip nebo jedna odpověď 8 až 20 vteřin, rada nebo celý postup s hlasem 25 až 70 vteřin. V našem vzorku měla polovina videí, která se rozjela, přes minutu.'),
+     ('Jak často dávat Reels?', 'Dva až tři týdně stačí, pokud jsou pravidelné. Jeden s jasným důvodem, proč ho poslat dál, udělá víc než pět hezkých záběrů.'),
+     ('Musím do Reelsu dávat trendovou hudbu?', 'Ne. Videa, která se rozjela, většinou nesl hlas. Sestřih na hudbu patřil k těm běžným.'),
+     ('Můžu Reels použít jako reklamu?', 'Můžete ho propagovat, aby ho vidělo víc lidí. Na prodej je ale lepší samostatná reklama, řídí se jinými pravidly.')],
     videos=['tasker-detaily', 'magu-julie'], label='Jak natočit Reels pro firmu')
 
 page(
@@ -169,9 +186,10 @@ page(
     f'''<h2>Délky, které u nás fungovaly</h2>
 <table><thead><tr><th>Typ videa</th><th>Délka</th></tr></thead><tbody>
 <tr><td>Reklama na Facebook, Instagram, TikTok</td><td>12 až 25 vteřin</td></tr>
-<tr><td>Organický post, Reels, TikTok</td><td>7 až 15 vteřin</td></tr>
-<tr><td>Kdy zazní nabídka nebo cena</td><td>zhruba v 6. až 8. vteřině</td></tr>
-<tr><td>První vteřina</td><td>detail v pohybu, potichu, bez obličeje a bez loga</td></tr>
+<tr><td>Reels a TikTok na profil: vtip nebo jedna odpověď</td><td>8 až 20 vteřin</td></tr>
+<tr><td>Reels a TikTok na profil: rada nebo celý postup s hlasem</td><td>25 až 70 vteřin</td></tr>
+<tr><td>Kdy v reklamě zazní nabídka nebo cena</td><td>zhruba v 6. až 8. vteřině</td></tr>
+<tr><td>První vteřina reklamy</td><td>detail v pohybu nebo člověk uprostřed děje, potichu a bez loga</td></tr>
 </tbody></table>
 <h2>Proč ne kratší</h2>
 <p>Šestivteřinová reklama nestihne příběh s posunem. Divák uvidí produkt, ale nedozví se, proč by ho měl chtít. Nejvíc nákupů přinášela videa, která měla čas ukázat situaci, změnu a výsledek. Příběh s posunem byl v našich datech nejsilnější faktor ze všech.</p>
@@ -182,31 +200,35 @@ page(
 <h2>Pravidla, která platí bez ohledu na délku</h2>
 {RULES}
 <!--videa-->''',
-    [('Jak dlouhá má být reklama na Instagram?', 'Podle našich dat 12 až 25 vteřin, organický post 7 až 15 vteřin.'),
-     ('Platí to i pro TikTok?', 'Ano, stejný rozsah. Formát 9:16 a začátek, který diváka nenutí okamžitě scrollovat dál.'),
+    [('Jak dlouhá má být reklama na Instagram?', 'Podle našich dat 12 až 25 vteřin.'),
+     ('Jak dlouhý má být Reels na profil?', 'Vtip nebo jedna odpověď 8 až 20 vteřin, rada nebo celý postup s hlasem 25 až 70 vteřin.'),
+     ('Platí to i pro TikTok?', 'U reklam ano, stejný rozsah. Formát 9:16 a začátek, který diváka nenutí okamžitě scrollovat dál.'),
      ('Kdy říct cenu?', 'Až po problému, zhruba v šesté až osmé vteřině.'),
      ('Jak dlouhá může být reklama na Facebooku technicky?', 'Meta povoluje i mnohem delší videa. To, že můžete, ale neznamená, že se to vyplatí.')],
     videos=['tasker-detaily', 'novorocni'], label='Jak dlouhé má být reklamní video')
 
 page(
     'hodnoceni-reklamy-zdarma',
-    'Hodnocení reklamy zdarma: skóre a 3 opravy do pár minut | Reklo',
-    'Nahrajte reklamu, kterou už máte, a zdarma dostanete skóre podle dat z kampaní za přes 300 milionů korun a tři konkrétní opravy, které jí pomůžou prodávat.',
-    'Ohodnoťte svou reklamu zdarma',
-    'Máte reklamu, která nejede, a nevíte proč? Nahrajte ji a do pár minut uvidíte skóre podle dat z kampaní za přes 300 milionů korun a tři konkrétní opravy seřazené podle toho, jak moc pomůžou prodeji.',
+    'Hodnocení reklamy a Reels zdarma: skóre a 3 opravy do pár minut | Reklo',
+    'Nahrajte reklamu nebo Reels, který už máte, a zdarma dostanete skóre a tři konkrétní opravy. Reklamu měříme podle dat z kampaní za přes 300 milionů korun, Reels podle toho, co si lidé posílají.',
+    'Ohodnoťte svou reklamu nebo Reels zdarma',
+    'Máte reklamu, která nejede, nebo Reels, který nikdo nevidí, a nevíte proč? Nahrajte ho a do pár minut uvidíte skóre a tři konkrétní opravy seřazené podle toho, jak moc pomůžou.',
     f'''<h2>Co dostanete</h2>
-{ul(['<b>Skóre 0 až 100</b>, jak bude reklama prodávat.', '<b>Dílčí hodnocení</b>: začátek v první vteřině, příběh, mluvící člověk, množství textu, kdy zazní nabídka, tempo.', '<b>Tři opravy</b>, každá jedna konkrétní věta, co změnit.', 'Výsledek i e-mailem, ať se k němu můžete vrátit.'])}
-<h2>Podle čeho hodnotíme</h2>
+{ul(['<b>Skóre 0 až 100</b>: u reklamy jak bude prodávat, u Reels jestli ho lidé dokoukají a pošlou dál.', '<b>Dílčí hodnocení</b>, ze kterého je vidět, co video brzdí nejvíc.', '<b>Tři opravy</b>, každá jedna konkrétní věta, co změnit.', 'Výsledek i e-mailem, ať se k němu můžete vrátit.'])}
+<h2>Podle čeho hodnotíme reklamu</h2>
 <p>Hodnocení stojí na stejných pravidlech, podle kterých Reklo stříhá reklamy. Vyčetli jsme je z kampaní Vista Resortu, Taskeru a Magu:</p>
 {RULES}
+<h2>Podle čeho hodnotíme Reels a TikTok</h2>
+<p>Co prodává v reklamě, Reelsu škodí. Proto má vlastní stupnici, postavenou na videích malých firem, která se rozjela. Jak jsme je vybírali, popisujeme v návodu {link('jak-natocit-reels', 'jak natočit Reels')}.</p>
+{REEL_RULES}
 <h2>Jak to funguje</h2>
-{ol(['Přihlásíte se e-mailem, heslo nepotřebujete.', 'Nahrajete video, nejvýš 3 minuty a 300 MB.', 'Do pár minut uvidíte skóre a opravy. Zdarma můžete ohodnotit tři reklamy.', 'Když budete chtít, Reklo z ní jedním kliknutím udělá lepší verzi. První máte zdarma.'])}
+{ol(['Přihlásíte se e-mailem, heslo nepotřebujete.', 'Vyberete, jestli jde o reklamu, nebo o Reels, a nahrajete video, nejvýš 3 minuty a 300 MB.', 'Do pár minut uvidíte skóre a opravy. Zdarma můžete ohodnotit tři videa.', 'Když budete chtít, Reklo z něj jedním kliknutím udělá lepší verzi. První máte zdarma.'])}
 <h2>Co skóre neřekne</h2>
-<p>Skóre hodnotí video. Výsledek kampaně ale závisí i na nabídce, cílení a rozpočtu. Skóre vám řekne, kterým videem začít a co na něm opravit, ne kolik přesně prodáte.</p>''',
-    [('Je hodnocení opravdu zdarma?', 'Ano, tři reklamy zdarma a bez karty. Platíte až ve chvíli, kdy chcete, aby vám Reklo reklamy rovnou stříhalo.'),
+<p>Skóre hodnotí video. Výsledek kampaně ale závisí i na nabídce, cílení a rozpočtu a u Reels i na tom, komu ho Instagram ukáže jako prvnímu. Skóre vám řekne, kterým videem začít a co na něm opravit, ne kolik přesně prodáte nebo kolik lidí ho uvidí.</p>''',
+    [('Je hodnocení opravdu zdarma?', 'Ano, tři videa zdarma a bez karty. Platíte až ve chvíli, kdy chcete, aby vám Reklo reklamy rovnou stříhalo.'),
      ('Co se stane s mým videem?', 'Necháme si ho nejvýš 7 dní, abyste z něj mohli jedním kliknutím udělat lepší verzi. Pak ho smažeme a zůstane jen výsledek.'),
      ('Můžu nechat ohodnotit reklamu konkurence?', 'Technicky ano, hodnotíme jakékoli video do tří minut.')],
-    cta='score', label='Hodnocení reklamy zdarma')
+    cta='score', label='Hodnocení reklamy a Reels zdarma')
 
 page(
     'cim-delat-reklamni-videa',
