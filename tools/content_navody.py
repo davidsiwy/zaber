@@ -200,10 +200,46 @@ page(
 <p>Hodnocení stojí na stejných pravidlech, podle kterých Reklo stříhá reklamy. Vyčetli jsme je z kampaní Vista Resortu, Taskeru a Magu:</p>
 {RULES}
 <h2>Jak to funguje</h2>
-{ol(['Přihlásíte se e-mailem, heslo nepotřebujete.', 'Nahrajete video, nejvýš 3 minuty a 300 MB.', 'Do pár minut uvidíte skóre a opravy. Zdarma můžete ohodnotit tři reklamy.'])}
+{ol(['Přihlásíte se e-mailem, heslo nepotřebujete.', 'Nahrajete video, nejvýš 3 minuty a 300 MB.', 'Do pár minut uvidíte skóre a opravy. Zdarma můžete ohodnotit tři reklamy.', 'Když budete chtít, Reklo z ní jedním kliknutím udělá lepší verzi. První máte zdarma.'])}
 <h2>Co skóre neřekne</h2>
 <p>Skóre hodnotí video. Výsledek kampaně ale závisí i na nabídce, cílení a rozpočtu. Skóre vám řekne, kterým videem začít a co na něm opravit, ne kolik přesně prodáte.</p>''',
     [('Je hodnocení opravdu zdarma?', 'Ano, tři reklamy zdarma a bez karty. Platíte až ve chvíli, kdy chcete, aby vám Reklo reklamy rovnou stříhalo.'),
-     ('Co se stane s mým videem?', 'Po ohodnocení ho smažeme. Uložíme jen výsledek.'),
+     ('Co se stane s mým videem?', 'Necháme si ho nejvýš 7 dní, abyste z něj mohli jedním kliknutím udělat lepší verzi. Pak ho smažeme a zůstane jen výsledek.'),
      ('Můžu nechat ohodnotit reklamu konkurence?', 'Technicky ano, hodnotíme jakékoli video do tří minut.')],
     cta='score', label='Hodnocení reklamy zdarma')
+
+page(
+    'cim-delat-reklamni-videa',
+    'Agentura, střihač, CapCut, nebo AI: čím dělat reklamní videa (2026) | Reklo',
+    'Srovnání pěti cest k reklamnímu videu podle ceny, rychlosti a práce, která zůstane na vás. I s tím, kdy se vyplatí agentura a kdy Reklo není dobrá volba.',
+    'Čím dělat reklamní videa: agentura, střihač, CapCut, nebo AI',
+    'Cest k reklamnímu videu je dnes pět a každá se hodí někomu jinému. Srovnali jsme je podle ceny, rychlosti a toho, kolik práce zůstane na vás. A napsali jsme i to, kdy Reklo není dobrá volba.',
+    f'''<h2>Rychlé srovnání</h2>
+<div class="tw"><table><thead><tr><th scope="col">Cesta</th><th scope="col">Cena</th><th scope="col">Jak rychle</th><th scope="col">Co zbyde na vás</th></tr></thead><tbody>
+<tr><th scope="row">Agentura nebo studio</th><td>Zhruba 40 000 Kč měsíčně za 8 krátkých videí, kolem 70 000 Kč za 20</td><td>Dny až týdny</td><td>Zadání, natáčení podle pokynů, schvalování</td></tr>
+<tr><th scope="row">Střihač na volné noze</th><td>Od 1 500 Kč za krátké video</td><td>Dny</td><td>Nápady, výběr záběrů, připomínky</td></tr>
+<tr><th scope="row">CapCut nebo Canva</th><td>Zdarma, v placené verzi stovky korun měsíčně</td><td>Hodiny vaší práce na jedno video</td><td>Všechno</td></tr>
+<tr><th scope="row">AI generátor s umělými lidmi</th><td>Desítky až stovky dolarů měsíčně, zdarma většinou s vodoznakem</td><td>Minuty</td><td>Kontrola, jestli produkt vypadá jako ve skutečnosti</td></tr>
+<tr class="us"><th scope="row">Reklo</th><td>Od 1 990 Kč měsíčně, první video zdarma bez vodoznaku</td><td>Minuty</td><td>Pár záběrů z telefonu nebo adresa webu</td></tr>
+</tbody></table></div>
+<p>Ceny studií a střihačů jsou z veřejných českých ceníků v prosinci 2026, u studií pro případ, že si záběry natočíte sami. S natáčením je to víc. Podrobně to rozepisujeme v článku {link('kolik-stoji-reklamni-video', 'kolik stojí reklamní video')}.</p>
+<h2>Kdy dává smysl agentura</h2>
+<p>Když chcete jeden tým na strategii, natáčení, kampaně i vyhodnocení a máte na to rozpočet. Dobrá agentura vám ušetří přemýšlení. Počítejte s tím, že za tuhle cenu dostanete jednotky videí měsíčně, a zeptejte se, kolik různých konceptů to je. Meta dnes počítá podobné reklamy jako jednu, takže pět obměn stejného videa vám nepomůže.</p>
+<h2>Kdy střihač</h2>
+<p>Když máte hodně natočeného materiálu, víte přesně, co z něj chcete, a stačí vám pár videí měsíčně. Střihač stříhá, co mu zadáte. Vymyslet, čím video začne a co má prodat, zůstává na vás.</p>
+<h2>Kdy CapCut nebo Canva</h2>
+<p>Když vás to baví a máte čas. Šablony vypadají slušně, jen je má každý druhý. Nejvíc času stejně nezabere střih, ale rozhodnout, která věta nebo záběr má být první. To za vás šablona neudělá.</p>
+<h2>Kdy AI generátor</h2>
+<p>Když prodáváte produkt, který se nemění, potřebujete desítky verzí a nevadí vám, že ho ukazuje člověk, který neexistuje. Pro restauraci, hotel, salon nebo řemeslníka se to moc nehodí. Zákazník chce vidět vaše místo a vaše lidi, a pozná, když to nejsou oni.</p>
+<h2>Kdy Reklo</h2>
+<p>Když máte co ukázat, ale nemáte čas to stříhat ani vymýšlet. Nahrajete záběry z telefonu nebo napíšete adresu webu a dostanete reklamy, reels, karusely i příběhy z vlastního materiálu. Každý kus je jiný nápad, má skóre ještě před spuštěním a scénář, co natočit příště. Pravidla vychází z našich kampaní za přes 300 milionů korun, popsali jsme je v článku {link('co-prodava-ve-video-reklamach', 'co prodává ve video reklamách')}.</p>
+<h2>Kdy Reklo není pro vás</h2>
+{ul(['Chcete natáčecí štáb, herce a film na míru.', 'Potřebujete někoho, kdo vám povede rozpočet a nastaví kampaně. My děláme videa, spouštíte je vy nebo vaše agentura.', 'Chcete video s umělou postavou, která mluví místo vás. To schválně neděláme.', 'Nemáte telefon, čím natáčet, ani web s fotkami.'])}
+<h2>Na co se zeptat, než někam zadáte kartu</h2>
+{ul(['<b>Chce zkouška zdarma kartu?</b> Pokud ano, poznamenejte si, kdy se strhne první platba.', '<b>Je video zdarma s vodoznakem?</b> S cizím logem ho do reklamy nedáte.', '<b>Co se stane s nevyužitými kredity?</b> Často propadnou na konci měsíce.', '<b>Jak se předplatné ruší?</b> V aplikaci, nebo musíte někomu psát?', '<b>Kolik stojí úprava?</b> Někde je každá další verze za nové kredity.'])}
+<p>U Rekla to je takhle: kartu u zkoušky nechceme, vodoznak nedáváme, nevyužité tokeny přejdou do dalšího měsíce, pět úprav každého kusu je v ceně a předplatné zrušíte v aplikaci na dvě kliknutí.</p>''',
+    [('Kolik stojí reklamní video od agentury?', 'Podle veřejných českých ceníků z prosince 2026 zhruba 40 000 Kč měsíčně za 8 krátkých videí, když si je natočíte sami. S natáčením je to víc.'),
+     ('Je AI video dost dobré na reklamu?', 'Na jednoduchý produkt může být. U služeb, gastronomie a hotelů prodává skutečné místo a skuteční lidé, proto Reklo nic negeneruje a stříhá jen z vašich záběrů.'),
+     ('Můžu Reklo kombinovat s agenturou?', 'Ano. Reklo dodá videa a agentura spravuje kampaně a rozpočet. Hotové kusy jí pošlete odkazem, schválit je může i bez účtu.'),
+     ('Vyzkouším to bez placení?', 'Ano. První video a karusel jsou zdarma, bez karty a bez vodoznaku. Stačí adresa webu nebo pár záběrů z telefonu.')],
+    videos=['vouchery', 'tasker-auto', 'magu-julie'], label='Agentura, střihač, CapCut, nebo AI', updated='2026-12-22')

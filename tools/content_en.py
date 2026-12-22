@@ -283,9 +283,9 @@ page('free-ad-score',
 <h2>How we score</h2>
 {RULES}
 <h2>How it works</h2>
-{ol(['Sign in with your e-mail, no password needed.', 'Upload a video, up to 3 minutes and 300 MB.', 'Within minutes you see the score and fixes. Three ads are free.'])}''',
+{ol(['Sign in with your e-mail, no password needed.', 'Upload a video, up to 3 minutes and 300 MB.', 'Within minutes you see the score and fixes. Three ads are free.', 'If you like, Reklo makes a better version of it with one click. The first one is free.'])}''',
      [('Is it really free?', 'Yes, three ads free and no card. You only pay if you want Reklo to edit your ads for you.'),
-      ('What happens to my video?', 'We delete it after scoring and keep only the result.')],
+      ('What happens to my video?', 'We keep it for up to 7 days so you can make a better version of it with one click. Then we delete it and keep only the result.')],
      cta='score', label='Free ad score', alt='hodnoceni-reklamy-zdarma', **E)
 
 # ---------- data and costs ----------

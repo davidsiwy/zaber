@@ -55,13 +55,13 @@ VIDEOS_EN = {
 }
 L = {
     'cs': dict(hub='navody', hubName='Návody', videos='Ukázky z našich kampaní', vidIntro='Skutečné reklamy firem naší skupiny, natočené telefonem. Pusťte si je se zvukem.',
-               trial='Chci video zdarma', score='Ohodnotit reklamu, kterou už mám', scoreOnly='Ohodnotit reklamu zdarma', scoreNote='Stačí e-mail, bez karty.',
+               trial='Udělat video zdarma', score='Ohodnotit reklamu, kterou už mám', webPh='www.vasefirma.cz', webL='Adresa vašeho webu', webQ='', webN='Stačí adresa webu, fotky si z něj vezmeme. Vlastní záběry přidáte v dalším kroku. Bez karty a bez vodoznaku.', scoreOnly='Ohodnotit reklamu zdarma', scoreNote='Stačí e-mail, bez karty.',
                boxH='Vyzkoušejte to na svých záběrech', boxP='Nahrajte pár záběrů z telefonu a za pár minut máte první reklamu zdarma, se skóre a scénářem, co natočit příště. Reklo stříhá podle toho, co nám v kampaních za přes 300 milionů korun skutečně prodávalo.',
                faq='Časté otázky', related='Mohlo by vás zajímat', updated='Reklo, aktualizováno', login='Přihlásit', free='Video zdarma', pricing='Ceník', terms='Obchodní podmínky', privacy='Ochrana osobních údajů',
                termsUrl='/podminky.html', privacyUrl='/ochrana-udaju.html', home='/', footer='Službu provozuje STRACTLY s.r.o., IČO 08314641, Nad Hliníkem 1202/2, 150 00 Praha 5.', crumbs='Drobečková navigace',
                locale='cs_CZ', switch=('/en/guides/', 'English', 'en'), q=''),
     'en': dict(hub='en/guides', hubName='Guides', videos='Examples from our campaigns', vidIntro='Real ads from our own companies: Vista Resort, the Tasker app and the Magu online store.',
-               trial='Get a free video', score='Score an ad I already have', scoreOnly='Score my ad for free', scoreNote='Just an e-mail, no card.',
+               trial='Make my free video', score='Score an ad I already have', webPh='www.yourcompany.com', webL='Your website address', webQ='<input type="hidden" name="lang" value="en">', webN='Your website is enough, we take the photos from it. Add your own clips in the next step. No card, no watermark.', scoreOnly='Score my ad for free', scoreNote='Just an e-mail, no card.',
                boxH='Try it on your own footage', boxP='Upload a few clips from your phone and within minutes you get your first ad for free, with a score and a script for your next shoot. Reklo edits by what actually sold in our own campaigns, more than $13 million of ad spend.',
                faq='Frequently asked questions', related='You might also like', updated='Reklo, updated', login='Sign in', free='Free video', pricing='Pricing', terms='Terms of service', privacy='Privacy policy',
                termsUrl='/en/terms.html', privacyUrl='/en/privacy.html', home='/en/', footer='Reklo is run by STRACTLY s.r.o., company ID 08314641, Nad Hliníkem 1202/2, 150 00 Prague 5, Czech Republic.', crumbs='Breadcrumb',
@@ -126,7 +126,10 @@ def page(slug, title, desc, h1, lead, body, faq, videos=(), cta='trial', kind='n
     if cta == 'score':
         cta_html = f'<a class="btn" href="{APP}/hodnoceni{t["q"]}">{t["scoreOnly"]}</a><span>{t["scoreNote"]}</span>'
     else:
-        cta_html = f'<a class="btn" href="{SITE}{t["home"]}#top">{t["trial"]}</a><a class="btn btn-2" href="{APP}/hodnoceni{t["q"]}">{t["score"]}</a>'
+        # The address goes straight to the app, which reads the website and makes the first video from it.
+        cta_html = (f'<form class="webf" action="{APP}/prihlaseni" method="get"><input type="text" name="web" inputmode="url" autocomplete="url" autocapitalize="none" spellcheck="false" maxlength="200" placeholder="{t["webPh"]}" aria-label="{t["webL"]}">'
+                    f'<input type="hidden" name="utm_source" value="navod"><input type="hidden" name="utm_campaign" value="{esc(slug.split("/")[-1])}">{t["webQ"]}<button class="btn" type="submit">{t["trial"]}</button></form>'
+                    f'<p class="webn">{t["webN"]} <a href="{APP}/hodnoceni{t["q"]}">{t["score"]}</a></p>')
     faq_html = ''.join(f'<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q, a in faq)
     doc = f'''<!doctype html>
 <html lang="{lang}">

@@ -38,7 +38,7 @@ POLICY = [
     ('media-src', ["'self'"]),
     ('font-src', ["'self'"]),
     ('connect-src', ["'self'"] + API + GA + CLARITY + META + GOOGLE),
-    ('frame-src', ['https://td.doubleclick.net', 'https://www.googletagmanager.com', 'https://www.facebook.com']),
+    ('frame-src', ['https://app.reklo.cz', 'https://td.doubleclick.net', 'https://www.googletagmanager.com', 'https://www.facebook.com']),
     ('worker-src', ["'self'", 'blob:']),
     ('manifest-src', ["'self'"]),
     ('object-src', ["'none'"]),

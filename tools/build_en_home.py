@@ -58,11 +58,10 @@ s = s.replace('href="https://app.reklo.cz/hodnoceni"', 'href="https://app.reklo.
 # Script strings
 for a, b in [
     ("var APP='https://app.reklo.cz';", "var APP='https://app.reklo.cz';var LQ='&lang=en';"),
-    ("function plural(n){return n===1?'1 soubor vybraný':(n>=2&&n<=4?n+' soubory vybrané':n+' souborů vybraných')}", "function plural(n){return n===1?'1 file selected':n+' files selected'}"),
-    ("cnt.textContent=n?plural(n):'Vybrat záběry'", "cnt.textContent=n?plural(n):'Choose clips'"),
-    ("'Doplňte e-mail, kam vám videa pošleme.'", "'Enter the e-mail where we should send your videos.'"),
-    ("APP+'/prihlaseni?email='+encodeURIComponent(mail.value)", "APP+'/prihlaseni?email='+encodeURIComponent(mail.value)+LQ"),
-    ("'Nahrávání spouštíme brzy. Vaše soubory ani e-mail se zatím nikam neodeslaly.'", "'Uploads are opening soon. Nothing has been sent yet.'"),
+    ("APP+'/prihlaseni?'+q+(UTM?'&'+UTM:'')", "APP+'/prihlaseni?'+q+LQ+(UTM?'&'+UTM:'')"),
+    ("'Napište adresu webu, třeba www.vasefirma.cz.'", "'Enter a website address, for example www.yourcompany.com.'"),
+    ("'Sociální sítě přečíst neumíme. Napište adresu webu, nebo níž vyberte vlastní záběry.'", "'We cannot read social networks. Enter your website, or choose your own clips below.'"),
+    ("'Připravujeme vaše záběry…'", "'Preparing your clips…'"),
     ("a.href=APP+'/objednat?tarif='+p;", "a.href=APP+'/objednat?tarif='+p+LQ;"),
     ("var u=APP+'/objednat?tarif='+(r?r.value:'start');", "var u=APP+'/objednat?tarif='+(r?r.value:'start')+LQ;"),
     ("currency:'CZK'", "currency:'USD'"),

@@ -37,3 +37,8 @@ table{width:100%;border-collapse:collapse;font-size:.9375rem;margin:8px 0}th,td{
 .hub li{margin:0;max-width:none}.hub a{display:block;height:100%;padding:18px;border:1px solid #2b2b2b;border-radius:14px;background:#0d0d0d;text-decoration:none}
 .hub a:hover{border-color:#555}.hub b{display:block;color:#fff;font-size:1.0625rem;margin-bottom:6px}.hub span{color:#a6a6a6;font-size:.9375rem;line-height:1.5}
 .note{padding:16px 18px;border-left:3px solid #CFE0F0;background:#0d0d0d;border-radius:0 10px 10px 0}
+.webf{display:flex;gap:8px;width:100%;max-width:620px;padding:8px;background:#141414;border:1px solid #2b2b2b;border-radius:18px}.webf input[type=text]{flex:1;min-width:0;height:52px;padding:0 16px;background:#000;border:1px solid #2b2b2b;border-radius:12px;color:#fff;font:inherit}.webf input::placeholder{color:#8c8c8c}.webf .btn{border-radius:12px}
+.webn{margin:0;font-size:.9375rem;color:#a6a6a6}@media(max-width:560px){.webf{flex-direction:column}.webf input[type=text]{flex:none}}
+.tw{overflow-x:auto}.tw table{min-width:640px}.tw tr.us th,.tw tr.us td{color:#fff;background:#0f1614}
+.webf .btn{font:inherit;font-weight:700;border:0;cursor:pointer}
+@media(max-width:560px){.top .in{gap:10px}.top .login{margin-right:8px}.top .logo+.login{display:none}.top .btn-s{padding:0 12px;font-size:.875rem}.top .logo svg{height:23px}}
