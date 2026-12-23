@@ -199,8 +199,8 @@ page('how-to-make-reels-for-business',
      'How to make Reels for your business',
      'A Reel is not a short ad. An ad has to sell, a Reel has to be watched to the end by a stranger and sent to somebody. We measured on thousands of short videos what really keeps people watching, and what is just a myth.',
      f'''<h2>How we found out</h2>
-<p>We went through three sources, and in none of them did the number of followers matter:</p>
-{ul(['<b>2,469 short videos where we know how long people really watched.</b> A computer measured their cuts, length, light, colours, movement, sound, what is in the picture and how pretty it is. We scored 240 of them, picked at random, one by one and blind, without knowing the result.', '<b>119 videos of eleven small companies</b> on TikTok: their hits against their ordinary videos.', '<b>92,242 posts of 4,271 local companies</b>: what the caption does. Every company was compared only with itself.'])}
+<p>We went through four sources, and in none of them did the number of followers matter:</p>
+{ul(['<b>2,469 short videos where we know how long people really watched.</b> A computer measured their cuts, length, light, colours, movement, sound, what is in the picture and how pretty it is. We scored 240 of them, picked at random, one by one and blind, without knowing the result.', '<b>119 videos of eleven small companies</b> on TikTok: their hits against their ordinary videos.', '<b>92,242 posts of 4,271 local companies</b>: what the caption does. Every company was compared only with itself.', '<b>21,535 posts from hotels and spas</b>: what people send on and what they save.'])}
 <h2>What keeps people watching</h2>
 {REEL_RULES}
 <table><thead><tr><th>How many videos held people</th><th>If yes</th><th>If not</th></tr></thead><tbody>
@@ -224,6 +224,11 @@ page('how-to-make-reels-for-business',
 <p class="note">A computer sorted the videos by what is in the picture. There are 41 to 84 of them in each row, so treat it as a direction, not an exact number.</p>
 <h2>A pretty video and a video that keeps people are two different things</h2>
 <p>Of the prettiest fifth of the videos 35% held people, of the least pretty fifth 63%. An ordinary picture with a strong story held people in 18 videos out of 20, pretty shots without a story in none of 11. It does not mean you should film ugly. It means that beauty cannot replace a story, and that you have to decide in advance what you want from the video.</p>
+<h2>When you are a place people go to</h2>
+<p>A hotel, a spa, a restaurant, a café or a venue has the easiest way to spread: a tip where to go. Among posts from hotels and spas, "hidden gem" tips were sent on almost three times as often as the others (7 in a thousand views against 2.4) and saved almost twice as often. There were 82 of them, so take it as a direction.</p>
+{ol(['The first picture is the strongest one you have, best with a person in it.', 'With it one short line a stranger would not expect: "This café used to be a pharmacy."', 'Then four to six shots of about two seconds. Each shows one more thing people would enjoy there.', 'At the end the name and the town, so people know where to go.'])}
+<h2>Do not act anything out</h2>
+<p>A made-up dialogue written over pretty shots ("Customer: It makes a funny noise. Us: That is the engine.") fools nobody and it is embarrassing. The same goes for a joke that does not happen in the shot. Write one true line about what can really be seen and leave the rest to the picture. A funny video only works when something funny really happened.</p>
 <h2>What hardly matters</h2>
 <p>The number of cuts, the length up to a minute, light and colours. Videos without a single cut held people in 47% of cases, videos with eight or more cuts in 56%. Seven seconds or fifty made almost no difference. So neither fast editing nor an expensive camera can replace a story.</p>
 <h2>Why one video takes off and another does not</h2>
@@ -231,20 +236,20 @@ page('how-to-make-reels-for-business',
 <h2>What to write in the caption</h2>
 <p>The same company got a fifth fewer views when the caption asked for a reaction ("comment", "tag"), a sixth fewer when it was longer than 220 characters and an eighth fewer when it offered a sale. A question neither helped nor hurt. A specific tip did help: an eighth more views and a fifth more saves. So write one short sentence that adds something to the video. People find your address and link on your profile.</p>
 <h2>When you want a brand, not a hit</h2>
-<p>A hotel, an architect or a studio often wants no jokes and no tension. They want people to remember what it feels like at their place. That is a different video and it is measured differently:</p>
+<p>A hotel, an architect or a studio often does not care about chasing views. They want people to remember what it feels like at their place. That is a different video and it is measured differently:</p>
 {ul(['<b>One feeling.</b> Calm after arrival, care, pride in the craft. Throw out what does not serve it.', '<b>A person, a place and a small event.</b> Somebody lays the table, turns on the light and leaves. A parade of pretty details is not enough.', '<b>Hardly any words.</b> Three short lines at most, calm music and the sound of the place.', '<b>The same light.</b> All shots should look like one day.', '<b>Your name at the end.</b> Quietly, for two seconds, on the last picture.'])}
 <p>In Reklo you choose with every order whether the posts should spread or build your brand. The same footage makes two different videos, and each has its own score.</p>
 <h2>A simple 40-second script</h2>
 {ol(['0 to 2 s: show the problem and say who the video is for.', '2 to 8 s: why it happens or what people do wrong.', '8 to 32 s: three to five steps, one shot and one sentence each.', '32 to 40 s: the finished result next to what it looked like at the start. End.'])}
 <h2>Technique</h2>
-{ul(['Film vertically and wipe the lens.', 'Face the window.', 'Speak close to the phone, sound matters more than picture.', 'Each clip five to ten seconds, with a few spare seconds before and after.', 'Put a short title at the start, three to seven words.'])}
+{ul(['Film vertically and wipe the lens.', 'Face the window.', 'Speak close to the phone, sound matters more than picture.', 'Each clip five to ten seconds, with a few spare seconds before and after.', 'Put a short title at the start, two to seven words.'])}
 <!--videa-->
 <h2>How Reklo helps</h2>
 <p>Upload clips from your phone and write a few lines about your business. Reklo makes Reels by these rules, ads by the rules for ads, and a script for what to film next. It also scores a Reel you already have, for free, at {link('free-ad-score', 'free score')}.</p>''',
-     [('How long should a Reel be?', 'It depends on the story. A joke or one answer 8 to 20 seconds, advice or a whole process with a voice 25 to 70 seconds. Length alone hardly matters: videos under seven seconds held people in 43% of cases, videos between half a minute and a minute in 55%.'),
+     [('How long should a Reel be?', 'It depends on the story. A tip where to go or one answer 10 to 20 seconds, advice or a whole process with a voice 25 to 70 seconds. Length alone hardly matters: videos under seven seconds held people in 43% of cases, videos between half a minute and a minute in 55%.'),
       ('How often should I post?', 'Two or three a week is enough if you are consistent. One with a clear reason to send it on does more than five pretty shots.'),
       ('Do I need trending music?', 'No. It matters more that there is sound from the very first second. And people scroll past a montage set to music without a story, whatever is playing.')],
-     videos=['tasker-detaily', 'magu-julie'], label='How to make Reels', alt='jak-natocit-reels', **E)
+     videos=['tasker-detaily', 'magu-julie'], label='How to make Reels', alt='jak-natocit-reels', updated='2026-12-22', **E)
 
 page('tiktok-ads-for-business',
      'TikTok ads for business: how to start and what to film | Reklo',
@@ -290,7 +295,7 @@ page('how-long-should-a-video-ad-be',
      f'''<h2>Lengths that worked for us</h2>
 <table><thead><tr><th>Video</th><th>Length</th></tr></thead><tbody>
 <tr><td>Ad on Facebook, Instagram, TikTok</td><td>12 to 25 seconds</td></tr>
-<tr><td>Reel or TikTok on your profile: a joke or one answer</td><td>8 to 20 seconds</td></tr>
+<tr><td>Reel or TikTok on your profile: a tip where to go or one answer</td><td>10 to 20 seconds</td></tr>
 <tr><td>Reel or TikTok on your profile: advice or a whole process with a voice</td><td>25 to 70 seconds</td></tr>
 <tr><td>When the offer or price lands</td><td>around the 6th to 8th second</td></tr>
 <tr><td>The first second</td><td>a detail in motion, quiet, no face, no logo</td></tr>
@@ -302,9 +307,9 @@ page('how-long-should-a-video-ad-be',
 <h2>Rules that apply at any length</h2>
 {RULES}
 <!--videa-->''',
-     [('How long should an Instagram ad be?', '12 to 25 seconds in our data. A Reel on your profile: 8 to 20 seconds for a joke or one answer, 25 to 70 seconds for advice or a whole process with a voice.'),
+     [('How long should an Instagram ad be?', '12 to 25 seconds in our data. A Reel on your profile: 10 to 20 seconds for a tip where to go or one answer, 25 to 70 seconds for advice or a whole process with a voice.'),
       ('When should I mention the price?', 'After the problem, around the sixth to eighth second.')],
-     videos=['tasker-detaily', 'novorocni'], label='How long a video ad should be', alt='jak-dlouhe-ma-byt-reklamni-video', **E)
+     videos=['tasker-detaily', 'novorocni'], label='How long a video ad should be', alt='jak-dlouhe-ma-byt-reklamni-video', updated='2026-12-22', **E)
 
 page('free-ad-score',
      'Free ad and Reel score: a score and 3 fixes in minutes | Reklo',

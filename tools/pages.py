@@ -311,16 +311,16 @@ RULES_EN = ol(RULES_EN_LIST)
 REEL_RULES = ol([
     '<b>Je na co čekat.</b> Tohle rozhoduje nejvíc. Povede se to? Co je uvnitř? Jak to bude vypadat? Odpověď přijde až na konci. Když jdou záběry prohodit a nic se nestane, je to sestřih a ten lidé přejedou.',
     '<b>Víte, kdo to pošle komu.</b> Reels se šíří tím, že ho lidé posílají. Vyberte jednoho konkrétního člověka: „Tip pro ty, kteří plešatí“, „Pokud často jezdíte na rezervu“.',
-    '<b>Problém v první vteřině.</b> Zákaz, otázka, něco rozbitého nebo špinavého, začátek děje. K tomu krátký titulek a zvuk, který hraje hned naplno. Ne pozdrav, logo ani hezký celek.',
-    '<b>Hlas, když má co vyprávět.</b> Vy mluvíte a ruce, postup a detaily běží přes to. Když nemluvíte, stačí ruce při práci a krátká věta u každého kroku.',
+    '<b>Nejsilnější obraz a jedna krátká věta.</b> Otázka, něco rozbitého nebo špinavého, začátek děje, nebo místo, u kterého se člověk zastaví. K tomu titulek do sedmi slov a zvuk, který hraje hned naplno. Ne pozdrav ani logo.',
+    '<b>Hlas, když má co vyprávět.</b> Vy mluvíte a ruce, postup a detaily běží přes to. Když nemluvíte, nechte mluvit obraz: titulek a nejvýš tři krátké popisky.',
     '<b>Neprodáváte.</b> Žádná cena, žádné „objednejte“, žádné logo na konci. Službu ukažte nejvýš jako řešení.',
     '<b>Konec hned po pointě.</b> Žádné loučení. Video skončí odpovědí nebo hotovým výsledkem.',
 ])
 REEL_RULES_EN = ol([
     '<b>There is something to wait for.</b> This matters most. Will it work? What is inside? How will it look? The answer comes at the end. If you can swap the shots and nothing happens, it is a montage, and people scroll past those.',
     '<b>You know who will send it to whom.</b> Reels spread because people send them. Pick one kind of person: "A tip for men who are losing hair", "If you often drive on an empty tank".',
-    '<b>The problem in the first second.</b> A ban, a question, something broken or dirty, the start of the action. Add a short title and sound that plays at full volume right away. Not a greeting, a logo or a pretty wide shot.',
-    '<b>A voice, when it has something to tell.</b> You talk while hands, steps and details run over it. If you do not talk, hands at work and one short line per step are enough.',
+    '<b>Your strongest picture and one short line.</b> A question, something broken or dirty, the start of the action, or a place that makes people stop. Add a title of up to seven words and sound that plays at full volume right away. Not a greeting or a logo.',
+    '<b>A voice, when it has something to tell.</b> You talk while hands, steps and details run over it. If you do not talk, let the picture do it: a title and three short labels at most.',
     '<b>You are not selling.</b> No price, no "order now", no logo at the end. Show your service as the solution at most.',
     '<b>It ends right after the point.</b> No goodbyes. The video stops on the answer or the finished result.',
 ])
