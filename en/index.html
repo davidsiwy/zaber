@@ -232,6 +232,8 @@ mark{background:none;color:var(--copper-text);padding:0}
 
 /* z adresy webu */
 .zw{display:grid;grid-template-columns:minmax(0,29fr) minmax(0,20fr) minmax(0,20fr) minmax(0,31fr);gap:clamp(20px,2.3vw,30px);align-items:start;margin-top:44px}
+.zw.one{grid-template-columns:minmax(0,29fr) minmax(0,21fr) minmax(0,50fr)}
+.zw.one .zw-run img{flex-basis:56%}
 .zw-adr{display:flex;align-items:center;gap:10px;height:54px;padding:0 18px;border:1.5px solid #000;border-radius:14px;background:#fff;font-weight:600}
 .zw-adr svg{flex:none;color:var(--ink-mute)}
 .zw-pics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:10px}
@@ -261,15 +263,18 @@ mark{background:none;color:var(--copper-text);padding:0}
 .zw-say dd{max-width:66ch;margin-top:2px;color:#333}
 @media (max-width:960px){
   .zw{grid-template-columns:minmax(0,5fr) minmax(0,5fr) minmax(0,8fr)}
+  .zw.one{grid-template-columns:minmax(0,5fr) minmax(0,12fr)}
   .zw-in{grid-column:1/-1}
   .zw-pics{grid-template-columns:repeat(8,minmax(0,1fr))}
 }
 @media (max-width:640px){
   .zw{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 14px}
+  .zw.one{grid-template-columns:minmax(0,1fr)}
+  .zw.one .zw-vid{width:min(100%,264px)}
   .zw-pics{grid-template-columns:repeat(4,minmax(0,1fr))}
   .zw-kar{order:-1;grid-column:1/-1}.zw-in{order:-2}
   .zw-run{margin-inline:calc(var(--pad)*-1);padding-inline:var(--pad);scroll-padding-inline:var(--pad);border-radius:0}
-  .zw-run img{flex-basis:84%}
+  .zw-run img,.zw.one .zw-run img{flex-basis:84%}
   .zw-kar button{display:none}
   .zw-say{grid-template-columns:minmax(0,1fr)}
 }
@@ -918,8 +923,8 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});})();
   <section class="sec" id="z-webu">
     <div class="wrap">
       <h2>All of this came from a website address</h2>
-      <p class="sub">We typed in www.vistaresort.cz and nothing else. Reklo read what the resort sells, picked photos and videos from its pages and made an ad, a reel and a carousel in about five minutes. Then we clicked “Different words” on two of them. Nothing was edited by hand.</p>
-      <div class="zw">
+      <p class="sub">We typed in www.vistaresort.cz and nothing else. Reklo read what the resort sells, picked photos and videos from its pages and made an ad and a carousel in about five minutes. Then we clicked “Different words” once on each. Nothing was edited by hand.</p>
+      <div class="zw one">
         <div class="zw-in">
           <p class="zw-adr"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><rect x="3.5" y="8" width="11" height="7.5" rx="1.6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M6 8V5.8a3 3 0 016 0V8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>www.vistaresort.cz</p>
           <ul class="zw-pics" aria-hidden="true"><li><img src="/media/z-webu/z1.jpg" alt="" loading="lazy" width="160" height="160"><b>0:16</b></li><li><img src="/media/z-webu/z2.jpg" alt="" loading="lazy" width="160" height="160"><b>0:29</b></li><li><img src="/media/z-webu/z3.jpg" alt="" loading="lazy" width="160" height="160"></li><li><img src="/media/z-webu/z4.jpg" alt="" loading="lazy" width="160" height="160"></li><li><img src="/media/z-webu/z5.jpg" alt="" loading="lazy" width="160" height="160"></li><li><img src="/media/z-webu/z6.jpg" alt="" loading="lazy" width="160" height="160"></li><li><img src="/media/z-webu/en-z7.jpg" alt="" loading="lazy" width="160" height="160"></li><li><img src="/media/z-webu/z8.jpg" alt="" loading="lazy" width="160" height="160"></li></ul>
@@ -932,10 +937,6 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});})();
           <div class="frame"><video data-src="/media/z-webu/en-reklama.mp4" data-poster="/media/z-webu/en-reklama.jpg" muted loop playsinline preload="none" aria-label="Ad This is still Prague, made by Reklo from a website address"></video></div>
           <figcaption><span>Ad<br><small>This is still Prague</small></span><b>63<small>/100</small></b></figcaption>
         </figure>
-        <figure class="zw-vid">
-          <div class="frame"><video data-src="/media/z-webu/en-reel.mp4" data-poster="/media/z-webu/en-reel.jpg" muted loop playsinline preload="none" aria-label="Reel The introvert's fever, made by Reklo from a website address"></video></div>
-          <figcaption><span>Reel<br><small>The introvert's fever</small></span><b>68<small>/100</small></b></figcaption>
-        </figure>
         <figure class="zw-kar">
           <div class="zw-run" id="zw-run" tabindex="0" role="group" aria-label="Carousel, 8 images, swipe sideways"><img src="/media/z-webu/en-k1.jpg" alt="This is eight minutes from central Prague" width="720" height="900" loading="lazy"><img src="/media/z-webu/en-k2.jpg" alt="This forest is in Prague 5" width="720" height="900" loading="lazy"><img src="/media/z-webu/en-k3.jpg" alt="Start in the sauna with a view" width="720" height="900" loading="lazy"><img src="/media/z-webu/en-k4.jpg" alt="Cool off with a swim outdoors" width="720" height="900" loading="lazy"><img src="/media/z-webu/en-k5.jpg" alt="Then lie down by the pond" width="720" height="900" loading="lazy"><img src="/media/z-webu/en-k6.jpg" alt="If it rains, relax in here" width="720" height="900" loading="lazy"><img src="/media/z-webu/en-k7.jpg" alt="Before you pick a day: in summer up to 18 guests, weekdays cost less than weekends, a gift voucher works any day, prices are in the caption" width="720" height="900" loading="lazy"><img src="/media/z-webu/en-k8.jpg" alt="Which day would you like to come?" width="720" height="900" loading="lazy"></div>
           <button type="button" data-run="-1" aria-controls="zw-run" aria-label="Previous image"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M11 3L5 9l6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
@@ -946,7 +947,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});})();
       <div class="zw-say">
         <div><h3>Reklo looks at every piece once more, through a stranger's eyes</h3></div>
         <dl>
-          <div><dt>Would they stop at the carousel?</dt><dd>“Yes, because ‘eight minutes from central Prague’ over a photo of a forest surprised me, although the dark lower half of the picture hides the pond it talks about.”</dd></div><div><dt>What did they not understand?</dt><dd>“Image 7: it says weekdays cost less, but there is no price in the images, I have to look for it in the caption.”</dd></div><div><dt>Who would they send the reel to?</dt><dd>“I'd send it to my friend who always cancels at the last minute, because the fever that fades with every message is exactly her.”</dd></div>
+          <div><dt>Would they stop at the carousel?</dt><dd>“Yes, because ‘eight minutes from central Prague’ over a photo of a forest surprised me, although the dark lower half of the picture hides the pond it talks about.”</dd></div><div><dt>What did they not understand?</dt><dd>“Image 7: it says weekdays cost less, but there is no price in the images, I have to look for it in the caption.”</dd></div>
         </dl>
       </div>
       <p class="mid-cta"><a class="btn" href="#top">Try it with your website</a><span>A video and a carousel for free, no card.</span></p>

@@ -34,7 +34,7 @@ def section(l):
     <div class="wrap">
       <h2>{D['nadpis']}</h2>
       <p class="sub">{D['uvod']}</p>
-      <div class="zw">
+      <div class="zw{'' if 'reel' in D else ' one'}">
         <div class="zw-in">
           <p class="zw-adr">{LOCK}www.vistaresort.cz</p>
           <ul class="zw-pics" aria-hidden="true">{pics}</ul>
@@ -43,7 +43,7 @@ def section(l):
           <h3>{t['brief']}</h3>
           <p>{D['zadani']}</p>
         </div>
-{vid('reklama')}{vid('reel')}        <figure class="zw-kar">
+{vid('reklama')}{vid('reel') if 'reel' in D else ''}        <figure class="zw-kar">
           <div class="zw-run" id="zw-run" tabindex="0" role="group" aria-label="{t['slides'].format(n=n)}">{slides}</div>
           <button type="button" data-run="-1" aria-controls="zw-run" aria-label="{t['prev']}">{ARW("M11 3L5 9l6 6")}</button>
           <button type="button" data-run="1" aria-controls="zw-run" aria-label="{t['next']}">{ARW("M7 3l6 6-6 6")}</button>

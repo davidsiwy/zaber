@@ -1,6 +1,6 @@
 {
  "nadpis": "All of this came from a website address",
- "uvod": "We typed in www.vistaresort.cz and nothing else. Reklo read what the resort sells, picked photos and videos from its pages and made an ad, a reel and a carousel in about five minutes. Then we clicked “Different words” on two of them. Nothing was edited by hand.",
+ "uvod": "We typed in www.vistaresort.cz and nothing else. Reklo read what the resort sells, picked photos and videos from its pages and made an ad and a carousel in about five minutes. Then we clicked “Different words” once on each. Nothing was edited by hand.",
  "zdroje": [
   "0:16",
   "0:29",
@@ -64,12 +64,6 @@
   "proc": "The first line makes people curious because the forest doesn't look like Prague, and the second tells them right away it's a spa. What holds it back is that nobody appears in the footage: film a guest stepping into the pond or walking out of the sauna, plus someone from your team saying in one sentence what the four hours are like.",
   "poznamka": "The real rating of an ad made only from the website. When we added one clip of somebody talking for the same resort, the ad scored 72."
  },
- "reel": {
-  "druh": "Reel",
-  "nazev": "The introvert's fever",
-  "popis": "Reel The introvert's fever, made by Reklo from a website address",
-  "skore": 68
- },
  "karusel": {
   "druh": "Carousel, 8 images",
   "nazev": "Four quiet hours in Prague",
@@ -93,10 +87,6 @@
   [
    "What did they not understand?",
    "“Image 7: it says weekdays cost less, but there is no price in the images, I have to look for it in the caption.”"
-  ],
-  [
-   "Who would they send the reel to?",
-   "“I'd send it to my friend who always cancels at the last minute, because the fever that fades with every message is exactly her.”"
   ]
  ],
  "dovetek": "A video and a carousel for free, no card."

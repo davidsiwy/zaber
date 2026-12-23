@@ -1,6 +1,6 @@
 {
  "nadpis": "Tohle vzniklo jen z adresy webu",
- "uvod": "Napsali jsme www.vistaresort.cz a nic dalšího. Reklo si přečetlo, co resort prodává, vybralo z jeho stránek fotky a videa a udělalo z nich reklamy, reely a karusely. Tady jsou tři z nich. Každá sada trvala pět až šest minut a ručně jsme na nich nezměnili nic.",
+ "uvod": "Napsali jsme www.vistaresort.cz a nic dalšího. Reklo si přečetlo, co resort prodává, vybralo z jeho stránek fotky a videa a udělalo z nich reklamy a karusely. Tady jsou dvě ukázky. Každá sada trvala pět až šest minut a ručně jsme na nich nezměnili nic.",
  "zdroje": [
   "0:16",
   "0:29",
@@ -61,12 +61,6 @@
   "proc": "Video stojí na jednom překvapení: dům v lese vypadá jako výlet na hory, a přitom je na Praze 5. Nejvíc mu chybí lidé, proto příště natočte hosta, jak vychází ze sauny a lehá si k vodě, nebo někoho od vás, kdo na kameru řekne, jak čtyřhodinový vstup probíhá.",
   "poznamka": "Skutečné hodnocení reklamy, která vznikla jen z webu. Když jsme pro stejný resort přidali jeden záběr, kde někdo mluví, dostala reklama 72."
  },
- "reel": {
-  "druh": "Reel",
-  "nazev": "Řízky na cestu",
-  "popis": "Reel Řízky na cestu, který Reklo udělalo z adresy webu",
-  "skore": 67
- },
  "karusel": {
   "druh": "Karusel, 8 obrázků",
   "nazev": "Rozpis na čtyři hodiny",
@@ -90,10 +84,6 @@
   [
    "Čemu v ní nerozuměl?",
    "„Slovo biotop nemusí každý pochopit, není jasné, jestli se v té vodě dá koupat.“"
-  ],
-  [
-   "Komu by poslal reel?",
-   "„Poslal bych to partnerce, protože já jsem přesně ten, kdo na každý výlet smaží řízky, a rovnou bychom se mohli domluvit na saunu.“"
   ]
  ],
  "dovetek": "Video i karusel zdarma, bez karty."
