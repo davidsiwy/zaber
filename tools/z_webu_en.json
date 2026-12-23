@@ -1,6 +1,6 @@
 {
  "nadpis": "All of this came from a website address",
- "uvod": "We typed in www.vistaresort.cz and nothing else. Reklo read what the resort sells, picked photos and videos from its pages and made an ad, a reel and a carousel. It took about five minutes and we did not change a thing by hand.",
+ "uvod": "We typed in www.vistaresort.cz and nothing else. Reklo read what the resort sells, picked photos and videos from its pages and made an ad, a reel and a carousel in about five minutes. Then we clicked “Different words” on two of them. Nothing was edited by hand.",
  "zdroje": [
   "0:16",
   "0:29",
@@ -18,33 +18,33 @@
  "zadani": "“We offer 4 hours in our private wellness in the Košíře forest park, with a natural swimming pond, 3 saunas, a steam room and a jacuzzi, less than 8 minutes from central Prague.”",
  "reklama": {
   "druh": "Ad",
-  "nazev": "My calendar says dentist",
-  "popis": "Ad My calendar says dentist, made by Reklo from a website address",
-  "skore": 57,
+  "nazev": "This is still Prague",
+  "popis": "Ad This is still Prague, made by Reklo from a website address",
+  "skore": 63,
   "dily": [
    [
-    "Story with a turn",
-    60
+    "A story or a reason to buy",
+    58
    ],
    [
     "Person talking",
-    27
+    25
    ],
    [
     "First-second hook",
-    64
+    60
    ],
    [
     "Pace",
-    74
+    80
    ],
    [
     "When the offer lands",
-    76
+    86
    ],
    [
-    "Amount of on-screen text",
-    38
+    "Words on screen",
+    82
    ]
   ],
   "karta": [
@@ -61,7 +61,7 @@
     "Nobody speaks in it"
    ]
   ],
-  "proc": "The fake “dentist” appointment is a joke anyone with a packed calendar gets right away, and it leads naturally to four quiet hours and a clear weekday price. What holds it back is that nobody appears or speaks: film one person on a phone telling this story in their own words, plus short clips of someone getting into the pond, the sauna and the jacuzzi.",
+  "proc": "The first line makes people curious because the forest doesn't look like Prague, and the second tells them right away it's a spa. What holds it back is that nobody appears in the footage: film a guest stepping into the pond or walking out of the sauna, plus someone from your team saying in one sentence what the four hours are like.",
   "poznamka": "The real rating of an ad made only from the website. When we added one clip of somebody talking for the same resort, the ad scored 72."
  },
  "reel": {
@@ -72,27 +72,27 @@
  },
  "karusel": {
   "druh": "Carousel, 8 images",
-  "nazev": "Day 3 in Prague",
-  "skore": 80,
+  "nazev": "Four quiet hours in Prague",
+  "skore": 76,
   "texty": [
-   "Day 3 in Prague. Your feet just quit.",
-   "Push through, or stay in bed?",
-   "There's a third option, under the trees",
-   "First, heat. You only have to sit.",
-   "Now your feet get cool water",
-   "Only then, lie down and do nothing",
-   "Day 3 isn't lost. Save this plan.",
-   "Get your feet back for day 4"
+   "This is eight minutes from central Prague",
+   "This forest is in Prague 5",
+   "Start in the sauna with a view",
+   "Cool off with a swim outdoors",
+   "Then lie down by the pond",
+   "If it rains, relax in here",
+   "Before you pick a day: in summer up to 18 guests, weekdays cost less than weekends, a gift voucher works any day, prices are in the caption",
+   "Which day would you like to come?"
   ]
  },
  "pohled": [
   [
    "Would they stop at the carousel?",
-   "“Yes, ‘Day 3 in Prague. Your feet just quit.’ is specific and I know that feeling, though the photo of a quiet garden cabin doesn't show Prague or tired feet.”"
+   "“Yes, because ‘eight minutes from central Prague’ over a photo of a forest surprised me, although the dark lower half of the picture hides the pond it talks about.”"
   ],
   [
    "What did they not understand?",
-   "“The plan has prices and 4 hours, but not how to get there from the center or what's included, such as towels.”"
+   "“Image 7: it says weekdays cost less, but there is no price in the images, I have to look for it in the caption.”"
   ],
   [
    "Who would they send the reel to?",
