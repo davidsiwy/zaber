@@ -1,0 +1,78 @@
+[
+[
+"LQ='&lang=en'",
+"LQ='&lang=pl'"
+],
+[
+"'Enter a website address, for example www.yourcompany.com.'",
+"'Wpisz adres strony, na przykład www.twojafirma.pl.'"
+],
+[
+"'We cannot read social networks. Enter your website, or choose your own clips below.'",
+"'Serwisów społecznościowych nie umiemy czytać. Wpisz swoją stronę albo wybierz własne nagrania poniżej.'"
+],
+[
+"'Preparing your clips…'",
+"'Przygotowujemy twoje nagrania…'"
+],
+[
+"fin.muted?'Turn sound on':'Turn sound off'",
+"fin.muted?'Włącz dźwięk':'Wyłącz dźwięk'"
+],
+[
+"q[4].toLocaleString('en-US')+' tokens a month, up to '+q[2]+' ads and '+q[3]+' posts'",
+"q[4].toLocaleString('pl-PL')+' tokenów miesięcznie, do '+q[2]+' reklam i '+q[3]+' postów'"
+],
+[
+"function kc(n){return '$'+String(n).replace(/\\B(?=(\\d{3})+(?!\\d))/g,',')}",
+"function kc(n){return String(n).replace(/\\B(?=(\\d{3})+(?!\\d))/g,'\\u00a0')+'\\u00a0$'}"
+],
+[
+"'Organic only'",
+"'Tylko posty'"
+],
+[
+"'$13,000 or more'",
+"'13 000 $ i więcej'"
+],
+[
+"kc(q[1])+' a month'",
+"kc(q[1])+' miesięcznie'"
+],
+[
+"q[2]+' ad videos'",
+"q[2]+' reklam wideo'"
+],
+[
+"q[3]+' organic posts'",
+"q[3]+' zwykłych postów'"
+],
+[
+"'One video or post for $'+(q[1]/(q[2]+q[3])).toFixed(2)",
+"'Jeden film albo post za '+(q[1]/(q[2]+q[3])).toFixed(2).replace('.',',')+'\\u00a0$'"
+],
+[
+"b.textContent='Get '+q[0]",
+"b.textContent='Zamów '+q[0]"
+],
+[
+"'Please add your name.'",
+"'Podaj swoje imię.'"
+],
+[
+"'Please add a phone number we can call.'",
+"'Podaj numer telefonu, pod który możemy zadzwonić.'"
+],
+[
+"b.textContent='Sending…'",
+"b.textContent='Wysyłamy…'"
+],
+[
+"b.textContent='Sent';m.textContent='Got it. We will call you within one business day.'",
+"b.textContent='Wysłane';m.textContent='Dotarło. Zadzwonimy w ciągu jednego dnia roboczego.'"
+],
+[
+"b.textContent='Book a call';m.textContent='That did not go through. Please try again in a moment.'",
+"b.textContent='Umów rozmowę';m.textContent='Nie udało się wysłać. Spróbuj za chwilę jeszcze raz.'"
+]
+]

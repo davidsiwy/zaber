@@ -89,5 +89,83 @@
    ]
   ],
   "css": "@media(max-width:1340px){.nav-links a[href='#hovor']{display:none}}@media(max-width:1200px){.nav-links a[href='#dotazy']{display:none}}@media(max-width:1010px){.nav-links a[href='#ukazky']{display:none}}@media(max-width:980px){.top nav a[href$='#dotazy']{display:none}}@media(max-width:390px){.top .btn-s,.nav .btn-s{padding:0 11px;font-size:.8125rem}.top-in{padding-left:13px;gap:8px}}"
+ },
+ "pl": {
+  "web": false,
+  "jmeno": "Polski",
+  "locale": "pl_PL",
+  "tisic": " ",
+  "desetin": ",",
+  "procento": "%",
+  "K": " tys.",
+  "M": " mln",
+  "meta": "Reklo, aktualizacja {d} {m} {y}, {n} min czytania",
+  "mesice": [
+   "stycznia",
+   "lutego",
+   "marca",
+   "kwietnia",
+   "maja",
+   "czerwca",
+   "lipca",
+   "sierpnia",
+   "września",
+   "października",
+   "listopada",
+   "grudnia"
+  ],
+  "dny": [
+   "Poniedziałek",
+   "Wtorek",
+   "Środa",
+   "Czwartek",
+   "Piątek",
+   "Sobota",
+   "Niedziela"
+  ],
+  "bunka": "{d}, godz. {h}: {p}",
+  "pravni": {
+   "privacy.html": "polityka-prywatnosci.html",
+   "terms.html": "regulamin.html",
+   "delete-data": "usuwanie-danych/"
+  },
+  "zakony": [
+   [
+    "en/terms.html",
+    "regulamin.html",
+    "regulamin",
+    "Regulamin | Reklo",
+    ""
+   ],
+   [
+    "en/privacy.html",
+    "polityka-prywatnosci.html",
+    "prywatnosc",
+    "Polityka prywatności | Reklo",
+    ""
+   ],
+   [
+    "en/delete-data/index.html",
+    "usuwanie-danych/index.html",
+    "usuwanie-danych",
+    "Jak usunąć swoje dane | Reklo",
+    "Jak odłączyć Instagram, usunąć nagrania albo całe konto w Reklo."
+   ]
+  ],
+  "uvod": [
+   [
+    "<span class=\"w\">Reklamy</span>",
+    "<span class=\"w\">Reklamy,</span>"
+   ],
+   [
+    "placeholder=\"+420\"",
+    "placeholder=\"+48\""
+   ],
+   [
+    "<span class=\"nb\">Twój pierwszy film i karuzela</span>",
+    "Twój pierwszy film i karuzela"
+   ]
+  ],
+  "css": ".obj q{quotes:'„' '”'}@media(max-width:1160px){.nav-links a[href='#hovor']{display:none}}@media(max-width:920px){.top nav a[href$='#dotazy']{display:none}}@media(max-width:390px){.top .btn-s,.nav .btn-s{padding:0 11px;font-size:.8125rem}.top-in{padding-left:15px;gap:9px}}"
  }
 }

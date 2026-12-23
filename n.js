@@ -2,12 +2,12 @@
    Texty jsou vždy celé věty s místy {0}, {1}: další jazyky z nich skládá tools/jazyky.py do /de/n.js a podobně. */
 (function () {
   var d = document, lang = d.documentElement.lang || 'cs', cs = lang === 'cs', all = function (s, r) { return [].slice.call((r || d).querySelectorAll(s)); };
-  var LOC = { cs: 'cs-CZ', en: 'en-US' }[lang] || lang, CUR = { cs: 'CZK', en: 'USD' }[lang] || 'EUR', K = cs ? 0 : 2;
+  var LOC = { cs: 'cs-CZ', en: 'en-US' }[lang] || lang, CUR = { cs: 'CZK', en: 'USD', pl: 'PLN' }[lang] || 'EUR', K = cs ? 0 : 2;
   function D(c, e) { return cs ? c : e; }                                        // výchozí čísla do polí
   function T(c, e) { var a = arguments; return (cs ? c : e).replace(/\{(\d)\}/g, function (m, i) { return a[+i + 2]; }); }  // věta a hodnoty do ní
   function nf(x, k) { if (!isFinite(x)) return '–'; return x.toLocaleString(LOC, { minimumFractionDigits: 0, maximumFractionDigits: k || 0 }); }
   function money(x, k, c) { if (!isFinite(x)) return '–'; return x.toLocaleString(LOC, { style: 'currency', currency: c || CUR, minimumFractionDigits: 0, maximumFractionDigits: k || 0 }); }
-  function pc(x, k) { return nf(x, k == null ? 1 : k) + (lang === 'en' ? '%' : '\u00a0%'); }
+  function pc(x, k) { return nf(x, k == null ? 1 : k) + (lang === 'en' || lang === 'pl' ? '%' : '\u00a0%'); }
   function val(s) { s = String(s).replace(/[\s\u00a0]/g, ''); s = lang === 'en' ? s.replace(/,/g, '') : s.replace(/\.(?=\d{3}(\D|$))/g, '').replace(',', '.'); var x = parseFloat(s); return isFinite(x) && x >= 0 ? x : NaN; }
 
   /* Pole: [klíč, popisek, výchozí hodnota]. Výpočet vrací [velké číslo, vysvětlení]. */
