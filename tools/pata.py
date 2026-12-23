@@ -5,7 +5,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 APP = 'https://app.reklo.cz'
 LOGO = '<svg viewBox="0 0 3218 750" aria-hidden="true"><use href="#zlogo"/></svg>'
 S = {
-    'cs': dict(home='/', label='Patička', slogan='Reklamy, které prodávají.', cta='Video zdarma', top='Reklo, zpět nahoru',
+    'cs': dict(home='/', label='Patička', slogan='Reklamy, které prodávají.', cta='Vytvořit zdarma', top='Reklo, zpět nahoru',
                co='Službu provozuje STRACTLY s.r.o., IČO 08314641, Nad Hliníkem 1202/2, 150 00 Praha 5, zapsaná u Městského soudu v Praze, oddíl C, vložka 316800. Nejsme plátci DPH.',
                cols=[('Reklo', [('/#jak', 'Jak to funguje'), ('/#ukazky', 'Ukázky'), ('/#cenik', 'Ceník'), ('/#dotazy', 'Časté dotazy'), ('/hodnoceni-reklamy-zdarma/', 'Hodnocení reklamy zdarma'), ('/#hovor', 'Zavolejte nám'), (APP + '/', 'Přihlásit se')]),
                      ('Podle oboru', [('/reklamni-videa-pro-restaurace/', 'Restaurace a kavárny'), ('/reklamni-videa-pro-salony/', 'Salony a wellness'), ('/reklamni-videa-pro-e-shopy/', 'E-shopy'), ('/reklamni-videa-pro-remeslniky/', 'Řemeslníci a služby'), ('/reklamni-videa-pro-hotely/', 'Hotely a penziony'), ('/reklamni-videa-pro-fitness/', 'Fitness a trenéři'), ('/navody/#obory', 'Všechny obory')]),

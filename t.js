@@ -43,11 +43,12 @@
   if (c === 'yes') { load(); return; }
   if (c === 'no') return;
 
-  var css = '.ck-bar{position:fixed;left:12px;right:12px;bottom:12px;z-index:90;max-width:420px;padding:18px 20px;background:#101312;color:#fff;border:1px solid rgba(255,255,255,.12);border-radius:26px;font:400 .9375rem/1.5 "Instrument Sans",system-ui,sans-serif;box-shadow:0 10px 40px rgba(0,0,0,.5)}' +
+  var css = '.ck-bar{position:fixed;left:12px;right:12px;bottom:12px;z-index:90;max-width:380px;padding:16px 18px;background:#101312;color:#fff;border:1px solid rgba(255,255,255,.12);border-radius:26px;font:400 .9375rem/1.5 "Instrument Sans",system-ui,sans-serif;box-shadow:0 10px 40px rgba(0,0,0,.5)}' +
     '.ck-bar p{margin:0 0 12px}.ck-bar a{color:#CFE0F0}.ck-row{display:flex;gap:8px;flex-wrap:wrap}' +
     '.ck-bar button{font:inherit;font-weight:600;padding:10px 16px;border-radius:999px;border:1px solid #fff;cursor:pointer}' +
     '.ck-yes{background:#fff;color:#000}.ck-no{background:transparent;color:#fff;border-color:#555!important}' +
-    '.ck-bar button:focus-visible{outline:3px solid #CFE0F0;outline-offset:2px}';
+    '.ck-bar button:focus-visible{outline:3px solid #CFE0F0;outline-offset:2px}' +
+    '@media(max-width:520px){.ck-bar{left:10px;right:10px;bottom:10px;padding:14px 16px;border-radius:22px;font-size:.875rem;line-height:1.4}.ck-bar p{margin-bottom:10px}.ck-bar button{flex:1;padding:9px 12px}}';
   var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
   var bar = document.createElement('div');
   bar.className = 'ck-bar'; bar.setAttribute('role', 'dialog'); bar.setAttribute('aria-label', 'Souhlas s cookies');
@@ -55,7 +56,7 @@
   bar.innerHTML = en
     ? '<p>We use cookies to measure visits and ads. We only turn them on with your consent. <a href="/ochrana-udaju.html">Privacy</a></p>' +
       '<div class="ck-row"><button type="button" class="ck-yes">Allow</button><button type="button" class="ck-no">Essential only</button></div>'
-    : '<p>Používáme cookies na měření návštěvnosti a reklam. Bez vašeho souhlasu je nespustíme. <a href="/ochrana-udaju.html">Víc o ochraně údajů</a></p>' +
+    : '<p>Cookies na měření návštěvnosti a reklam spustíme, jen když nám to povolíte. <a href="/ochrana-udaju.html">Víc</a></p>' +
       '<div class="ck-row"><button type="button" class="ck-yes">Povolit</button><button type="button" class="ck-no">Jen nezbytné</button></div>';
   function done(v) { store.set(v); bar.remove(); if (v === 'yes') load(); }
   bar.querySelector('.ck-yes').onclick = function () { done('yes'); };
