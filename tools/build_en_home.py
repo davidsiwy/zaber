@@ -69,6 +69,7 @@ for a, b in [
     ("'Napište adresu webu, třeba www.vasefirma.cz.'", "'Enter a website address, for example www.yourcompany.com.'"),
     ("'Sociální sítě přečíst neumíme. Napište adresu webu, nebo níž vyberte vlastní záběry.'", "'We cannot read social networks. Enter your website, or choose your own clips below.'"),
     ("'Připravujeme vaše záběry…'", "'Preparing your clips…'"),
+    ("fin.muted?'Zapnout zvuk':'Vypnout zvuk'", "fin.muted?'Turn sound on':'Turn sound off'"),
     ("a.href=APP+'/objednat?tarif='+p;", "a.href=APP+'/objednat?tarif='+p+LQ;"),
     ("var u=APP+'/objednat?tarif='+(r?r.value:'start');", "var u=APP+'/objednat?tarif='+(r?r.value:'start')+LQ;"),
     ("currency:'CZK'", "currency:'USD'"),

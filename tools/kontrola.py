@@ -41,5 +41,5 @@ for u, x in HL.items():
 for n, m in (('titulek', T), ('popis', D)):
     for k, v in m.items():
         if len(v) > 1: bad.append(f'{n} dvakrát: {k[:60]} {v}')
-alone = [u for u in P if 'content="noindex' not in P[u] and inn[u] < 3 and u not in ('/', '/en/')]
+alone = [u for u in P if 'content="noindex' not in P[u] and inn[u] < 3 and not re.fullmatch(r'/(\w\w/)?', u)]
 print('stránek', len(P), 'k indexaci', sum('content="noindex' not in s for s in P.values()), 'málo odkazů na:', alone); print('\n'.join(bad) or 'bez chyb'); sys.exit(1 if bad else 0)

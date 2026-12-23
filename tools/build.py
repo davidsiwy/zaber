@@ -11,6 +11,7 @@ for p in pages.REGISTRY:
     if ch: print('chybí rel:', p['slug'], ch)
 import csv_data; csv_data.run()  # výsledky studií ke stažení
 import pravni; pravni.run()  # podmínky, ochrana údajů, mazání dat, 404
+import jazyky; jazyky.vse()  # další jazyky z hotových anglických stránek a odkazy mezi verzemi
 import csp  # bezpečnostní politika do všech stránek, viz tools/csp.py
 print('CSP:', len(csp.run()), 'stránek upraveno')
 import anglicky_web  # angličtina má vlastní doménu: na GitHubu zůstávají v en/ jen přesměrování, celý web staví tools/vse.sh

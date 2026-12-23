@@ -1,0 +1,78 @@
+[
+[
+"LQ='&lang=en'",
+"LQ='&lang=de'"
+],
+[
+"'Enter a website address, for example www.yourcompany.com.'",
+"'Geben Sie eine Webadresse ein, zum Beispiel www.ihrefirma.de.'"
+],
+[
+"'We cannot read social networks. Enter your website, or choose your own clips below.'",
+"'Soziale Netzwerke können wir nicht lesen. Geben Sie Ihre Website ein oder wählen Sie unten eigene Clips aus.'"
+],
+[
+"'Preparing your clips…'",
+"'Ihre Clips werden vorbereitet…'"
+],
+[
+"fin.muted?'Turn sound on':'Turn sound off'",
+"fin.muted?'Ton einschalten':'Ton ausschalten'"
+],
+[
+"q[4].toLocaleString('en-US')+' tokens a month, up to '+q[2]+' ads and '+q[3]+' posts'",
+"q[4].toLocaleString('de-DE')+' Tokens im Monat, bis zu '+q[2]+' Anzeigen und '+q[3]+' Posts'"
+],
+[
+"function kc(n){return '$'+String(n).replace(/\\B(?=(\\d{3})+(?!\\d))/g,',')}",
+"function kc(n){return String(n).replace(/\\B(?=(\\d{3})+(?!\\d))/g,'.')+'\\u00a0$'}"
+],
+[
+"'Organic only'",
+"'Nur organisch'"
+],
+[
+"'$13,000 or more'",
+"'13.000 $ und mehr'"
+],
+[
+"kc(q[1])+' a month'",
+"kc(q[1])+' im Monat'"
+],
+[
+"q[2]+' ad videos'",
+"q[2]+' Videoanzeigen'"
+],
+[
+"q[3]+' organic posts'",
+"q[3]+' organische Posts'"
+],
+[
+"'One video or post for $'+(q[1]/(q[2]+q[3])).toFixed(2)",
+"'Ein Video oder Post für '+(q[1]/(q[2]+q[3])).toFixed(2).replace('.',',')+'\\u00a0$'"
+],
+[
+"b.textContent='Get '+q[0]",
+"b.textContent=q[0]+' bestellen'"
+],
+[
+"'Please add your name.'",
+"'Bitte geben Sie Ihren Namen an.'"
+],
+[
+"'Please add a phone number we can call.'",
+"'Bitte geben Sie eine Telefonnummer an, unter der wir Sie erreichen.'"
+],
+[
+"b.textContent='Sending…'",
+"b.textContent='Wird gesendet…'"
+],
+[
+"b.textContent='Sent';m.textContent='Got it. We will call you within one business day.'",
+"b.textContent='Gesendet';m.textContent='Ist angekommen. Wir rufen Sie innerhalb eines Werktags an.'"
+],
+[
+"b.textContent='Book a call';m.textContent='That did not go through. Please try again in a moment.'",
+"b.textContent='Anruf vereinbaren';m.textContent='Das hat nicht geklappt. Bitte versuchen Sie es gleich noch einmal.'"
+]
+]

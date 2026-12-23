@@ -1,4 +1,93 @@
 {
- "de": {"web": false, "jmeno": "Deutsch", "locale": "de_DE", "tisic": ".", "desetin": ",", "procento": "\u00a0%", "K": "\u00a0Tsd.", "M": "\u00a0Mio.", "meta": "Reklo, aktualisiert am {d}. {m} {y}, {n} Min. Lesezeit",
-  "mesice": ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"], "dny": ["Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag"], "bunka": "{d}, {h} Uhr: {p}", "pravni": {"privacy.html": "datenschutz.html", "terms.html": "nutzungsbedingungen.html"}}
+ "de": {
+  "web": false,
+  "jmeno": "Deutsch",
+  "locale": "de_DE",
+  "tisic": ".",
+  "desetin": ",",
+  "procento": " %",
+  "K": " Tsd.",
+  "M": " Mio.",
+  "meta": "Reklo, aktualisiert am {d}. {m} {y}, {n} Min. Lesezeit",
+  "mesice": [
+   "Januar",
+   "Februar",
+   "März",
+   "April",
+   "Mai",
+   "Juni",
+   "Juli",
+   "August",
+   "September",
+   "Oktober",
+   "November",
+   "Dezember"
+  ],
+  "dny": [
+   "Montag",
+   "Dienstag",
+   "Mittwoch",
+   "Donnerstag",
+   "Freitag",
+   "Samstag",
+   "Sonntag"
+  ],
+  "bunka": "{d}, {h} Uhr: {p}",
+  "pravni": {
+   "privacy.html": "datenschutz.html",
+   "terms.html": "nutzungsbedingungen.html",
+   "delete-data": "daten-loeschen/"
+  },
+  "zakony": [
+   [
+    "en/terms.html",
+    "nutzungsbedingungen.html",
+    "nutzungsbedingungen",
+    "Nutzungsbedingungen | Reklo",
+    ""
+   ],
+   [
+    "en/privacy.html",
+    "datenschutz.html",
+    "datenschutz",
+    "Datenschutzerklärung | Reklo",
+    ""
+   ],
+   [
+    "en/delete-data/index.html",
+    "daten-loeschen/index.html",
+    "daten-loeschen",
+    "So löschen Sie Ihre Daten | Reklo",
+    "So trennen Sie Instagram, löschen Aufnahmen oder Ihr ganzes Konto bei Reklo."
+   ],
+   [
+    "en/privacy.html",
+    "impressum.html",
+    "impressum",
+    "Impressum | Reklo",
+    ""
+   ]
+  ],
+  "pata": [
+   [
+    "impressum.html",
+    "Impressum"
+   ]
+  ],
+  "uvod": [
+   [
+    "<span class=\"w\">Anzeigen</span>",
+    "<span class=\"w\">Anzeigen,</span>"
+   ],
+   [
+    "<span class=\"nb\">Ihr erstes Video und Karussell</span>",
+    "Ihr erstes Video und Karussell"
+   ],
+   [
+    "placeholder=\"+420\"",
+    "placeholder=\"+49\""
+   ]
+  ],
+  "css": "@media(max-width:1340px){.nav-links a[href='#hovor']{display:none}}@media(max-width:1200px){.nav-links a[href='#dotazy']{display:none}}@media(max-width:1010px){.nav-links a[href='#ukazky']{display:none}}@media(max-width:980px){.top nav a[href$='#dotazy']{display:none}}@media(max-width:390px){.top .btn-s,.nav .btn-s{padding:0 11px;font-size:.8125rem}.top-in{padding-left:13px;gap:8px}}"
+ }
 }
