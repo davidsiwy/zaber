@@ -1,4 +1,18 @@
 T = {
+# 23. 12. 2026: přehlednější úvodní stránka
+"Poznáváte se?": "Sound familiar?",
+"Na sociální sítě nemáte čas ani lidi.": "You have no time and nobody to run social media.",
+"V telefonu máte stovky videí, které nikdo nesestříhal.": "Your phone is full of videos nobody ever edited.",
+"Platíte reklamu a nevíte, které video prodává.": "You pay for ads and do not know which video sells.",
+"Agentura nebo střihač jsou na váš rozpočet moc drazí.": "An agency or an editor is too expensive for your budget.",
+"Ceník a objednávka za 2 minuty": "Pricing. Order in 2 minutes", "Vyberte plán": "Choose a plan",
+"Tokeny navíc": "Extra tokens", "100 za 990 Kč, 300 za 2 490 Kč, 1 000 za 6 990 Kč. Dokoupené nepropadají, nevyužité měsíční přejdou do dalšího měsíce.": "100 for $45, 300 for $110, 1,000 for $310. Extra tokens never expire and monthly tokens you do not use move to the next month.",
+"Platba a faktura": "Payment and invoice", "Kartou, Apple Pay nebo Google Pay, faktura přijde e-mailem. Nejsme plátci DPH, cena je konečná.": "By card, Apple Pay or Google Pay, with an invoice by e-mail. Prices are in USD.",
+"Hodnocení v ceně": "Scores included", "V každém plánu 30 měsíčně pro videa, která jste natočili sami. Lepší verzi z nich Reklo udělá za 10 tokenů.": "Every plan has 30 a month for videos you made yourself. Reklo makes a better version of them for 10 tokens.",
+"Bez závazku": "No commitment", "Zrušíte na 2 kliknutí. Nechcete se rozhodovat hned?": "Cancel in 2 clicks. Not ready to decide?",
+"Jak začít": "Getting started", "Videa a skóre": "Videos and score", "Cena a platba": "Price and payment", "Firma a data": "Company and data",
+"Nenašli jste odpověď?": "Did not find your answer?", "Zavoláme vám": "We will call you",
+
 "Posty, které si lidé posílají": "Posts people send to each other",
 "Reels, TikTok, karusely a příběhy. U každé objednávky vyberete, jestli se mají šířit, nebo budovat značku: jednou děj, který lidé dokoukají a pošlou dál, jindy klidné krásné video skoro beze slov. Ke každému popisek, hashtagy a kdy ho zveřejnit.": "Reels, TikTok, carousels and stories. With every order you choose whether they should spread or build your brand: a story people watch to the end and send on, or a calm, beautiful video with hardly any words. Each comes with a caption, hashtags and a time to post.",
 "Reklamy ve formátech 9:16 a 4:5 a ke každé tři texty do Správce reklam, posty s popisky a hashtagy. Kampaně si pustíte sami nebo je předáte agentuře.": "Ads in 9:16 and 4:5, each with three texts for Ads Manager, and posts with captions and hashtags. Run the campaigns yourself or hand them to your agency.",
@@ -246,6 +260,7 @@ T = {
 "Službu provozuje STRACTLY s.r.o., IČO 08314641, Nad Hliníkem 1202/2, 150 00 Praha 5, zapsaná u Městského soudu v Praze, oddíl C, vložka 316800. Nejsme plátci DPH.": "Reklo is run by STRACTLY s.r.o., company ID 08314641, Nad Hliníkem 1202/2, 150 00 Prague 5, Czech Republic, registered with the Municipal Court in Prague, section C, file 316800.",
 }
 A = {
+"Skupiny dotazů": "Groups of questions",
 "www.vasefirma.cz": "www.yourcompany.com",
 "Ze záběrů z telefonu máte za pár minut reklamní videa a reels postavená na datech z kampaní za přes 300 milionů korun. První video zdarma a bez karty.": "Turn phone footage into video ads and Reels in minutes, built on data from more than $13 million in ad spend. Your first video is free, no card needed.",
 "Reklamy, které prodávají. Naučené z 300 milionů korun utracených za reklamu | Reklo": "Ads that sell. Learned from $13 million in ad spend | Reklo",

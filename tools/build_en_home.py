@@ -3,7 +3,8 @@ import os, re, sys, json
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 from home_en import T, A
-import z_webu
+import z_webu, pata
+T = {k.replace('\u00a0', ' '): v for k, v in T.items()}
 
 s = open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read()
 s = re.sub(r'\n<link rel="alternate" hreflang=[^>]*>', '', s)
@@ -26,10 +27,11 @@ s = re.sub(r'(?is)<(script|style)\b.*?</\1>', keep, s)
 
 # What was made from a website address has its own English pieces, not a translation.
 s = z_webu.apply(s, 'en', lambda b: (blocks.append(b), f'\x00{len(blocks) - 1}\x00')[1])
+s = pata.apply(s, 'en', lambda b: (blocks.append(b), f'\x00{len(blocks) - 1}\x00')[1])
 
 missing = []
 def node(m):
-    raw = m.group(1); t = raw.strip()
+    raw = m.group(1); t = raw.strip().replace('\u00a0', ' ')
     if t in T:
         lead = raw[:len(raw) - len(raw.lstrip())]; trail = raw[len(raw.rstrip()):]
         return '>' + lead + T[t] + trail + '<'
@@ -41,8 +43,6 @@ for cs, en in A.items():
 
 s = re.sub(r'\x00(\d+)\x00', lambda m: blocks[int(m.group(1))], s)
 
-# Language switch in the footer
-must('<a href="/en/" hreflang="en" lang="en">English</a></nav>', '<a href="/" hreflang="cs" lang="cs">Čeština</a></nav>')
 # Head, links, assets
 s = s.replace('<html lang="cs">', '<html lang="en">')
 must('<link rel="canonical" href="https://reklo.cz/">', '<link rel="canonical" href="https://reklo.cz/en/">\n<link rel="alternate" hreflang="cs" href="https://reklo.cz/">\n<link rel="alternate" hreflang="en" href="https://reklo.cz/en/">\n<link rel="alternate" hreflang="x-default" href="https://reklo.cz/en/">')

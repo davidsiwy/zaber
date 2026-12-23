@@ -43,7 +43,7 @@
   if (c === 'yes') { load(); return; }
   if (c === 'no') return;
 
-  var css = '.ck-bar{position:fixed;left:16px;right:16px;bottom:16px;z-index:90;max-width:560px;margin:0 auto;padding:16px 18px;background:#141414;color:#fff;border:1px solid #2b2b2b;border-radius:16px;font:400 .9375rem/1.5 "Instrument Sans",system-ui,sans-serif;box-shadow:0 10px 40px rgba(0,0,0,.5)}' +
+  var css = '.ck-bar{position:fixed;left:12px;right:12px;bottom:12px;z-index:90;max-width:420px;padding:18px 20px;background:#101312;color:#fff;border:1px solid rgba(255,255,255,.12);border-radius:26px;font:400 .9375rem/1.5 "Instrument Sans",system-ui,sans-serif;box-shadow:0 10px 40px rgba(0,0,0,.5)}' +
     '.ck-bar p{margin:0 0 12px}.ck-bar a{color:#CFE0F0}.ck-row{display:flex;gap:8px;flex-wrap:wrap}' +
     '.ck-bar button{font:inherit;font-weight:600;padding:10px 16px;border-radius:999px;border:1px solid #fff;cursor:pointer}' +
     '.ck-yes{background:#fff;color:#000}.ck-no{background:transparent;color:#fff;border-color:#555!important}' +
