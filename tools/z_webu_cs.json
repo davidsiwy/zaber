@@ -1,6 +1,6 @@
 {
  "nadpis": "Tohle vzniklo jen z adresy webu",
- "uvod": "Napsali jsme www.vistaresort.cz a nic dalšího. Reklo si přečetlo, co resort prodává, vybralo z jeho stránek fotky a videa a udělalo z nich reklamy, reely a karusely. Tady jsou tři z nich. Každá sada trvala necelých pět minut a ručně jsme na nich nezměnili nic.",
+ "uvod": "Napsali jsme www.vistaresort.cz a nic dalšího. Reklo si přečetlo, co resort prodává, vybralo z jeho stránek fotky a videa a udělalo z nich reklamy, reely a karusely. Tady jsou tři z nich. Každá sada trvala pět až šest minut a ručně jsme na nich nezměnili nic.",
  "zdroje": [
   "0:16",
   "0:29",
@@ -12,36 +12,36 @@
   ""
  ],
  "zdrojeText": "Dvě videa a šest fotek ze stránek resortu. Loga, jídlo a pokoje vynechalo, protože k téhle nabídce nepatří.",
- "zadani": "„Prodáváme čtyřhodinový vstup do našeho wellness v lese, osm minut od centra Prahy. Čeká vás biotop, 3 sauny, pára a jacuzzi a standardně pouštíme nejvýš 13 lidí.“",
+ "zadani": "„Zveme na 4 hodiny do našeho wellness v lese, necelých 8 minut od centra Prahy. Čeká vás biotop, 3 sauny, pára a jacuzzi a běžně k nám pouštíme nejvýš 13 lidí najednou.“",
  "reklama": {
   "druh": "Reklama",
-  "nazev": "Ruce bez telefonu",
-  "popis": "Reklama Ruce bez telefonu, kterou Reklo udělalo z adresy webu",
-  "skore": 55,
+  "nazev": "Není to Šumava",
+  "popis": "Reklama Není to Šumava, kterou Reklo udělalo z adresy webu",
+  "skore": 64,
   "dily": [
    [
-    "Příběh se zvratem",
-    52
+    "Příběh nebo důvod koupit",
+    62
    ],
    [
     "Mluvící člověk",
-    28
+    25
    ],
    [
     "Začátek v první vteřině",
-    68
+    66
    ],
    [
     "Tempo",
-    70
+    80
    ],
    [
     "Kdy zazní nabídka",
-    72
+    84
    ],
    [
-    "Množství textu",
-    40
+    "Texty v obraze",
+    80
    ]
   ],
   "karta": [
@@ -58,41 +58,42 @@
     "Nikdo v ní nemluví"
    ]
   ],
-  "proc": "Video začíná detailem rukou a větou o telefonu, ve které se pozná skoro každý, a pak rychle ukáže, co ho u vás čeká a kolik zaplatí. Nejvíc by mu pomohlo dotočit na telefon člověka v županu, který telefon odloží a vlastními slovy řekne, jak se po čtyřech hodinách u vás cítí.",
+  "proc": "Video stojí na jednom překvapení: dům v lese vypadá jako výlet na hory, a přitom je na Praze 5. Nejvíc mu chybí lidé, proto příště natočte hosta, jak vychází ze sauny a lehá si k vodě, nebo někoho od vás, kdo na kameru řekne, jak čtyřhodinový vstup probíhá.",
   "poznamka": "Skutečné hodnocení reklamy, která vznikla jen z webu. Když jsme pro stejný resort přidali jeden záběr, kde někdo mluví, dostala reklama 72."
  },
  "reel": {
   "druh": "Reel",
-  "nazev": "Kde máme kečup",
-  "popis": "Reel Kde máme kečup, který Reklo udělalo z adresy webu",
-  "skore": 69
+  "nazev": "Řízky na cestu",
+  "popis": "Reel Řízky na cestu, který Reklo udělalo z adresy webu",
+  "skore": 67
  },
  "karusel": {
-  "druh": "Karusel, 7 obrázků",
-  "nazev": "Středa místo soboty",
-  "skore": 79,
+  "druh": "Karusel, 8 obrázků",
+  "nazev": "Rozpis na čtyři hodiny",
+  "skore": 78,
   "texty": [
-   "Stejný les je ve středu o 450 Kč levnější",
-   "Jenže ve středu se pracuje",
-   "Celý den volna ale nepotřebujete",
-   "Do půldne se vejde i nicnedělání",
-   "Vezměte někoho, ušetříte dohromady 900 Kč",
-   "Tomu někomu pošlete tuhle zprávu",
-   "Stejný les. Která středa bude vaše?"
+   "Jak si rozdělit čtyři hodiny ve wellness",
+   "V sauně zůstaňte nejvýš 15 minut",
+   "Hned po sauně se běžte zchladit",
+   "Po ochlazení si na 20 minut lehněte",
+   "Tři kola s odpočinkem zaberou dvě hodiny",
+   "Další dvě hodiny máte bez rozpisu",
+   "Rozpis na čtyři hodiny ve wellness: sauna 3 × 15 minut, ochlazení 3 × 5 minut, odpočinek 3 × 20 minut, pára, jacuzzi a biotop 2 hodiny",
+   "Wellness necelých 8 minut od centra Prahy"
   ]
  },
  "pohled": [
   [
-   "Zastavil by se u karuselu?",
-   "„Ano, věta ‚Stejný les je ve středu o 450 Kč levnější‘ je zvláštní a konkrétní, takže chci vědět, o co jde, i když fotka sama je spíš běžná hezká fotka resortu.“"
+   "Zastavil by se u reklamy?",
+   "„Spíš ano, dům v lese je sám o sobě jen hezký klidný záběr, ale věta, že to není Šumava, ale Praha 5, mě zaujala.“"
   ],
   [
-   "Čemu v něm nerozuměl?",
-   "„‚Rozdíl zaplatíte volnem‘ jsem musel číst dvakrát, než mi došlo, že si mám kvůli slevě vzít dovolenou.“"
+   "Čemu v ní nerozuměl?",
+   "„Slovo biotop nemusí každý pochopit, není jasné, jestli se v té vodě dá koupat.“"
   ],
   [
    "Komu by poslal reel?",
-   "„Poslal bych to partnerce nebo kamarádce s malými dětmi, protože zprávy ‚Kde máme větší hadr?‘ a ‚Jsme u babičky‘ zná asi každá máma, která na chvíli odjela.“"
+   "„Poslal bych to partnerce, protože já jsem přesně ten, kdo na každý výlet smaží řízky, a rovnou bychom se mohli domluvit na saunu.“"
   ]
  ],
  "dovetek": "Video i karusel zdarma, bez karty."
