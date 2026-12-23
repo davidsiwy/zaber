@@ -1,11 +1,12 @@
-"""Kontrola webu před zveřejněním: odkazy, kotvy, titulky, popisky, strukturovaná data. python3 tools/kontrola.py"""
+"""Kontrola webu před zveřejněním: odkazy, kotvy, titulky, popisky, strukturovaná data. python3 tools/kontrola.py [složka jiného webu]"""
 import collections, html, json, os, re, sys
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); SKIP = {'.git', '.github', 'tools', 'node_modules'}
+ROOT = sys.argv[1] if len(sys.argv) > 1 else os.path.dirname(os.path.dirname(os.path.abspath(__file__))); SKIP = {'.git', '.github', 'tools', 'node_modules'}
 P = {}
 for d, ds, fs in os.walk(ROOT):
     ds[:] = [x for x in ds if x not in SKIP]
     for f in fs:
         if f.endswith('.html'): p = os.path.relpath(os.path.join(d, f), ROOT); P['/' + (p[:-10] if p.endswith('index.html') else p)] = open(os.path.join(d, f), encoding='utf-8').read()
+P = {u: s for u, s in P.items() if '<!-- přestěhováno -->' not in s}   # přesměrování na anglickou doménu nejsou stránky
 bad = []; T = collections.defaultdict(list); D = collections.defaultdict(list); inn = collections.Counter()
 for u, s in P.items():
     ids = set(re.findall(r'\bid="([^"]+)"', s)); t = html.unescape(re.search(r'<title>(.*?)</title>', s, re.S).group(1)); de = re.search(r'<meta name="description" content="([^"]*)"', s); de = html.unescape(de.group(1)) if de else ''

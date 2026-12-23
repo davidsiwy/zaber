@@ -101,6 +101,7 @@ def run(check=False):
     changed = []
     for f in files():
         old = open(f, encoding='utf-8').read()
+        if '<!-- přestěhováno -->' in old: continue   # jen přesměrování na anglickou doménu
         new = secure(old)
         if new != old:
             changed.append(os.path.relpath(f, ROOT))

@@ -13,3 +13,5 @@ import csv_data; csv_data.run()  # výsledky studií ke stažení
 import pravni; pravni.run()  # podmínky, ochrana údajů, mazání dat, 404
 import csp  # bezpečnostní politika do všech stránek, viz tools/csp.py
 print('CSP:', len(csp.run()), 'stránek upraveno')
+import anglicky_web  # angličtina má vlastní doménu: na GitHubu zůstávají v en/ jen přesměrování, celý web staví tools/vse.sh
+if anglicky_web.domena() and os.environ.get('GITHUB_ACTIONS'): anglicky_web.presmerovat(anglicky_web.domena())
