@@ -307,20 +307,20 @@ RULES_EN_LIST = [
 ]
 RULES_EN = ol(RULES_EN_LIST)
 
-# What made reels of small companies travel. Not the rules for ads: see the guide on filming reels.
+# What keeps people watching a short video. Not the rules for ads: see the guide on filming reels, which also says where the numbers come from.
 REEL_RULES = ol([
+    '<b>Je na co čekat.</b> Tohle rozhoduje nejvíc. Povede se to? Co je uvnitř? Jak to bude vypadat? Odpověď přijde až na konci. Když jdou záběry prohodit a nic se nestane, je to sestřih a ten lidé přejedou.',
     '<b>Víte, kdo to pošle komu.</b> Reels se šíří tím, že ho lidé posílají. Vyberte jednoho konkrétního člověka: „Tip pro ty, kteří plešatí“, „Pokud často jezdíte na rezervu“.',
-    '<b>Problém v první vteřině.</b> Zákaz, otázka, něco rozbitého nebo špinavého, začátek děje. Ne pozdrav, logo ani hezký celek.',
-    '<b>Pořád se něco mění.</b> Každý střih posune děj a výsledek přijde až na konci. Když jdou záběry prohodit a nic se nestane, je to sestřih a ten nikdo nedokouká.',
-    '<b>Vypráví hlas.</b> Vy mluvíte a ruce, postup a detaily běží přes to.',
+    '<b>Problém v první vteřině.</b> Zákaz, otázka, něco rozbitého nebo špinavého, začátek děje. K tomu krátký titulek a zvuk, který hraje hned naplno. Ne pozdrav, logo ani hezký celek.',
+    '<b>Hlas, když má co vyprávět.</b> Vy mluvíte a ruce, postup a detaily běží přes to. Když nemluvíte, stačí ruce při práci a krátká věta u každého kroku.',
     '<b>Neprodáváte.</b> Žádná cena, žádné „objednejte“, žádné logo na konci. Službu ukažte nejvýš jako řešení.',
     '<b>Konec hned po pointě.</b> Žádné loučení. Video skončí odpovědí nebo hotovým výsledkem.',
 ])
 REEL_RULES_EN = ol([
+    '<b>There is something to wait for.</b> This matters most. Will it work? What is inside? How will it look? The answer comes at the end. If you can swap the shots and nothing happens, it is a montage, and people scroll past those.',
     '<b>You know who will send it to whom.</b> Reels spread because people send them. Pick one kind of person: "A tip for men who are losing hair", "If you often drive on an empty tank".',
-    '<b>The problem in the first second.</b> A ban, a question, something broken or dirty, the start of the action. Not a greeting, a logo or a pretty wide shot.',
-    '<b>Something keeps changing.</b> Every cut moves the story on and the result comes at the end. If you can swap the shots and nothing happens, it is a montage, and nobody watches those to the end.',
-    '<b>A voice tells it.</b> You talk while hands, steps and details run over it.',
+    '<b>The problem in the first second.</b> A ban, a question, something broken or dirty, the start of the action. Add a short title and sound that plays at full volume right away. Not a greeting, a logo or a pretty wide shot.',
+    '<b>A voice, when it has something to tell.</b> You talk while hands, steps and details run over it. If you do not talk, hands at work and one short line per step are enough.',
     '<b>You are not selling.</b> No price, no "order now", no logo at the end. Show your service as the solution at most.',
     '<b>It ends right after the point.</b> No goodbyes. The video stops on the answer or the finished result.',
 ])

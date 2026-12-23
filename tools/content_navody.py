@@ -64,24 +64,46 @@ page(
 
 page(
     'jak-natocit-reels',
-    'Jak natočit Reels pro firmu: co mají společného videa, která se rozjela | Reklo',
-    'Jak natočit Reels pro firmu telefonem. Porovnali jsme videa malých firem, která měla zhruba stokrát víc zhlédnutí než jejich ostatní. Co v nich je, jak začínají a jak mají být dlouhá.',
+    'Jak natočit Reels pro firmu: co lidi udrží, změřeno na tisících videí | Reklo',
+    'Jak natočit Reels pro firmu telefonem. Změřili jsme přes dva tisíce krátkých videí a 92 tisíc popisků malých firem. Co lidi udrží do konce, co je pověra a co psát do popisku.',
     'Jak natočit Reels pro firmu',
-    'Reels není krátká reklama. Reklama má prodat, Reels má cizí člověk dokoukat a někomu poslat. Podívali jsme se, čím se liší videa malých firem, která se rozjela, od těch, která nikdo neviděl.',
+    'Reels není krátká reklama. Reklama má prodat, Reels má cizí člověk dokoukat a někomu poslat. Změřili jsme na tisících krátkých videí, co lidi opravdu udrží, a co je jen pověra.',
     f'''<h2>Jak jsme to zjišťovali</h2>
-<p>Vzali jsme profily malých firem: kadeřnictví, autoservis, úklidová firma, topenáři, pekárny, restaurace. Každé video jsme porovnali jen s ostatními videi stejného profilu, takže nerozhodovalo, kolik má kdo sledujících. Vyřadili jsme zaplacený dosah, novinky a známé tváře. Zbyla videa, která měla mnohonásobně víc zhlédnutí než to, co firma běžně dává, nejčastěji padesátkrát až třistakrát.</p>
-<h2>Co mají videa, která se rozjela</h2>
+<p>Prošli jsme tři zdroje a u žádného nerozhodovalo, kolik má kdo sledujících:</p>
+{ul(['<b>2 469 krátkých videí, u kterých víme, jak dlouho se na ně lidé opravdu dívali.</b> Počítač v nich změřil střihy, délku, světlo, barvy, pohyb, zvuk, co je vidět a jak hezky. 240 náhodně vybraných z nich jsme obodovali jedno po druhém naslepo, bez znalosti výsledku.', '<b>119 videí jedenácti malých firem</b> z TikToku: jejich trháky proti jejich běžným videím.', '<b>92 242 příspěvků od 4 271 místních firem</b>: co udělá popisek. Každou firmu jsme srovnali jen s ní samotnou.'])}
+<h2>Co lidi udrží</h2>
 {REEL_RULES}
-<table><thead><tr><th>Co v něm je</th><th>Rozjelo se (11 videí)</th><th>Běžné (8 videí)</th></tr></thead><tbody>
-<tr><td>Napětí nebo problém v první vteřině</td><td>9</td><td>0</td></tr>
-<tr><td>Něco se mění až do výsledku na konci</td><td>9</td><td>1 až 2</td></tr>
-<tr><td>Někdo vypráví</td><td>9</td><td>3</td></tr>
-<tr><td>Je pro jeden konkrétní typ člověka</td><td>7</td><td>1</td></tr>
-<tr><td>Prodává nebo končí logem</td><td>1</td><td>5</td></tr>
+<table><thead><tr><th>Kolik videí lidi udrželo</th><th>Když ano</th><th>Když ne</th></tr></thead><tbody>
+<tr><td>Od začátku je na co čekat</td><td>79 %</td><td>22 %</td></tr>
+<tr><td>Je tam krátký titulek</td><td>77 %</td><td>28 %</td></tr>
+<tr><td>Něco je slyšet hned od první vteřiny</td><td>63 %</td><td>36 %</td></tr>
 </tbody></table>
-<p class="note">Je to malý vzorek, rozebíraný ručně. Berte ho jako směr, ne jako zákon. Titulek na začátku měla skoro všechna videa, sám o sobě nerozhodoval.</p>
+<p class="note">Udrželo znamená, že video patřilo do třetiny s nejdelší dobou sledování, ne do třetiny s nejkratší. Kdyby na tom nezáleželo, vyšlo by všude zhruba 50 %. Zvuk je změřený na 2 469 videích, první dva řádky na 240.</p>
+<h2>Ukazujte, jak věc vzniká, ne hotovou</h2>
+<p>Největší rozdíl, který máte v ruce i s obyčejným telefonem, je v tom, co natočíte:</p>
+<table><thead><tr><th>Co je vidět</th><th>Kolik videí lidi udrželo</th></tr></thead><tbody>
+<tr><td>Dílna, stavba, řemeslo</td><td>73 %</td></tr>
+<tr><td>Před a po</td><td>65 %</td></tr>
+<tr><td>Vaření, ruce v kuchyni</td><td>60 %</td></tr>
+<tr><td>Úklid</td><td>60 %</td></tr>
+<tr><td>Hotový interiér</td><td>48 %</td></tr>
+<tr><td>Hotové jídlo zblízka</td><td>37 %</td></tr>
+<tr><td>Selfie</td><td>29 %</td></tr>
+<tr><td>Krajina a výhledy</td><td>23 %</td></tr>
+</tbody></table>
+<p class="note">Videa roztřídil počítač podle obrazu. V každém řádku je jich 41 až 84, berte to tedy jako směr, ne jako přesné číslo.</p>
+<h2>Hezké video a video, které lidi udrží, jsou dvě různé věci</h2>
+<p>Z nejhezčí pětiny videí lidi udrželo 35 %, z té nejméně hezké 63 %. Obyčejný obraz se silným dějem udržel lidi v 18 videích z 20, hezké záběry bez děje ani v jednom z 11. Neznamená to, že máte točit ošklivě. Znamená to, že krása děj nenahradí a že si předem musíte říct, co od videa chcete.</p>
+<h2>Na čem skoro nezáleží</h2>
+<p>Na počtu střihů, na délce do minuty, na světle ani na barvách. Videa bez jediného střihu lidi udržela v 47 %, videa s osmi a víc střihy v 56 %. Sedmivteřinová i padesátivteřinová vyšla skoro stejně. Rychlý střih ani drahá kamera tedy děj nenahradí.</p>
+<h2>Proč se jedno video rozjede a druhé ne</h2>
+<p>To, jestli lidé video dokoukají, jde poznat předem dobře. To, jestli zrovna tohle uvidí tisíc, nebo milion lidí, skoro ne. Když jsme srovnali trháky jedenácti malých firem s jejich běžnými videi, silný začátek a důvod poslat video dál pomáhaly jen o něco, zbytek byla náhoda. Proto točte pravidelně a nesuďte podle jednoho videa.</p>
 <h2>Co psát do popisku</h2>
-<p>U popisků jsme měli čísel víc: 458 videí z osmi profilů. Videa, která v popisku nabízela firmu (cena, „objednejte“, adresa), měla v průměru poloviční zhlédnutí než ostatní videa stejného profilu. Videa s otázkou v popisku byla mezi těmi nejsledovanějšími dvakrát častěji. Do popisku tedy patří otázka na diváka. Adresu a odkaz mají lidé na vašem profilu.</p>
+<p>Stejná firma měla o pětinu míň zhlédnutí, když v popisku vyzývala k reakci („napište“, „označte“), o šestinu míň, když byl popisek delší než 220 znaků, a o osminu míň, když nabízel slevu nebo akci. Otázka nepomáhala ani neškodila. Pomohla konkrétní rada: o osminu víc zhlédnutí a o pětinu víc uložení. Do popisku tedy patří jedna krátká věta, která k videu něco přidá. Adresu a odkaz mají lidé na vašem profilu.</p>
+<h2>Když nechcete virál, ale značku</h2>
+<p>Hotel, architekt nebo ateliér často nechce vtip ani napětí. Chce, aby po videu zůstal dojem, jaké to u něj je. To je jiné video a měří se jinak:</p>
+{ul(['<b>Jeden pocit.</b> Klid po příjezdu, pečlivost, hrdost na řemeslo. Co mu neslouží, vyhoďte.', '<b>Člověk, místo a drobná událost.</b> Někdo prostře stůl, rozsvítí a odejde. Přehlídka hezkých detailů nestačí.', '<b>Skoro žádná slova.</b> Nejvýš tři krátké věty, klidná hudba a zvuk místa.', '<b>Stejné světlo.</b> Všechny záběry mají působit jako z jednoho dne.', '<b>Na konci vaše jméno.</b> Klidně, na dvě vteřiny, na posledním obrazu.'])}
+<p>V Reklu si u každé objednávky vyberete, jestli se mají příspěvky šířit, nebo budovat značku. Ze stejných záběrů vznikne pokaždé jiné video a každé má vlastní hodnocení.</p>
 <h2>Nápady, které má každá firma</h2>
 {ul(['<b>Rada pro jeden typ zákazníka.</b> Ne „Jak pečovat o vlasy“, ale „Když vám řídnou vlasy na temeni“.', '<b>Co se nesmí nebo co lidé dělají špatně.</b> Co u vás odmítnete udělat a proč.', '<b>Od hrozného k hotovému.</b> Opravdu špinavé, rozbité nebo zanedbané. Malý rozdíl nikoho nezajímá.', '<b>Co je uvnitř.</b> Rozebraný stroj, zákulisí kuchyně, co se děje, než přijdou hosté.', '<b>Když se něco nepovede.</b> Dort se cestou zbortil a za hodinu je svatba.', '<b>Situace, kterou zná každý z oboru.</b> Vtip je o divácích, ne o tom, jak jste dobří.'])}
 <h2>Jednoduchý scénář na 40 vteřin</h2>
@@ -99,9 +121,9 @@ page(
 <!--videa-->
 <h2>Jak s tím pomůže Reklo</h2>
 <p>Nahrajete záběry z telefonu a napíšete pár vět o firmě. Reklo z nich udělá Reels podle těchto pravidel, reklamy podle pravidel pro reklamu a ke každému natáčení scénář, co natočit příště. Hotový Reels, který už máte, vám ohodnotí zdarma na stránce {link('hodnoceni-reklamy-zdarma', 'hodnocení zdarma')}.</p>''',
-    [('Jak dlouhý má být Reels?', 'Podle děje. Vtip nebo jedna odpověď 8 až 20 vteřin, rada nebo celý postup s hlasem 25 až 70 vteřin. V našem vzorku měla polovina videí, která se rozjela, přes minutu.'),
+    [('Jak dlouhý má být Reels?', 'Podle děje. Vtip nebo jedna odpověď 8 až 20 vteřin, rada nebo celý postup s hlasem 25 až 70 vteřin. Na délce samotné skoro nezáleží: videa do sedmi vteřin lidi udržela v 43 %, videa mezi půl minutou a minutou v 55 %.'),
      ('Jak často dávat Reels?', 'Dva až tři týdně stačí, pokud jsou pravidelné. Jeden s jasným důvodem, proč ho poslat dál, udělá víc než pět hezkých záběrů.'),
-     ('Musím do Reelsu dávat trendovou hudbu?', 'Ne. Videa, která se rozjela, většinou nesl hlas. Sestřih na hudbu patřil k těm běžným.'),
+     ('Musím do Reelsu dávat trendovou hudbu?', 'Ne. Důležitější je, aby byl zvuk slyšet hned od první vteřiny. A sestřih záběrů na hudbu bez děje lidé přejedou, ať hraje cokoliv.'),
      ('Můžu Reels použít jako reklamu?', 'Můžete ho propagovat, aby ho vidělo víc lidí. Na prodej je ale lepší samostatná reklama, řídí se jinými pravidly.')],
     videos=['tasker-detaily', 'magu-julie'], label='Jak natočit Reels pro firmu')
 
@@ -219,10 +241,12 @@ page(
 <p>Hodnocení stojí na stejných pravidlech, podle kterých Reklo stříhá reklamy. Vyčetli jsme je z kampaní Vista Resortu, Taskeru a Magu:</p>
 {RULES}
 <h2>Podle čeho hodnotíme Reels a TikTok</h2>
-<p>Co prodává v reklamě, Reelsu škodí. Proto má vlastní stupnici, postavenou na videích malých firem, která se rozjela. Jak jsme je vybírali, popisujeme v návodu {link('jak-natocit-reels', 'jak natočit Reels')}.</p>
+<p>Co prodává v reklamě, Reelsu škodí. Proto má vlastní stupnici. Vyzkoušeli jsme ji naslepo na 240 náhodných videích, u kterých víme, jak dlouho se na ně lidé opravdu dívali: ze čtvrtiny s nejnižším skóre lidi udrželo 7 % videí, ze čtvrtiny s nejvyšším 80 %. Jak jsme to měřili, popisujeme v návodu {link('jak-natocit-reels', 'jak natočit Reels')}.</p>
 {REEL_RULES}
+<h2>Podle čeho hodnotíme značkový reel</h2>
+<p>Někdy nejde o zhlédnutí, ale o dojem. Takové video vyberte jako značkový reel. Díváme se na první obraz, světlo a barvy, rytmus, střídmost, na to, jestli v něm je člověk, místo a drobná událost, a jestli je poznat, čí to je.</p>
 <h2>Jak to funguje</h2>
-{ol(['Přihlásíte se e-mailem, heslo nepotřebujete.', 'Vyberete, jestli jde o reklamu, nebo o Reels, a nahrajete video, nejvýš 3 minuty a 300 MB.', 'Do pár minut uvidíte skóre a opravy. Zdarma můžete ohodnotit tři videa.', 'Když budete chtít, Reklo z něj jedním kliknutím udělá lepší verzi. První máte zdarma.'])}
+{ol(['Přihlásíte se e-mailem, heslo nepotřebujete.', 'Vyberete, jestli jde o reklamu, Reels, nebo značkový reel, a nahrajete video, nejvýš 3 minuty a 300 MB.', 'Do pár minut uvidíte skóre a opravy. Zdarma můžete ohodnotit tři videa.', 'Když budete chtít, Reklo z něj jedním kliknutím udělá lepší verzi. První máte zdarma.'])}
 <h2>Co skóre neřekne</h2>
 <p>Skóre hodnotí video. Výsledek kampaně ale závisí i na nabídce, cílení a rozpočtu a u Reels i na tom, komu ho Instagram ukáže jako prvnímu. Skóre vám řekne, kterým videem začít a co na něm opravit, ne kolik přesně prodáte nebo kolik lidí ho uvidí.</p>''',
     [('Je hodnocení opravdu zdarma?', 'Ano, tři videa zdarma a bez karty. Platíte až ve chvíli, kdy chcete, aby vám Reklo reklamy rovnou stříhalo.'),

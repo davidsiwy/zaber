@@ -194,24 +194,46 @@ page('instagram-ads',
      videos=['magu-nikola', 'tasker-recenze', 'vecirek'], label='Instagram ads', alt='reklama-na-instagramu', **E)
 
 page('how-to-make-reels-for-business',
-     'How to make Reels for your business: what the ones that took off have in common | Reklo',
-     'How to film Reels for a business on your phone. We compared videos of small companies that got about a hundred times more views than their others. What is in them, how they start and how long they are.',
+     'How to make Reels for your business: what keeps people watching | Reklo',
+     'How to film Reels for a business on your phone. We measured over two thousand short videos and 92 thousand captions of small companies. What keeps people to the end, what is a myth and what to write in the caption.',
      'How to make Reels for your business',
-     'A Reel is not a short ad. An ad has to sell, a Reel has to be watched to the end by a stranger and sent to somebody. We looked at how videos of small companies that took off differ from the ones nobody saw.',
+     'A Reel is not a short ad. An ad has to sell, a Reel has to be watched to the end by a stranger and sent to somebody. We measured on thousands of short videos what really keeps people watching, and what is just a myth.',
      f'''<h2>How we found out</h2>
-<p>We took profiles of small companies: a hairdresser, a car service, a cleaning company, heating engineers, bakeries, a restaurant. Every video was compared only with other videos of the same profile, so the number of followers did not matter. We left out paid reach, news and famous faces. What remained were videos with many times more views than the company usually gets, mostly fifty to three hundred times.</p>
-<h2>What the videos that took off have in common</h2>
+<p>We went through three sources, and in none of them did the number of followers matter:</p>
+{ul(['<b>2,469 short videos where we know how long people really watched.</b> A computer measured their cuts, length, light, colours, movement, sound, what is in the picture and how pretty it is. We scored 240 of them, picked at random, one by one and blind, without knowing the result.', '<b>119 videos of eleven small companies</b> on TikTok: their hits against their ordinary videos.', '<b>92,242 posts of 4,271 local companies</b>: what the caption does. Every company was compared only with itself.'])}
+<h2>What keeps people watching</h2>
 {REEL_RULES}
-<table><thead><tr><th>What is in it</th><th>Took off (11 videos)</th><th>Ordinary (8 videos)</th></tr></thead><tbody>
-<tr><td>Tension or a problem in the first second</td><td>9</td><td>0</td></tr>
-<tr><td>Something changes until the result at the end</td><td>9</td><td>1 to 2</td></tr>
-<tr><td>Somebody tells it</td><td>9</td><td>3</td></tr>
-<tr><td>It is for one kind of person</td><td>7</td><td>1</td></tr>
-<tr><td>It sells or ends with a logo</td><td>1</td><td>5</td></tr>
+<table><thead><tr><th>How many videos held people</th><th>If yes</th><th>If not</th></tr></thead><tbody>
+<tr><td>There is something to wait for from the start</td><td>79%</td><td>22%</td></tr>
+<tr><td>There is a short title</td><td>77%</td><td>28%</td></tr>
+<tr><td>You hear something from the first second</td><td>63%</td><td>36%</td></tr>
 </tbody></table>
-<p class="note">This is a small sample, taken apart by hand. Treat it as a direction, not a law. Almost every video had a title at the start, so the title alone did not decide.</p>
+<p class="note">Held means that the video was in the third with the longest watch time, not in the third with the shortest. If something did not matter, it would come out at about 50%. Sound is measured on 2,469 videos, the first two rows on 240.</p>
+<h2>Show it being made, not finished</h2>
+<p>The biggest difference you can make even with an ordinary phone is what you film:</p>
+<table><thead><tr><th>What is in the picture</th><th>How many videos held people</th></tr></thead><tbody>
+<tr><td>A workshop, a building site, a craft</td><td>73%</td></tr>
+<tr><td>Before and after</td><td>65%</td></tr>
+<tr><td>Cooking, hands in the kitchen</td><td>60%</td></tr>
+<tr><td>Cleaning</td><td>60%</td></tr>
+<tr><td>A finished interior</td><td>48%</td></tr>
+<tr><td>A close-up of finished food</td><td>37%</td></tr>
+<tr><td>A selfie</td><td>29%</td></tr>
+<tr><td>Landscapes and views</td><td>23%</td></tr>
+</tbody></table>
+<p class="note">A computer sorted the videos by what is in the picture. There are 41 to 84 of them in each row, so treat it as a direction, not an exact number.</p>
+<h2>A pretty video and a video that keeps people are two different things</h2>
+<p>Of the prettiest fifth of the videos 35% held people, of the least pretty fifth 63%. An ordinary picture with a strong story held people in 18 videos out of 20, pretty shots without a story in none of 11. It does not mean you should film ugly. It means that beauty cannot replace a story, and that you have to decide in advance what you want from the video.</p>
+<h2>What hardly matters</h2>
+<p>The number of cuts, the length up to a minute, light and colours. Videos without a single cut held people in 47% of cases, videos with eight or more cuts in 56%. Seven seconds or fifty made almost no difference. So neither fast editing nor an expensive camera can replace a story.</p>
+<h2>Why one video takes off and another does not</h2>
+<p>Whether people will watch a video to the end can be told quite well in advance. Whether this one will be seen by a thousand or a million people, hardly. When we compared the hits of eleven small companies with their ordinary videos, a strong start and a reason to send it on helped only a little, the rest was chance. So film regularly and do not judge by one video.</p>
 <h2>What to write in the caption</h2>
-<p>For captions we had more numbers: 458 videos from eight profiles. Videos whose caption offered the company (price, "order now", address) got on average half the views of the other videos on the same profile. Videos with a question in the caption were twice as likely to be among the most watched. So ask your viewers something. People find your address and link on your profile.</p>
+<p>The same company got a fifth fewer views when the caption asked for a reaction ("comment", "tag"), a sixth fewer when it was longer than 220 characters and an eighth fewer when it offered a sale. A question neither helped nor hurt. A specific tip did help: an eighth more views and a fifth more saves. So write one short sentence that adds something to the video. People find your address and link on your profile.</p>
+<h2>When you want a brand, not a hit</h2>
+<p>A hotel, an architect or a studio often wants no jokes and no tension. They want people to remember what it feels like at their place. That is a different video and it is measured differently:</p>
+{ul(['<b>One feeling.</b> Calm after arrival, care, pride in the craft. Throw out what does not serve it.', '<b>A person, a place and a small event.</b> Somebody lays the table, turns on the light and leaves. A parade of pretty details is not enough.', '<b>Hardly any words.</b> Three short lines at most, calm music and the sound of the place.', '<b>The same light.</b> All shots should look like one day.', '<b>Your name at the end.</b> Quietly, for two seconds, on the last picture.'])}
+<p>In Reklo you choose with every order whether the posts should spread or build your brand. The same footage makes two different videos, and each has its own score.</p>
 <h2>A simple 40-second script</h2>
 {ol(['0 to 2 s: show the problem and say who the video is for.', '2 to 8 s: why it happens or what people do wrong.', '8 to 32 s: three to five steps, one shot and one sentence each.', '32 to 40 s: the finished result next to what it looked like at the start. End.'])}
 <h2>Technique</h2>
@@ -219,9 +241,9 @@ page('how-to-make-reels-for-business',
 <!--videa-->
 <h2>How Reklo helps</h2>
 <p>Upload clips from your phone and write a few lines about your business. Reklo makes Reels by these rules, ads by the rules for ads, and a script for what to film next. It also scores a Reel you already have, for free, at {link('free-ad-score', 'free score')}.</p>''',
-     [('How long should a Reel be?', 'It depends on the story. A joke or one answer 8 to 20 seconds, advice or a whole process with a voice 25 to 70 seconds. In our sample half of the videos that took off were over a minute.'),
+     [('How long should a Reel be?', 'It depends on the story. A joke or one answer 8 to 20 seconds, advice or a whole process with a voice 25 to 70 seconds. Length alone hardly matters: videos under seven seconds held people in 43% of cases, videos between half a minute and a minute in 55%.'),
       ('How often should I post?', 'Two or three a week is enough if you are consistent. One with a clear reason to send it on does more than five pretty shots.'),
-      ('Do I need trending music?', 'No. Most videos that took off were carried by a voice. Montages set to music were among the ordinary ones.')],
+      ('Do I need trending music?', 'No. It matters more that there is sound from the very first second. And people scroll past a montage set to music without a story, whatever is playing.')],
      videos=['tasker-detaily', 'magu-julie'], label='How to make Reels', alt='jak-natocit-reels', **E)
 
 page('tiktok-ads-for-business',
@@ -294,10 +316,12 @@ page('free-ad-score',
 <h2>How we score ads</h2>
 {RULES}
 <h2>How we score Reels and TikToks</h2>
-<p>What sells in an ad hurts a Reel. That is why it has its own scale, built on videos of small companies that took off.</p>
+<p>What sells in an ad hurts a Reel. That is why it has its own scale. We tested it blind on 240 random videos where we know how long people really watched: of the quarter with the lowest score 7% of videos held people, of the quarter with the highest score 80%. How we measured it is in the guide {link('how-to-make-reels-for-business', 'how to make Reels')}.</p>
 {REEL_RULES}
+<h2>How we score brand Reels</h2>
+<p>Sometimes it is not about views but about the impression. Mark such a video as a brand Reel. We look at the first picture, light and colour, rhythm, restraint, whether there is a person, a place and a small event in it, and whether you can tell whose it is.</p>
 <h2>How it works</h2>
-{ol(['Sign in with your e-mail, no password needed.', 'Say whether it is an ad or a Reel and upload the video, up to 3 minutes and 300 MB.', 'Within minutes you see the score and fixes. Three videos are free.', 'If you like, Reklo makes a better version of it with one click. The first one is free.'])}''',
+{ol(['Sign in with your e-mail, no password needed.', 'Say whether it is an ad, a Reel or a brand Reel and upload the video, up to 3 minutes and 300 MB.', 'Within minutes you see the score and fixes. Three videos are free.', 'If you like, Reklo makes a better version of it with one click. The first one is free.'])}''',
      [('Is it really free?', 'Yes, three videos free and no card. You only pay if you want Reklo to edit your ads for you.'),
       ('What happens to my video?', 'We keep it for up to 7 days so you can make a better version of it with one click. Then we delete it and keep only the result.')],
      cta='score', label='Free ad and Reel score', alt='hodnoceni-reklamy-zdarma', **E)
