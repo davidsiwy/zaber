@@ -13,7 +13,7 @@ def skupiny(gs):
     return o
 
 
-PCS = [('Odpovědi na dotazy', 'Nejsilnější typ vůbec: v datech má o 16 procent víc zhlédnutí než běžný příspěvek stejného profilu.', [
+PCS = [('Odpovědi na dotazy', 'V datech mají o 13 procent víc zhlédnutí než ostatní příspěvky stejného profilu, u místních firem dokonce skoro o čtvrtinu.', [
     ('Poslední dotaz ze zpráv.', 'Vyfoťte ho nebo opište na obrazovku a odpovězte.'), ('„Kolik to stojí?“', 'Řekněte cenu a rozepište, co je v ní.'), ('„Jak dlouho to trvá?“', 'Ukažte celý postup s časy.'), ('„Dá se to opravit?“', 'Na skutečném kusu, který vám někdo přinesl.'),
     ('„V čem je rozdíl?“', 'Dva podobné výrobky nebo služby vedle sebe.'), ('„Bolí to? Je to těžké? Zvládnu to?“', 'Poctivá odpověď na obavu, kterou má každý nový zákazník.'), ('Dotaz, který dostáváte pořád dokola.', 'Karusel, na který pak můžete odkazovat.')]),
     ('Jak to vzniká', 'Lidé rádi vidí práci, které nerozumí. Ukažte postup, ne jen výsledek.', [
@@ -28,7 +28,7 @@ PCS = [('Odpovědi na dotazy', 'Nejsilnější typ vůbec: v datech má o 16 pro
     ('Kdo u nás pracuje.', 'Jméno, co dělá a jedna věc, kterou o něm hosté nevědí.'), ('Stálý zákazník.', 'Proč chodí a co si dává.'), ('První den.', 'Fotka z otevření a stejné místo dnes.'), ('Co je za rohem.', 'Kam zajít před návštěvou nebo po ní.'), ('Nejhezčí hodina u vás.', 'Kdy přijít, když chce mít člověk klid.'), ('Věc, které se v práci smějete.', 'Skutečná příhoda, ne sehraná scénka.')]),
     ('Nabídka, aniž byste tlačili', 'Slevy a výzvy k nákupu zhlédnutí ubírají. Prodávat jde i jinak.', [
     ('Uvolnil se termín.', 'Kdy a na co. Nejlépe do příběhu.'), ('Poslední kusy.', 'Kolik jich zbývá a jestli ještě budou.'), ('Pro koho to není.', 'Upřímnost, která přivede ty správné.'), ('Co je v ceně.', 'Rozložte balíček na stůl a pojmenujte každou věc.'), ('Nejčastější objednávka.', 'A proč zrovna ta.')])]
-PEN = [('Answers to questions', 'The strongest type of all: in our data it gets 16 percent more views than a usual post of the same profile.', [
+PEN = [('Answers to questions', 'In our data they get 13 percent more views than the other posts of the same profile, and for local businesses almost a quarter more.', [
     ('The last question in your inbox.', 'Put it on screen and answer it.'), ('"How much is it?"', 'Say the price and break down what is in it.'), ('"How long does it take?"', 'Show the whole process with times.'), ('"Can it be fixed?"', 'On a real thing someone brought you.'),
     ('"What is the difference?"', 'Two similar products or services side by side.'), ('"Does it hurt? Is it hard? Can I do it?"', 'An honest answer to the worry every new customer has.'), ('The question you get all the time.', 'Make a carousel you can point people to.')]),
     ('How it is made', 'People love watching work they do not understand. Show the process, not just the result.', [
@@ -84,7 +84,7 @@ page('napady-na-reels', 'Nápady na Reels pro firmy: 17 i s prvním záběrem | 
      ''.join(f'<h2>{h}</h2>{reely(r, True)}' for h, r in RCS) + '''<h2>Čtyři pravidla pro každý z nich</h2>
 <ol><li><b>Titulek do sedmi slov.</b> Normální věta, jakou byste napsali kamarádovi.</li><li><b>Zvuk od první vteřiny.</b> Hlas, nástroj, voda. Videa s tichým začátkem lidé přejíždějí častěji.</li><li><b>Výsledek nechte na konec.</b> Kdo ho uvidí hned, nemá na co čekat.</li><li><b>Žádná výzva.</b> „Sledujte nás“ a „odkaz v profilu“ zhlédnutí ubírají.</li></ol>
 <p>Proč zrovna tahle: podrobnosti jsou v návodu <a href="/jak-natocit-reels/">jak natočit Reels pro firmu</a> a ve studii <a href="/co-zvysuje-dosah-na-instagramu-a-tiktoku/">co opravdu zvyšuje dosah</a>.</p>''',
-     [('Musím v Reels mluvit?', 'Ne. Když je vidět, co se děje, stačí titulek a zvuk místa. Hlas přidejte, když máte co vysvětlit.'), ('Mám použít trendy hudbu?', 'Nemusíte. Na 4,5 milionu příspěvků vyšla videa s vlastním zvukem dokonce o pár procent líp. Firemní účty navíc nesmějí používat všechny známé skladby.'), ('Kolik Reels týdně?', 'Dva stačí. Raději jeden s dějem než pět sestřihů.')],
+     [('Musím v Reels mluvit?', 'Ne. Když je vidět, co se děje, stačí titulek a zvuk místa. Hlas přidejte, když máte co vysvětlit.'), ('Mám použít trendy hudbu?', 'Nemusíte. Na 4,5 milionu příspěvků vyšla videa s vlastním zvukem dokonce o sedminu líp. Firemní účty navíc nesmějí používat všechny známé skladby.'), ('Kolik Reels týdně?', 'Dva stačí. Raději jeden s dějem než pět sestřihů.')],
      videos=[], kind='seznam', label='Nápady na Reels', updated=U, published=U, alt='en/reels-ideas-for-business', rel=['jak-natocit-reels', 'napady-na-prispevky-na-instagram', 'jak-dlouhy-ma-byt-reel'])
 page('reels-ideas-for-business', 'Reels Ideas for Business: 17 With the First Shot | Reklo',
      'Reels ideas for small businesses by industry. For each one you know what goes in the first two seconds, what happens next and how the video ends.',
@@ -92,7 +92,7 @@ page('reels-ideas-for-business', 'Reels Ideas for Business: 17 With the First Sh
      ''.join(f'<h2>{h}</h2>{reely(r, False)}' for h, r in REN) + '''<h2>Four rules for all of them</h2>
 <ol><li><b>A title of up to seven words.</b> A normal sentence, the way you would text a friend.</li><li><b>Sound from the first second.</b> A voice, a tool, water. People scroll past quiet openings more often.</li><li><b>Keep the result for the end.</b> If people see it right away, there is nothing to wait for.</li><li><b>No call to action.</b> "Follow us" and "link in bio" take views away.</li></ol>
 <p>The reasons are in the guide <a href="/en/how-to-make-reels-for-business/">how to make Reels for business</a> and the study <a href="/en/what-gets-more-views-on-tiktok-and-instagram/">what actually gets more views</a>.</p>''',
-     [('Do I have to talk in a Reel?', 'No. When people can see what is happening, a title and the sound of the place are enough. Add a voice when you have something to explain.'), ('Should I use trending music?', 'You do not have to. Across 4.5 million posts, videos with original sound even did a few percent better. Business accounts also cannot use every popular song.'), ('How many Reels a week?', 'Two are enough. One with a story beats five montages.')],
+     [('Do I have to talk in a Reel?', 'No. When people can see what is happening, a title and the sound of the place are enough. Add a voice when you have something to explain.'), ('Should I use trending music?', 'You do not have to. Across 4.5 million posts, videos with original sound even did about 15 percent better. Business accounts also cannot use every popular song.'), ('How many Reels a week?', 'Two are enough. One with a story beats five montages.')],
      videos=[], kind='seznam', label='Reels ideas', updated=U, published=U, lang='en', alt='napady-na-reels', rel=['how-to-make-reels-for-business', 'instagram-post-ideas-for-business', 'how-long-should-a-reel-be'])
 
 # ---------------------------------------------------------------- kalendář

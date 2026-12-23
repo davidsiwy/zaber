@@ -1,31 +1,25 @@
 """Stránka oboru z našich dat: co se rozjelo, co zhlédnutí zvedá a ubírá, videa k natočení, popisky, běžná čísla a rada k reklamě."""
-from kusy import data, bars2, copylist, examples, tiles, num, pct
+from kusy import data, copylist, examples, tiles, num, pct
 from napady import reely
 from pages import page
+from temata import graf
 
 U = '2026-12-23'
 
 
-def slova(g, xs, l):
-    """xs: (slovo v datech, česky, anglicky). Procenta se berou z dat, ne z ruky."""
-    d = {a: p for a, _, _, p in data('obory')[g]['nahoru'] + data('obory')[g]['dolu']}
-    return [(cs if l == 'cs' else en, d[k]) for k, cs, en in xs]
-
-
-def obor(g, slug, title, desc, h1, lead, typy, up, dn, videa, popisky, tagy, reklama, faq, short, label, rel, ukazky=()):
-    """Každý parametr kromě g, up a dn je dvojice (česky, anglicky)."""
+def obor(g, slug, title, desc, h1, lead, typy, videa, popisky, tagy, reklama, faq, short, label, rel, ukazky=()):
+    """Každý parametr kromě g je dvojice (česky, anglicky)."""
     b = data('obory')[g]; pr = b.get('profily')  # profily vybrané podle hashtagů oboru
     for i, l in enumerate(('cs', 'en')):
         cs = l == 'cs'; t = lambda a, e: a if cs else e
         P, F = num(b['postu'], l), num(b['firem'], l); kdo = t('profilů', 'profiles') if pr else t('firem', 'businesses'); ci = t('z oboru', 'industry') if pr else t('firem', 'business')
         co = ''.join(f'<h3>{h[i]}</h3><p>{p[i]}</p>{examples(g, ix, l)}' for h, p, ix in typy)
-        rows = sorted(slova(g, up, l) + slova(g, dn, l), key=lambda r: -r[1])
         body = f'''<h2>{t('Co se rozjelo', 'What took off')}</h2>
 <p>{t(f'Z {P} příspěvků od {F} {kdo} jsme vybrali ty, které měly mnohonásobně víc zhlédnutí, než je u jejich profilu obvyklé, a hledali, co mají společného. Číslo u každého říká, kolikrát.', f'From {P} posts by {F} {kdo} we picked the ones that got many times more views than their profile usually does, and looked for what they share. The number shows how many times.')}</p>
 {co}
 <h2>{t('Co zhlédnutí zvedá a co ubírá', 'What raises views and what lowers them')}</h2>
-<p>{t('Porovnali jsme příspěvky stejných profilů podle toho, která slova mají v popisku.', 'We compared posts of the same profiles by the words in their captions.')}</p>
-{bars2(rows, l, t('Zhlédnutí příspěvků s daným slovem proti obvyklému příspěvku téhož profilu. Počítáme jen slova z nejméně čtrnácti příspěvků od pěti ' + kdo + '. Slovo samo nic nedělá, ukazuje, o čem příspěvek je.', 'Views of posts with the word compared with the usual post of the same profile. We only count words found in at least fourteen posts by five ' + kdo + '. The word itself does nothing, it shows what the post is about.'))}
+<p>{t('Popisek prozradí, o čem příspěvek je. Porovnali jsme proto příspěvky s daným tématem s ostatními příspěvky stejných profilů.', 'A caption gives away what a post is about. So we compared posts on each topic with the other posts of the same profiles.')}</p>
+{graf(g, l)}
 <h2>{t('Videa, která natočíte tento týden', 'Videos you can film this week')}</h2>
 {reely(videa[i], cs)}
 <h2>{t('Popisky ke zkopírování', 'Captions to copy')}</h2>

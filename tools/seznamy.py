@@ -50,7 +50,7 @@ page('popisky-na-instagram',
 <h2>Jak napsat vlastní popisek</h2>
 {ol(['<b>Neopisujte fotku.</b> Západ slunce je vidět. Napište, co vidět není: že jste na něj čekali dvě hodiny.', '<b>Jedna věta stačí.</b> Na 4,5 milionu příspěvků jsme ověřili, že délka popisku zhlédnutí skoro nemění. Texty nad 220 znaků vycházely o pár procent hůř.', '<b>Konkrétní slovo místo velkého.</b> „Devět set metrů převýšení“ je víc než „úžasný výlet“.', '<b>Přečtěte ho nahlas.</b> Když byste to kamarádovi neřekli, nepište to.'])}
 <h2>Co do popisku nepsat</h2>
-<p>Pokud vám jde o dosah, vynechte „označte kamaráda“, „odkaz v profilu“, „sledujte nás“ a soutěže. Příspěvky s nimi mají u stejných profilů o 7 až 27 procent méně zhlédnutí. Podrobně to rozebíráme ve studii <a href="/co-zvysuje-dosah-na-instagramu-a-tiktoku/">co opravdu zvyšuje dosah</a>.</p>''',
+<p>Pokud vám jde o dosah, vynechte „označte kamaráda“, „odkaz v profilu“, „sledujte nás“ a soutěže. Příspěvky s nimi mají u stejných profilů o 6 až 15 procent méně zhlédnutí. Podrobně to rozebíráme ve studii <a href="/co-zvysuje-dosah-na-instagramu-a-tiktoku/">co opravdu zvyšuje dosah</a>.</p>''',
      [('Jak dlouhý může být popisek na Instagramu?', 'Až 2 200 znaků. V náhledu se ale ukáže jen zhruba prvních 125, proto to důležité napište na začátek.'),
       ('Kolik hashtagů dát pod příspěvek?', 'Nejvýš pět, víc jich Instagram od prosince 2025 nepustí. Vyberte obor, místo a to, co na fotce je.'),
       ('Můžu si popisky odsud zkopírovat?', 'Ano, jsou k volnému použití. Klepněte na Kopírovat a vložte je pod fotku.'),
@@ -78,7 +78,7 @@ page('instagram-captions-for-business',
 <h2>How to write your own</h2>
 {ol(['<b>Do not describe the picture.</b> People can see the sunset. Write what they cannot see: that you waited two hours for it.', '<b>One sentence is enough.</b> Across 4.5 million posts, caption length hardly changed views. Texts over 220 characters did a few percent worse.', '<b>A specific word beats a big one.</b> "The broth has been on since six" says more than "made with love".', '<b>Read it out loud.</b> If you would not say it to a customer, do not write it.'])}
 <h2>What to leave out</h2>
-<p>If you want reach, skip "tag a friend", "link in bio", "follow us" and giveaways. Posts of the same profiles that contain them get 7 to 27 percent fewer views. See the study: <a href="/en/what-gets-more-views-on-tiktok-and-instagram/">what actually gets more views</a>.</p>
+<p>If you want reach, skip "tag a friend", "link in bio", "follow us" and giveaways. Posts of the same profiles that contain them get 6 to 15 percent fewer views. See the study: <a href="/en/what-gets-more-views-on-tiktok-and-instagram/">what actually gets more views</a>.</p>
 <h2>Three captions to avoid, and what to write instead</h2>
 <div class="tw"><table><thead><tr><th>Instead of</th><th>Write</th></tr></thead><tbody>
 <tr><td>We are thrilled to announce our new menu!</td><td>Six new dishes. The duck took four tries.</td></tr>
@@ -103,26 +103,26 @@ page('hashtagy-na-instagram',
      'Hashtagy na Instagram: seznam podle oboru a kolik jich dát | Reklo',
      'České hashtagy na Instagram podle oboru ke zkopírování. Kolik hashtagů dát, když jich Instagram pustí jen pět, a jestli má smysl #fyp a #viral.',
      'Hashtagy na Instagram',
-     'Instagram od prosince 2025 pustí pod příspěvek nejvýš pět hashtagů. Tady je pět pro každý obor, rovnou ke zkopírování, a co o hashtazích ukázalo 4,5 milionu příspěvků.',
+     'Instagram i TikTok dnes pustí pod příspěvek nejvýš pět hashtagů. Tady je pět pro každý obor, rovnou ke zkopírování, a co o hashtazích ukázalo 4,5 milionu příspěvků.',
      f'''<h2>Pět hashtagů podle oboru</h2>
 <p>Jeden vyměňte za svoje město nebo čtvrť. Bez háčků a čárek je najde víc lidí.</p>
 <ul class="cp">{''.join(f'<li><span>{t}</span><button type="button" data-copy>Kopírovat</button></li>' if False else f'<li><span>{t}</span><small>{n}</small><button type="button" data-copy>Kopírovat</button></li>' for _, n, t in HCS)}</ul>
 <h2>Kolik hashtagů dát</h2>
-<p>Na TikToku, kde limit tak přísný není, jsme porovnali příspěvky stejných profilů podle počtu hashtagů:</p>
-{bars2([(('žádný' if b == '0' else b + (' hashtag' if b == '1' else ' hashtagy' if b in ('2', '3', '4') else ' hashtagů')), p) for b, p in TAG if b in ('0', '1', '2', '3', '5', '8', '10', '13', '15+')], 'cs', '4,5 milionu příspěvků na TikToku, zhlédnutí proti obvyklému příspěvku téhož profilu.', 0)}
-<p>Příspěvky bez hashtagů mají o osminu méně zhlédnutí. Od pěti hashtagů výš se už skoro nic nemění. Limit pěti tedy o dosah nepřipraví nikoho.</p>
+<p>Instagram zavedl limit pěti hashtagů v prosinci 2025, TikTok už v srpnu 2025. Předtím jich lidé dávali i patnáct, a tak jde porovnat, jak si vedly příspěvky stejných profilů podle jejich počtu:</p>
+{bars2([(('žádný' if b == '0' else b + (' hashtag' if b == '1' else ' hashtagy' if b in ('2', '3', '4') else ' hashtagů')), p) for b, p in TAG if b in ('0', '1', '2', '3', '5', '8', '10', '13', '15+')], 'cs', '4,5 milionu příspěvků na TikToku z let 2022 až 2025, zhlédnutí proti obvyklému příspěvku téhož profilu.', 0)}
+<p>Dlouhá řada hashtagů pár procent přidávala, jenže ta už dnes nejde. Mezi žádným a pěti hashtagy je rozdíl jen pár procent, takže nemá smysl s nimi trávit čas. Vyberte pět, které sedí, a jděte dál.</p>
 <h2>Jak vybrat svých pět</h2>
 {ol(['<b>Obor:</b> #kadernictvi, ne #krasa.', '<b>Místo:</b> #brno nebo #vinohrady. U místní firmy nejdůležitější ze všech.', '<b>Co je na fotce:</b> #balayage, #kvaskovychleb.', '<b>Pro koho to je:</b> #nevesta, #prvnibydleni.', '<b>Vlastní:</b> jméno firmy, aby se vaše práce dala najít pohromadě.'])}
 <h2>Má smysl #fyp, #viral a #trending?</h2>
-<p>Skoro žádný. Příspěvky s #fyp a #viral mají o dvě procenta víc zhlédnutí, s #trending ani to ne. Na Instagramu navíc zaberou jedno z pěti míst, které potřebujete na obor a město.</p>
+<p>Skoro žádný. Příspěvky s #viral mají o šest procent víc zhlédnutí, s #trending o tři až čtyři a s #fyp o dvě. A zaberou jedno z pěti míst, které potřebujete na obor a město.</p>
 <h2>K čemu hashtagy dnes jsou</h2>
 <p>Lidé už přes ně moc nehledají a dosah nezvednou. Síti ale pomáhají pochopit, o čem příspěvek je a komu ho ukázat. Totéž udělají slova v popisku a v obraze. Napište proto normální větou, co děláte a kde: „Kváskový chléb z Líšně, první várka v šest ráno.“</p>''',
      [('Kolik hashtagů povolí Instagram?', 'Pět na příspěvek i Reels. Omezení zavedl v prosinci 2025, předtím jich pouštěl třicet.'),
       ('Patří hashtagy do popisku, nebo do komentáře?', 'Do popisku. Do komentáře se dávaly, aby nerušily. S pěti hashtagy už není co schovávat.'),
       ('Mám psát hashtagy s diakritikou?', 'Raději bez ní. Většina lidí je tak píše a příspěvky se pak potkají pod jedním hashtagem.'),
-      ('Kolik hashtagů dát na TikTok?', 'Tři až osm, které odpovídají obsahu. Nad osm už zhlédnutí nepřibývají.')],
+      ('Kolik hashtagů dát na TikTok?', 'Taky nejvýš pět, víc jich aplikace od srpna 2025 nepustí. Stejně jako na Instagramu vyberte obor, místo a to, co je ve videu.')],
      videos=[], kind='seznam', label='Hashtagy na Instagram', updated=U, published=U, alt='en/instagram-hashtags-for-business',
-     short=['Instagram pustí nejvýš pět hashtagů.', 'Vyberte obor, místo, co je na fotce, pro koho to je a vlastní jméno.', 'Příspěvky bez hashtagů mají o 13 % méně zhlédnutí, od pěti výš už rozdíl není.', '#fyp ani #viral dosah nezvednou.'],
+     short=['Instagram i TikTok pustí nejvýš pět hashtagů.', 'Vyberte obor, místo, co je na fotce, pro koho to je a vlastní jméno.', 'Mezi žádným a pěti hashtagy je rozdíl jen pár procent.', '#fyp ani #viral dosah nezvednou.'],
      rel=['popisky-na-instagram', 'co-zvysuje-dosah-na-instagramu-a-tiktoku', 'napady-na-prispevky-na-instagram'])
 
 from obory_nazvy import OB
@@ -131,22 +131,22 @@ page('instagram-hashtags-for-business',
      'Instagram Hashtags for Business: Lists by Industry (2027) | Reklo',
      'Hashtags that real local businesses use, sorted by 28 industries. How many to use now that Instagram allows only five, and whether #fyp and #viral help.',
      'Instagram hashtags for business',
-     'Instagram allows five hashtags per post since December 2025. Here are the ones local businesses in your industry use most, and what 4.5 million posts say about how much they help.',
+     'Instagram and TikTok now allow five hashtags per post. Here are the ones local businesses in your industry use most, and what 4.5 million posts say about how much they help.',
      f'''<h2>Hashtags by industry</h2>
 <p>These are the tags used by the most businesses in each industry, not the tags with the most posts. Take two or three and add your city and your own name.</p>
 <ul class="cp">{''.join(f'<li><span>{" ".join("#" + h for h, _ in HT[g][:9])}</span><small>{OB[g][1]}</small><button type="button" data-copy>Copy</button></li>' for g in OB if g in HT and g != 'firmy')}</ul>
 <p class="src">Hashtags in 106,000 TikTok posts by 5,069 local businesses, ranked by the share of businesses that use them.</p>
 <h2>How many hashtags to use</h2>
-<p>TikTok is less strict about the number, so there we could compare posts of the same profiles:</p>
-{bars2([(('none' if b == '0' else b + (' hashtag' if b == '1' else ' hashtags')), p) for b, p in TAG if b in ('0', '1', '2', '3', '5', '8', '10', '13', '15+')], 'en', '4.5 million TikTok posts, views compared with the usual post of the same profile.', 0)}
-<p>Posts without hashtags get about an eighth fewer views. From five hashtags up, hardly anything changes. So the limit of five costs nobody any reach.</p>
+<p>Instagram introduced the limit of five in December 2025, TikTok already in August 2025. Before that people used as many as fifteen, so we could compare how posts of the same profiles did by the number:</p>
+{bars2([(('none' if b == '0' else b + (' hashtag' if b == '1' else ' hashtags')), p) for b, p in TAG if b in ('0', '1', '2', '3', '5', '8', '10', '13', '15+')], 'en', '4.5 million TikTok posts from 2022 to 2025, views compared with the usual post of the same profile.', 0)}
+<p>A long row of hashtags used to add a few percent, but it is no longer possible. Between none and five there is only a few percent of difference, so do not spend time on them. Pick five that fit and move on.</p>
 <h2>How to pick your five</h2>
 {ol(['<b>Your trade:</b> #hairsalon, not #beauty.', '<b>Your place:</b> #austin or #southcongress. For a local business this one matters most.', '<b>What is in the picture:</b> #balayage, #sourdough.', '<b>Who it is for:</b> #bridetobe, #firsthome.', '<b>Your own:</b> the name of your business, so your work can be found in one place.'])}
 <h2>Do #fyp, #viral and #trending work?</h2>
-<p>Barely. Posts with #fyp or #viral get two percent more views and #trending does nothing. On Instagram they also take one of the five spots you need for your trade and your city.</p>''',
+<p>Barely. Posts with #viral get six percent more views, #trending three to four and #fyp two. They also take one of the five spots you need for your trade and your city.</p>''',
      [('How many hashtags does Instagram allow?', 'Five per post or Reel. The limit came in December 2025, before that it was thirty.'),
       ('Should hashtags go in the caption or in a comment?', 'In the caption. People used to hide long lists in a comment. With five there is nothing left to hide.'),
-      ('How many hashtags should I use on TikTok?', 'Three to eight that match the content. Above eight, views stop growing.')],
+      ('How many hashtags should I use on TikTok?', 'Five at most as well, because the app has not accepted more since August 2025. As on Instagram, choose your trade, your place and what is in the video.')],
      videos=[], kind='seznam', label='Hashtags by industry', updated=U, published=U, lang='en', alt='hashtagy-na-instagram',
      short=['Instagram accepts five hashtags at most.', 'Pick your trade, your place, what is in the picture, who it is for and your own name.', 'Posts without hashtags get 13% fewer views, above five the difference disappears.', 'Neither #fyp nor #viral raises reach.'],
      rel=['instagram-captions-for-business', 'what-gets-more-views-on-tiktok-and-instagram', 'instagram-post-ideas-for-business'])

@@ -121,7 +121,7 @@ n('cs', 'instagram-reels', 'Instagram Reels: co to je, jak je přidat a nastavit
 <h2>Jak přidat Reels</h2>
 {ol(['Klepněte na <b>plus</b> a vyberte Reels.', 'Natočte video, nebo vyberte hotové z telefonu.', 'Přidejte titulky a krátký nadpis. Držte je <a href="/rozmery-na-instagram-facebook-a-tiktok/">mimo tlačítka</a>.', 'Vyberte <b>úvodní obrázek</b>. Nadpis dejte doprostřed, v profilu se nahoře a dole ořízne.', 'Napište popisek normální větou: co, kde, pro koho.', 'Přidejte místo a zveřejněte, nebo v Dalších možnostech naplánujte.'])}
 <h2>Hudba u firemního účtu</h2>
-<p>Firemní profily nemají přístup ke všem populárním skladbám, protože je vydavatelé pro reklamu nepovolili. Buď použijte hudbu, kterou vám Instagram nabídne, nebo zvuk místa a hlas. V datech ze 4,5 milionu příspěvků vyšla videa s vlastním zvukem dokonce o pár procent lépe.</p>
+<p>Firemní profily nemají přístup ke všem populárním skladbám, protože je vydavatelé pro reklamu nepovolili. Buď použijte hudbu, kterou vám Instagram nabídne, nebo zvuk místa a hlas. V datech ze 4,5 milionu příspěvků vyšla videa s vlastním zvukem dokonce o sedminu lépe.</p>
 <h2>Proč Reels nemají zhlédnutí</h2>
 {ul(['<b>Nic se v nich neděje.</b> Sestřih hezkých záběrů lidé přejedou, protože není na co čekat.', '<b>Začínají pozdě.</b> První dvě vteřiny jsou logo nebo nádech.', '<b>Mají vodoznak z TikToku.</b> Taková videa Instagram doporučuje méně.', '<b>Chtějí něco od lidí.</b> „Sledujte nás“ a „odkaz v biu“ jdou ruku v ruce s menším počtem zhlédnutí.'])}
 <h2>Kolik zhlédnutí je normálních</h2>
