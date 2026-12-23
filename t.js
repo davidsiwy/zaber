@@ -51,13 +51,16 @@
     '@media(max-width:520px){.ck-bar{left:10px;right:10px;bottom:10px;padding:14px 16px;border-radius:22px;font-size:.875rem;line-height:1.4}.ck-bar p{margin-bottom:10px}.ck-bar button{flex:1;padding:9px 12px}}';
   var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
   var bar = document.createElement('div');
-  bar.className = 'ck-bar'; bar.setAttribute('role', 'dialog'); bar.setAttribute('aria-label', 'Souhlas s cookies');
-  var en = /^en/.test(document.documentElement.lang || '');
-  bar.innerHTML = en
-    ? '<p>We use cookies to measure visits and ads. We only turn them on with your consent. <a href="/ochrana-udaju.html">Privacy</a></p>' +
-      '<div class="ck-row"><button type="button" class="ck-yes">Allow</button><button type="button" class="ck-no">Essential only</button></div>'
-    : '<p>Cookies na měření návštěvnosti a reklam spustíme, jen když nám to povolíte. <a href="/ochrana-udaju.html">Víc</a></p>' +
-      '<div class="ck-row"><button type="button" class="ck-yes">Povolit</button><button type="button" class="ck-no">Jen nezbytné</button></div>';
+  // Text lišty podle jazyka stránky: text, odkaz na soukromí, povolit, jen nezbytné, popis pro čtečky.
+  var l = (document.documentElement.lang || 'cs').slice(0, 2), own = /(^|\.)getreklo\.com$/.test(location.hostname);
+  var L = {
+    cs: ['Cookies na měření návštěvnosti a reklam spustíme, jen když nám to povolíte.', 'Víc', 'Povolit', 'Jen nezbytné', 'Souhlas s cookies', '/ochrana-udaju.html'],
+    en: ['We use cookies to measure visits and ads. We only turn them on with your consent.', 'Privacy', 'Allow', 'Essential only', 'Cookie consent', own ? '/privacy.html' : '/en/privacy.html'],
+    de: ['Cookies zum Messen von Besuchen und Werbung setzen wir nur mit Ihrer Einwilligung.', 'Datenschutz', 'Erlauben', 'Nur notwendige', 'Einwilligung in Cookies', '/de/datenschutz.html']
+  }[l] || null;
+  if (!L) L = ['We use cookies to measure visits and ads. We only turn them on with your consent.', 'Privacy', 'Allow', 'Essential only', 'Cookie consent', own ? '/privacy.html' : '/en/privacy.html'];
+  bar.className = 'ck-bar'; bar.setAttribute('role', 'dialog'); bar.setAttribute('aria-label', L[4]);
+  bar.innerHTML = '<p>' + L[0] + ' <a href="' + L[5] + '">' + L[1] + '</a></p><div class="ck-row"><button type="button" class="ck-yes">' + L[2] + '</button><button type="button" class="ck-no">' + L[3] + '</button></div>';
   function done(v) { store.set(v); bar.remove(); if (v === 'yes') load(); }
   bar.querySelector('.ck-yes').onclick = function () { done('yes'); };
   bar.querySelector('.ck-no').onclick = function () { done('no'); };

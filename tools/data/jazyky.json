@@ -1,0 +1,4 @@
+{
+ "de": {"web": false, "jmeno": "Deutsch", "locale": "de_DE", "tisic": ".", "desetin": ",", "procento": "\u00a0%", "K": "\u00a0Tsd.", "M": "\u00a0Mio.", "meta": "Reklo, aktualisiert am {d}. {m} {y}, {n} Min. Lesezeit",
+  "mesice": ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"], "dny": ["Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag"], "bunka": "{d}, {h} Uhr: {p}", "pravni": {"privacy.html": "datenschutz.html", "terms.html": "nutzungsbedingungen.html"}}
+}

@@ -59,6 +59,7 @@ LINKS = {'/reklamni-videa-pro-restaurace/': '/en/video-ads-for-restaurants/', '/
          '/kolik-stoji-reklamni-video/': '/en/how-much-does-a-video-ad-cost/', '/hodnoceni-reklamy-zdarma/': '/en/free-ad-score/'}
 for a, b in LINKS.items(): s = s.replace(f'href="{a}"', f'href="{b}"')
 s = s.replace('href="https://reklo.cz/"', 'href="https://reklo.cz/en/"')
+s = s.replace('hreflang="cs" href="https://reklo.cz/en/"', 'hreflang="cs" href="https://reklo.cz/"')  # česká verze zůstává na kořeni
 s = s.replace('href="https://app.reklo.cz/hodnoceni"', 'href="https://app.reklo.cz/hodnoceni?lang=en"').replace('href="https://app.reklo.cz/"', 'href="https://app.reklo.cz/?lang=en"')
 
 # Script strings

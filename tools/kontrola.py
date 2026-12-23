@@ -25,6 +25,19 @@ for u, s in P.items():
             if a != u: inn[a] += 1
             if k and k not in set(re.findall(r'\bid="([^"]+)"', P[a])) and k not in ('top',): bad.append(f'{u} kotva {h}')
         elif not os.path.exists(os.path.join(ROOT, a.lstrip('/').split('?')[0])): bad.append(f'{u} chybí {h}')
+# Jazykové verze: každá stránka musí uvést samu sebe a verze na sebe musí ukazovat navzájem.
+SITE = next(m.group(1) for m in (re.search(r'<link rel="canonical" href="(https://[^/"]+)', s) for s in P.values()) if m); HL = {}
+for u, s in P.items():
+    x = dict(re.findall(r'<link rel="alternate" hreflang="([^"]+)" href="([^"]*)">', s))
+    if x: HL[u] = x
+for u, x in HL.items():
+    jazyk = re.search(r'<html lang="([^"]+)"', P[u]).group(1)
+    if x.get(jazyk) != SITE + u: bad.append(f'{u} hreflang {jazyk} ukazuje na {x.get(jazyk)}')
+    for l, h in x.items():
+        if l == 'x-default' or not h.startswith(SITE): continue
+        c = h[len(SITE):]
+        if c not in P: bad.append(f'{u} hreflang {l} vede na chybějící {h}')
+        elif HL.get(c, {}).get(jazyk) != SITE + u: bad.append(f'{u} hreflang {l}: {c} neukazuje zpátky')
 for n, m in (('titulek', T), ('popis', D)):
     for k, v in m.items():
         if len(v) > 1: bad.append(f'{n} dvakrát: {k[:60]} {v}')
