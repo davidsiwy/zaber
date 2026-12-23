@@ -86,6 +86,9 @@ def shown(keys, lang):
     return out
 
 
+DELKY = json.load(open(os.path.join(ROOT, 'tools', 'data', 'delky.json')))   # délka ukázek ve vteřinách
+
+
 def video_block(keys, lang='cs'):
     t = L[lang]
     if not keys:
@@ -97,7 +100,7 @@ def video_block(keys, lang='cs'):
         if lang == 'en': name, desc = VIDEOS_EN[k]
         figs.append(f'<figure class="vid"><video src="/media/{mp4}" poster="/media/{jpg}" controls muted playsinline preload="none" aria-label="{esc(name)}"></video><figcaption><b>{esc(name)}</b>{esc(desc)}</figcaption></figure>')
         ld.append({"@context": "https://schema.org", "@type": "VideoObject", "name": name, "description": desc,
-                   "thumbnailUrl": f"{SITE}/media/{jpg}", "contentUrl": f"{SITE}/media/{mp4}", "uploadDate": "2026-12-07"})
+                   "thumbnailUrl": f"{SITE}/media/{jpg}", "contentUrl": f"{SITE}/media/{mp4}", "uploadDate": "2026-12-07T09:00:00+01:00", "duration": f"PT{round(DELKY[mp4])}S"})
     return f'<h2>{esc(t["videos"])}</h2><p>{esc(t["vidIntro"])}</p><div class="vids">{"".join(figs)}</div>', ld
 
 
@@ -282,7 +285,7 @@ def page(slug, title, desc, h1, lead, body, faq, videos=(), cta='trial', kind='n
     if short_html and k and body.find('<h2') < 5 and k.start() < 200:   # kalkulačka je hned první věc na stránce, shrnutí až pod ní
         body = body[:k.end()] + short_html + body[k.end():]; short_html = ''
     if k: vids_ld = vids_ld + [{"@context": "https://schema.org", "@type": "WebApplication", "name": h1, "url": url, "inLanguage": lang, "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CZK" if lang == 'cs' else "USD"}}]
-    if dataset: vids_ld = vids_ld + [{"@context": "https://schema.org", "@type": "Dataset", "name": h1, "description": desc, "url": url, "inLanguage": lang, "dateModified": updated, "isAccessibleForFree": True, "creator": {"@type": "Organization", "name": "Reklo", "url": SITE + '/'}, "variableMeasured": "Rozdíl ve zhlédnutí v procentech" if lang == 'cs' else "Difference in views in percent", "distribution": {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": f"{SITE}/media/ke-stazeni/{dataset}"}}]
+    if dataset: vids_ld = vids_ld + [{"@context": "https://schema.org", "@type": "Dataset", "name": h1, "description": desc, "url": url, "inLanguage": lang, "dateModified": updated, "isAccessibleForFree": True, "license": {"@type": "CreativeWork", "name": "Volné použití s odkazem na tuto stránku" if lang == 'cs' else "Free to use with a link to this page", "url": url}, "creator": {"@type": "Organization", "name": "Reklo", "url": SITE + '/'}, "variableMeasured": "Rozdíl ve zhlédnutí v procentech" if lang == 'cs' else "Difference in views in percent", "distribution": {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": f"{SITE}/media/ke-stazeni/{dataset}"}}]
     items = toc + ([('dotazy' if lang == 'cs' else 'faq', t['faq'])] if faq else [])
     side = f'<aside class="side"><nav class="toc" aria-label="{x["toc"]}"><p>{x["toc"]}</p><ul>{"".join(f"<li><a href={chr(34)}#{i}{chr(34)}>{esc(html.unescape(n))}</a></li>" for i, n in items)}</ul></nav><div class="mini"><p>{x["mini"]}</p><a class="btn btn-s" href="{t["home"]}#start">{x["miniB"]}</a></div></aside>'
     main = f"""<main>
@@ -439,7 +442,7 @@ i.addEventListener('input',function(){var w=c(i.value).split(/\\s+/).filter(Bool
         for k in shown(vids, lang):
             mp4, jpg, name, desc = VIDEOS[k]
             if lang == 'en': name, desc = VIDEOS_EN[k]
-            v += f'<video:video><video:thumbnail_loc>{SITE}/media/{jpg}</video:thumbnail_loc><video:title>{esc(name)}</video:title><video:description>{esc(desc)}</video:description><video:content_loc>{SITE}/media/{mp4}</video:content_loc></video:video>'
+            v += f'<video:video><video:thumbnail_loc>{SITE}/media/{jpg}</video:thumbnail_loc><video:title>{esc(name)}</video:title><video:description>{esc(desc)}</video:description><video:content_loc>{SITE}/media/{mp4}</video:content_loc><video:duration>{round(DELKY[mp4])}</video:duration></video:video>'
         sm += f'<url><loc>{SITE}/{u}</loc><lastmod>{d}</lastmod>{v}</url>\n'
     open(os.path.join(ROOT, 'sitemap.xml'), 'w', encoding='utf-8').write(sm + '</urlset>\n')
     llms(); rss()
