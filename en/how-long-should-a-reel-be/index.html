@@ -114,7 +114,13 @@ table{width:100%;border-collapse:collapse;font-size:.9688rem;line-height:1.4}
 th,td{padding:14px 18px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
 thead th{color:#555b58;font-size:.875rem;font-weight:600}tbody th{font-weight:600}
 tr:last-child>*{border-bottom:0}
-.tw table{min-width:560px}tr.us>*{background:#0C4838;color:#F2FBF7;font-weight:600}
+.tw table{min-width:560px}.tw table.sm{min-width:0}
+@media(max-width:640px){.sm th,.sm td{padding:13px 14px}.tw:has(>.st),.txt>table.st{overflow:visible;background:none;border-radius:0}.tw table.st{min-width:0}.st,.st tbody,.st tr,.st th,.st td{display:block}.st thead{display:none}
+.st tr{margin-bottom:8px;padding:16px 18px;border-radius:18px;background:#fff}.st tr.us{background:#0C4838}.st th,.st td{padding:0;border:0}.st tbody th{margin-bottom:8px;font-size:1.0625rem}.st td+td,.st th+td,.st td+th{margin-top:8px}
+.st td::before{content:attr(data-h);display:block;margin-bottom:1px;color:#6b716e;font-size:.8125rem;line-height:1.35}.st td[data-h=""]::before,.st td.t::before{display:none}.st td.t{margin-bottom:8px;font-size:1.0625rem;font-weight:600;color:#000}.st tr.us td.t{color:#fff}
+.st tbody th.n{display:flex;gap:8px;align-items:baseline}.st tbody th.n::before{content:attr(data-h);color:#6b716e;font-size:.875rem;font-weight:400}.st td.k{display:flex;justify-content:space-between;gap:16px;align-items:baseline}.st td.k::before{margin:0;font-size:.875rem}
+.st tr.us td::before{color:#a9d3c3}}
+tr.us>*{background:#0C4838;color:#F2FBF7;font-weight:600}
 .note,.short{margin:0 0 32px;padding:clamp(20px,2.6vw,28px);border-radius:24px;background:#fff}
 .short>b:first-child{display:block;margin-bottom:12px;font-size:1.0625rem;font-weight:600}.short ul{margin:0}
 .note{margin:22px 0}.note p:last-child{margin:0}
@@ -227,11 +233,11 @@ tr:last-child>*{border-bottom:0}
 <ul><li><b>One picture or a joke:</b> 5 to 10 seconds. Stop right after the point.</li><li><b>A place to go:</b> 10 to 15 seconds, four to six shots.</li><li><b>Before and after:</b> 10 to 20 seconds, with the result at the end.</li><li><b>An answer to one question:</b> 15 to 30 seconds.</li><li><b>A process or a story with a voice:</b> 30 to 70 seconds, or more if every step adds something new.</li></ul>
 <p>A test that always works: play the video and pause every three seconds. If you cannot say why someone would stay at that moment, cut it.</p>
 <h2 id="platform-limits">Platform limits</h2>
-<div class="tw"><table><thead><tr><th>Platform</th><th>Maximum</th><th>Keep in mind</th></tr></thead><tbody>
-<tr><th>Instagram Reels</th><td>20 minutes</td><td>Reels over 3 minutes are not recommended to people who do not follow you</td></tr>
-<tr><th>TikTok</th><td>10 minutes in the app, 60 minutes uploaded</td><td>Long videos need a voice and a story</td></tr>
-<tr><th>YouTube Shorts</th><td>3 minutes</td><td>Anything longer becomes a regular video</td></tr>
-<tr><th>Facebook Reels</th><td>no fixed limit</td><td>All videos are now published as Reels</td></tr>
+<div class="tw"><table class="st"><thead><tr><th>Platform</th><th>Maximum</th><th>Keep in mind</th></tr></thead><tbody>
+<tr><th data-h="Platform">Instagram Reels</th><td data-h="Maximum" class="k">20 minutes</td><td data-h="Keep in mind">Reels over 3 minutes are not recommended to people who do not follow you</td></tr>
+<tr><th data-h="Platform">TikTok</th><td data-h="Maximum">10 minutes in the app, 60 minutes uploaded</td><td data-h="Keep in mind">Long videos need a voice and a story</td></tr>
+<tr><th data-h="Platform">YouTube Shorts</th><td data-h="Maximum" class="k">3 minutes</td><td data-h="Keep in mind">Anything longer becomes a regular video</td></tr>
+<tr><th data-h="Platform">Facebook Reels</th><td data-h="Maximum" class="k">no fixed limit</td><td data-h="Keep in mind">All videos are now published as Reels</td></tr>
 </tbody></table></div>
 <p class="src">Limits from the platforms’ help pages and Buffer, as of December 2026.</p>
 <h2 id="ads-are-different">Ads are different</h2>
@@ -244,7 +250,7 @@ tr:last-child>*{border-bottom:0}
 </article>
 <aside class="side"><nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#views-by-length">Views by length</a></li><li><a href="#how-many-people-stay-to-the-end">How many people stay to the end</a></li><li><a href="#how-to-choose-a-length">How to choose a length</a></li><li><a href="#platform-limits">Platform limits</a></li><li><a href="#ads-are-different">Ads are different</a></li><li><a href="#how-we-measured-it">How we measured it</a></li><li><a href="#faq">Frequently asked questions</a></li></ul></nav><div class="mini"><p>Your first video and carousel are free</p><a class="btn btn-s" href="/en/#start">Create for free</a></div></aside>
 </div>
-<section class="more"><div class="in"><h2>You might also like</h2><ul class="cards"><li><a href="/en/what-gets-more-views-on-tiktok-and-instagram/">What gets more views</a></li><li><a href="/en/how-long-should-a-video-ad-be/">How long a video ad should be</a></li><li><a href="/en/how-to-make-reels-for-business/">How to make Reels</a></li><li><a href="/en/instagram-captions-for-business/">Captions for business</a></li><li><a href="/en/video-ads-for-gyms/">Gyms and trainers</a></li><li><a href="/en/free-ad-score/">Free ad and Reel score</a></li><li><a href="/en/cpm-calculator/">CPM calculator</a></li></ul></div></section>
+<section class="more"><div class="in"><h2>You might also like</h2><ul class="cards"><li><a href="/en/what-gets-more-views-on-tiktok-and-instagram/">What gets more views</a></li><li><a href="/en/how-long-should-a-video-ad-be/">How long a video ad should be</a></li><li><a href="/en/how-to-make-reels-for-business/">How to make Reels</a></li><li><a href="/en/social-media-image-sizes/">Social media sizes</a></li><li><a href="/en/conversion-rate-calculator/">Conversion rate calculator</a></li><li><a href="/en/social-media-calendar-2027/">Calendar 2027</a></li><li><a href="/en/how-to-make-a-facebook-ad/">How to make a Facebook ad</a></li><li><a href="/en/what-sells-in-video-ads/">What sells in video ads</a></li><li><a href="/en/click-through-rate/">Click-through rate</a></li></ul></div></section>
 </div>
 <section class="end"><div class="in"><h2>All we need is your website. The first video is on us.</h2><p>Reklo takes the photos, videos and what you sell from your website, and a few minutes later you have a finished ad with a score. No card, no commitment.</p><div class="cta"><form class="webf" action="https://app.reklo.cz/prihlaseni" method="get"><input type="text" name="web" inputmode="url" autocomplete="url" autocapitalize="none" spellcheck="false" maxlength="200" placeholder="www.yourcompany.com" aria-label="Your website address"><input type="hidden" name="utm_source" value="navod"><input type="hidden" name="utm_campaign" value="how-long-should-a-reel-be"><input type="hidden" name="lang" value="en"><button class="btn" type="submit">Create for free</button></form><p class="webn">Your website is enough, we take the photos from it. Add your own clips in the next step. No card, no watermark. <a href="https://app.reklo.cz/hodnoceni?lang=en">Score an ad I already have</a></p></div></div></section>
 </main>

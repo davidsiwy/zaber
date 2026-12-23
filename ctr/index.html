@@ -114,7 +114,13 @@ table{width:100%;border-collapse:collapse;font-size:.9688rem;line-height:1.4}
 th,td{padding:14px 18px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
 thead th{color:#555b58;font-size:.875rem;font-weight:600}tbody th{font-weight:600}
 tr:last-child>*{border-bottom:0}
-.tw table{min-width:560px}tr.us>*{background:#0C4838;color:#F2FBF7;font-weight:600}
+.tw table{min-width:560px}.tw table.sm{min-width:0}
+@media(max-width:640px){.sm th,.sm td{padding:13px 14px}.tw:has(>.st),.txt>table.st{overflow:visible;background:none;border-radius:0}.tw table.st{min-width:0}.st,.st tbody,.st tr,.st th,.st td{display:block}.st thead{display:none}
+.st tr{margin-bottom:8px;padding:16px 18px;border-radius:18px;background:#fff}.st tr.us{background:#0C4838}.st th,.st td{padding:0;border:0}.st tbody th{margin-bottom:8px;font-size:1.0625rem}.st td+td,.st th+td,.st td+th{margin-top:8px}
+.st td::before{content:attr(data-h);display:block;margin-bottom:1px;color:#6b716e;font-size:.8125rem;line-height:1.35}.st td[data-h=""]::before,.st td.t::before{display:none}.st td.t{margin-bottom:8px;font-size:1.0625rem;font-weight:600;color:#000}.st tr.us td.t{color:#fff}
+.st tbody th.n{display:flex;gap:8px;align-items:baseline}.st tbody th.n::before{content:attr(data-h);color:#6b716e;font-size:.875rem;font-weight:400}.st td.k{display:flex;justify-content:space-between;gap:16px;align-items:baseline}.st td.k::before{margin:0;font-size:.875rem}
+.st tr.us td::before{color:#a9d3c3}}
+tr.us>*{background:#0C4838;color:#F2FBF7;font-weight:600}
 .note,.short{margin:0 0 32px;padding:clamp(20px,2.6vw,28px);border-radius:24px;background:#fff}
 .short>b:first-child{display:block;margin-bottom:12px;font-size:1.0625rem;font-weight:600}.short ul{margin:0}
 .note{margin:22px 0}.note p:last-child{margin:0}
@@ -234,7 +240,7 @@ tr:last-child>*{border-bottom:0}
 </article>
 <aside class="side"><nav class="toc" aria-label="Na této stránce"><p>Na této stránce</p><ul><li><a href="#kalkulacka-ctr">Kalkulačka CTR</a></li><li><a href="#vzorec">Vzorec</a></li><li><a href="#jake-ctr-je-dobre">Jaké CTR je dobré</a></li><li><a href="#co-ctr-v-nasich-kampanich-zvedalo">Co CTR v našich kampaních zvedalo</a></li><li><a href="#vysoke-ctr-a-zadne-objednavky">Vysoké CTR a žádné objednávky</a></li><li><a href="#dotazy">Časté otázky</a></li></ul></nav><div class="mini"><p>První video a karusel vám uděláme zdarma</p><a class="btn btn-s" href="/#start">Vytvořit zdarma</a></div></aside>
 </div>
-<section class="more"><div class="in"><h2>Mohlo by vás zajímat</h2><ul class="cards"><li><a href="/cpc/">CPC</a></li><li><a href="/cpm/">CPM</a></li><li><a href="/co-prodava-ve-video-reklamach/">Co prodává ve video reklamách</a></li><li><a href="/cpa/">CPA</a></li><li><a href="/konverzni-pomer/">Konverzní poměr</a></li><li><a href="/engagement-rate/">Engagement rate</a></li><li><a href="/hook-rate/">Hook rate</a></li><li><a href="/reklamni-videa-pro-restaurace/">Restaurace a kavárny</a></li><li><a href="/reklamni-videa-pro-pekarny-a-cukrarny/">Pekárny a cukrárny</a></li></ul></div></section>
+<section class="more"><div class="in"><h2>Mohlo by vás zajímat</h2><ul class="cards"><li><a href="/cpc/">CPC</a></li><li><a href="/cpm/">CPM</a></li><li><a href="/co-prodava-ve-video-reklamach/">Co prodává ve video reklamách</a></li><li><a href="/cpa/">CPA</a></li><li><a href="/konverzni-pomer/">Konverzní poměr</a></li><li><a href="/engagement-rate/">Engagement rate</a></li><li><a href="/hook-rate/">Hook rate</a></li><li><a href="/kolik-stoji-reklamni-video/">Kolik stojí reklamní video</a></li><li><a href="/hashtagy-na-instagram/">Hashtagy na Instagram</a></li></ul></div></section>
 </div>
 <section class="end"><div class="in"><h2>Stačí adresa webu. První video vám uděláme zdarma.</h2><p>Reklo si z vašeho webu vezme fotky, videa i to, co prodáváte, a za pár minut máte hotovou reklamu se skóre. Bez karty a bez závazku.</p><div class="cta"><form class="webf" action="https://app.reklo.cz/prihlaseni" method="get"><input type="text" name="web" inputmode="url" autocomplete="url" autocapitalize="none" spellcheck="false" maxlength="200" placeholder="www.vasefirma.cz" aria-label="Adresa vašeho webu"><input type="hidden" name="utm_source" value="navod"><input type="hidden" name="utm_campaign" value="ctr"><button class="btn" type="submit">Vytvořit zdarma</button></form><p class="webn">Stačí adresa webu, fotky si z něj vezmeme. Vlastní záběry přidáte v dalším kroku. Bez karty a bez vodoznaku. <a href="https://app.reklo.cz/hodnoceni">Ohodnotit reklamu, kterou už mám</a></p></div></div></section>
 </main>

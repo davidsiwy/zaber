@@ -114,7 +114,13 @@ table{width:100%;border-collapse:collapse;font-size:.9688rem;line-height:1.4}
 th,td{padding:14px 18px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
 thead th{color:#555b58;font-size:.875rem;font-weight:600}tbody th{font-weight:600}
 tr:last-child>*{border-bottom:0}
-.tw table{min-width:560px}tr.us>*{background:#0C4838;color:#F2FBF7;font-weight:600}
+.tw table{min-width:560px}.tw table.sm{min-width:0}
+@media(max-width:640px){.sm th,.sm td{padding:13px 14px}.tw:has(>.st),.txt>table.st{overflow:visible;background:none;border-radius:0}.tw table.st{min-width:0}.st,.st tbody,.st tr,.st th,.st td{display:block}.st thead{display:none}
+.st tr{margin-bottom:8px;padding:16px 18px;border-radius:18px;background:#fff}.st tr.us{background:#0C4838}.st th,.st td{padding:0;border:0}.st tbody th{margin-bottom:8px;font-size:1.0625rem}.st td+td,.st th+td,.st td+th{margin-top:8px}
+.st td::before{content:attr(data-h);display:block;margin-bottom:1px;color:#6b716e;font-size:.8125rem;line-height:1.35}.st td[data-h=""]::before,.st td.t::before{display:none}.st td.t{margin-bottom:8px;font-size:1.0625rem;font-weight:600;color:#000}.st tr.us td.t{color:#fff}
+.st tbody th.n{display:flex;gap:8px;align-items:baseline}.st tbody th.n::before{content:attr(data-h);color:#6b716e;font-size:.875rem;font-weight:400}.st td.k{display:flex;justify-content:space-between;gap:16px;align-items:baseline}.st td.k::before{margin:0;font-size:.875rem}
+.st tr.us td::before{color:#a9d3c3}}
+tr.us>*{background:#0C4838;color:#F2FBF7;font-weight:600}
 .note,.short{margin:0 0 32px;padding:clamp(20px,2.6vw,28px);border-radius:24px;background:#fff}
 .short>b:first-child{display:block;margin-bottom:12px;font-size:1.0625rem;font-weight:600}.short ul{margin:0}
 .note{margin:22px 0}.note p:last-child{margin:0}
@@ -223,23 +229,23 @@ tr:last-child>*{border-bottom:0}
 <ul><li><b>2,469 short videos where we know how long people really watched.</b> A computer measured their cuts, length, light, colours, movement, sound, what is in the picture and how pretty it is. We scored 240 of them, picked at random, one by one and blind, without knowing the result.</li><li><b>119 videos of eleven small companies</b> on TikTok: their hits against their ordinary videos.</li><li><b>92,242 posts of 4,271 local companies</b>: what the caption does. Every company was compared only with itself.</li><li><b>21,535 posts from hotels and spas</b>: what people send on and what they save.</li></ul>
 <h2 id="what-keeps-people-watching">What keeps people watching</h2>
 <ol><li><b>There is something to wait for.</b> This matters most. Will it work? What is inside? How will it look? The answer comes at the end. If you can swap the shots and nothing happens, it is a montage, and people scroll past those.</li><li><b>You know who will send it to whom.</b> Reels spread because people send them. Pick one kind of person: “A tip for men who are losing hair”, “If you often drive on an empty tank”.</li><li><b>Your strongest picture and one short line.</b> A question, something broken or dirty, the start of the action, or a place that makes people stop. Add a title of up to seven words and sound that plays at full volume right away. Not a greeting or a logo.</li><li><b>A voice, when it has something to tell.</b> You talk while hands, steps and details run over it. If you do not talk, let the picture do it: a title and three short labels at most.</li><li><b>You are not selling.</b> No price, no “order now”, no logo at the end. Show your service as the solution at most.</li><li><b>It ends right after the point.</b> No goodbyes. The video stops on the answer or the finished result.</li></ol>
-<table><thead><tr><th>How many videos held people</th><th>If yes</th><th>If not</th></tr></thead><tbody>
-<tr><td>There is something to wait for from the start</td><td>79%</td><td>22%</td></tr>
-<tr><td>There is a short title</td><td>77%</td><td>28%</td></tr>
-<tr><td>You hear something from the first second</td><td>63%</td><td>36%</td></tr>
+<table class="st"><thead><tr><th>How many videos held people</th><th>If yes</th><th>If not</th></tr></thead><tbody>
+<tr><td data-h="How many videos held people" class="t">There is something to wait for from the start</td><td data-h="If yes" class="k">79%</td><td data-h="If not" class="k">22%</td></tr>
+<tr><td data-h="How many videos held people" class="t">There is a short title</td><td data-h="If yes" class="k">77%</td><td data-h="If not" class="k">28%</td></tr>
+<tr><td data-h="How many videos held people" class="t">You hear something from the first second</td><td data-h="If yes" class="k">63%</td><td data-h="If not" class="k">36%</td></tr>
 </tbody></table>
 <p class="note">Held means that the video was in the third with the longest watch time, not in the third with the shortest. If something did not matter, it would come out at about 50%. Sound is measured on 2,469 videos, the first two rows on 240.</p>
 <h2 id="show-it-being-made-not-finished">Show it being made, not finished</h2>
 <p>The biggest difference you can make even with an ordinary phone is what you film:</p>
-<table><thead><tr><th>What is in the picture</th><th>How many videos held people</th></tr></thead><tbody>
-<tr><td>A workshop, a building site, a craft</td><td>73%</td></tr>
-<tr><td>Before and after</td><td>65%</td></tr>
-<tr><td>Cooking, hands in the kitchen</td><td>60%</td></tr>
-<tr><td>Cleaning</td><td>60%</td></tr>
-<tr><td>A finished interior</td><td>48%</td></tr>
-<tr><td>A close-up of finished food</td><td>37%</td></tr>
-<tr><td>A selfie</td><td>29%</td></tr>
-<tr><td>Landscapes and views</td><td>23%</td></tr>
+<table class="st"><thead><tr><th>What is in the picture</th><th>How many videos held people</th></tr></thead><tbody>
+<tr><td data-h="What is in the picture" class="t">A workshop, a building site, a craft</td><td data-h="How many videos held people">73%</td></tr>
+<tr><td data-h="What is in the picture" class="t">Before and after</td><td data-h="How many videos held people">65%</td></tr>
+<tr><td data-h="What is in the picture" class="t">Cooking, hands in the kitchen</td><td data-h="How many videos held people">60%</td></tr>
+<tr><td data-h="What is in the picture" class="t">Cleaning</td><td data-h="How many videos held people">60%</td></tr>
+<tr><td data-h="What is in the picture" class="t">A finished interior</td><td data-h="How many videos held people">48%</td></tr>
+<tr><td data-h="What is in the picture" class="t">A close-up of finished food</td><td data-h="How many videos held people">37%</td></tr>
+<tr><td data-h="What is in the picture" class="t">A selfie</td><td data-h="How many videos held people">29%</td></tr>
+<tr><td data-h="What is in the picture" class="t">Landscapes and views</td><td data-h="How many videos held people">23%</td></tr>
 </tbody></table>
 <p class="note">A computer sorted the videos by what is in the picture. There are 41 to 84 of them in each row, so treat it as a direction, not an exact number.</p>
 <h2 id="a-pretty-video-and-a-video-that-keeps-people-are-two-differe">A pretty video and a video that keeps people are two different things</h2>
@@ -270,7 +276,7 @@ tr:last-child>*{border-bottom:0}
 </article>
 <aside class="side"><nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#how-we-found-out">How we found out</a></li><li><a href="#what-keeps-people-watching">What keeps people watching</a></li><li><a href="#show-it-being-made-not-finished">Show it being made, not finished</a></li><li><a href="#a-pretty-video-and-a-video-that-keeps-people-are-two-differe">A pretty video and a video that keeps people are two different things</a></li><li><a href="#when-you-are-a-place-people-go-to">When you are a place people go to</a></li><li><a href="#do-not-act-anything-out">Do not act anything out</a></li><li><a href="#what-hardly-matters">What hardly matters</a></li><li><a href="#why-one-video-takes-off-and-another-does-not">Why one video takes off and another does not</a></li><li><a href="#what-to-write-in-the-caption">What to write in the caption</a></li><li><a href="#when-you-want-a-brand-not-a-hit">When you want a brand, not a hit</a></li><li><a href="#a-simple-40-second-script">A simple 40-second script</a></li><li><a href="#technique">Technique</a></li><li><a href="#examples-from-our-campaigns">Examples from our campaigns</a></li><li><a href="#how-reklo-helps">How Reklo helps</a></li><li><a href="#faq">Frequently asked questions</a></li></ul></nav><div class="mini"><p>Your first video and carousel are free</p><a class="btn btn-s" href="/en/#start">Create for free</a></div></aside>
 </div>
-<section class="more"><div class="in"><h2>You might also like</h2><ul class="cards"><li><a href="/en/tiktok-ads-for-business/">TikTok ads</a></li><li><a href="/en/how-to-film-an-ad-on-your-phone/">How to film an ad on your phone</a></li><li><a href="/en/how-long-should-a-video-ad-be/">How long a video ad should be</a></li><li><a href="/en/free-ad-score/">Free ad and Reel score</a></li><li><a href="/en/how-to-make-a-facebook-ad/">How to make a Facebook ad</a></li><li><a href="/en/video-ads-for-ecommerce/">Online stores</a></li><li><a href="/en/best-time-to-post-on-tiktok-and-instagram/">Best time to post</a></li><li><a href="/en/cost-per-acquisition/">Cost per acquisition</a></li><li><a href="/en/video-ads-for-salons/">Salons and spas</a></li></ul></div></section>
+<section class="more"><div class="in"><h2>You might also like</h2><ul class="cards"><li><a href="/en/tiktok-ads-for-business/">TikTok ads</a></li><li><a href="/en/how-to-film-an-ad-on-your-phone/">How to film an ad on your phone</a></li><li><a href="/en/how-long-should-a-video-ad-be/">How long a video ad should be</a></li><li><a href="/en/free-ad-score/">Free ad and Reel score</a></li><li><a href="/en/how-to-make-a-facebook-ad/">How to make a Facebook ad</a></li><li><a href="/en/social-media-calendar-2027/">Calendar 2027</a></li><li><a href="/en/video-ads-for-gyms/">Gyms and trainers</a></li><li><a href="/en/roas-calculator/">ROAS calculator</a></li><li><a href="/en/hook-rate-benchmark/">Hook rate</a></li></ul></div></section>
 </div>
 <section class="end"><div class="in"><h2>All we need is your website. The first video is on us.</h2><p>Reklo takes the photos, videos and what you sell from your website, and a few minutes later you have a finished ad with a score. No card, no commitment.</p><div class="cta"><form class="webf" action="https://app.reklo.cz/prihlaseni" method="get"><input type="text" name="web" inputmode="url" autocomplete="url" autocapitalize="none" spellcheck="false" maxlength="200" placeholder="www.yourcompany.com" aria-label="Your website address"><input type="hidden" name="utm_source" value="navod"><input type="hidden" name="utm_campaign" value="how-to-make-reels-for-business"><input type="hidden" name="lang" value="en"><button class="btn" type="submit">Create for free</button></form><p class="webn">Your website is enough, we take the photos from it. Add your own clips in the next step. No card, no watermark. <a href="https://app.reklo.cz/hodnoceni?lang=en">Score an ad I already have</a></p></div></div></section>
 </main>

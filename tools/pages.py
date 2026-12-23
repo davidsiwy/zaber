@@ -215,6 +215,24 @@ def form(lang, slug, cta='trial'):
             f'<p class="webn">{t["webN"]} <a href="{APP}/hodnoceni{t["q"]}">{t["score"]}</a></p>')
 
 
+def tables(x):
+    """Wide tables turn into cards on a phone: each cell knows the name of its column."""
+    def one(m):
+        t = m.group(0); head = re.search(r'<thead><tr>(.*?)</tr></thead>', t, re.S)
+        if not head: return t
+        names = [re.sub(r'<[^>]+>', '', h) for h in re.findall(r'<t[hd][^>]*>(.*?)</t[hd]>', head.group(1), re.S)]; rows = re.findall(r'<tr[^>]*>(.*?)</tr>', t[head.end():], re.S)
+        cells = [[re.sub(r'<[^>]+>', '', c) for c in re.findall(r'<t[hd][^>]*>(.*?)</t[hd]>', r, re.S)] for r in rows]; wide = sum(max((len(r[i]) for r in cells if i < len(r)), default=0) for i in range(len(names)))
+        if wide <= 38 and len(names) <= 3: return t.replace('<table>', '<table class="sm">', 1)
+        def row(r):
+            k = iter(names); first = [True]
+            def cell(c):
+                n = next(k, ''); x = re.sub(r'<[^>]+>', '', c.group(2)); cl = 't' if first[0] and '<th' not in r.group(2) else 'n' if c.group(1) == 'th' and re.match(r'[\d<>≥≤]', x) else 'k' if c.group(1) == 'td' and len(x) <= 14 and len(n) <= 22 else ''
+                first[0] = False; return f'<{c.group(1)} data-h="{html.escape(n, quote=True)}"' + (f' class="{cl}"' if cl else '') + f'>{c.group(2)}</{c.group(1)}>'
+            return r.group(1) + re.sub(r'<(t[hd])[^>]*>(.*?)</\1>', cell, r.group(2), flags=re.S) + '</tr>'
+        return t[:head.end()].replace('<table>', '<table class="st">', 1) + re.sub(r'(<tr[^>]*>)(.*?)</tr>', row, t[head.end():], flags=re.S)
+    return re.sub(r'<table>.*?</table>', one, x, flags=re.S)
+
+
 def page(slug, title, desc, h1, lead, body, faq, videos=(), cta='trial', kind='navod', label=None, updated=None, lang='cs', alt=None, publish=None, short=None, rel=(), published=None, js=None):
     """publish='YYYY-MM-DD': the page stays out of the site until that day (the daily GitHub job builds it then).
     short: tři až pět vět „Stručně" nad textem. rel: adresy stránek, které s touhle souvisí nejvíc."""
@@ -238,7 +256,7 @@ def page(slug, title, desc, h1, lead, body, faq, videos=(), cta='trial', kind='n
         i = slugify(m.group(1)) or 'cast'
         while i in seen: i += '-2'
         seen.add(i); toc.append((i, re.sub(r'<[^>]+>', '', m.group(1)))); return f'<h2 id="{i}">{m.group(1)}</h2>'
-    body = re.sub(r'<h2>(.*?)</h2>', anchor, body, flags=re.S)
+    body = re.sub(r'<h2>(.*?)</h2>', anchor, tables(body), flags=re.S)
     words = len(re.sub(r'<[^>]+>', ' ', body).split())
     og = og_image(slug)
     article = {"@context": "https://schema.org", "@type": "Article", "headline": h1, "description": desc,

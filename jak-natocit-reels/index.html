@@ -114,7 +114,13 @@ table{width:100%;border-collapse:collapse;font-size:.9688rem;line-height:1.4}
 th,td{padding:14px 18px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
 thead th{color:#555b58;font-size:.875rem;font-weight:600}tbody th{font-weight:600}
 tr:last-child>*{border-bottom:0}
-.tw table{min-width:560px}tr.us>*{background:#0C4838;color:#F2FBF7;font-weight:600}
+.tw table{min-width:560px}.tw table.sm{min-width:0}
+@media(max-width:640px){.sm th,.sm td{padding:13px 14px}.tw:has(>.st),.txt>table.st{overflow:visible;background:none;border-radius:0}.tw table.st{min-width:0}.st,.st tbody,.st tr,.st th,.st td{display:block}.st thead{display:none}
+.st tr{margin-bottom:8px;padding:16px 18px;border-radius:18px;background:#fff}.st tr.us{background:#0C4838}.st th,.st td{padding:0;border:0}.st tbody th{margin-bottom:8px;font-size:1.0625rem}.st td+td,.st th+td,.st td+th{margin-top:8px}
+.st td::before{content:attr(data-h);display:block;margin-bottom:1px;color:#6b716e;font-size:.8125rem;line-height:1.35}.st td[data-h=""]::before,.st td.t::before{display:none}.st td.t{margin-bottom:8px;font-size:1.0625rem;font-weight:600;color:#000}.st tr.us td.t{color:#fff}
+.st tbody th.n{display:flex;gap:8px;align-items:baseline}.st tbody th.n::before{content:attr(data-h);color:#6b716e;font-size:.875rem;font-weight:400}.st td.k{display:flex;justify-content:space-between;gap:16px;align-items:baseline}.st td.k::before{margin:0;font-size:.875rem}
+.st tr.us td::before{color:#a9d3c3}}
+tr.us>*{background:#0C4838;color:#F2FBF7;font-weight:600}
 .note,.short{margin:0 0 32px;padding:clamp(20px,2.6vw,28px);border-radius:24px;background:#fff}
 .short>b:first-child{display:block;margin-bottom:12px;font-size:1.0625rem;font-weight:600}.short ul{margin:0}
 .note{margin:22px 0}.note p:last-child{margin:0}
@@ -223,15 +229,15 @@ tr:last-child>*{border-bottom:0}
 <ul><li><b>2 469 krátkých videí, u kterých víme, jak dlouho se na ně lidé opravdu dívali.</b> Počítač v nich změřil střihy, délku, světlo, barvy, pohyb, zvuk, co je vidět a jak hezky. 240 náhodně vybraných z nich jsme obodovali jedno po druhém naslepo, bez znalosti výsledku.</li><li><b>119 videí jedenácti malých firem</b> z TikToku: jejich trháky proti jejich běžným videím.</li><li><b>92 242 příspěvků od 4 271 místních firem</b>: co udělá popisek. Každou firmu jsme srovnali jen s ní samotnou.</li><li><b>21 535 příspěvků z hotelů a wellness</b>: co lidé posílají a co si ukládají.</li></ul>
 <h2 id="co-lidi-udrzi">Co lidi udrží</h2>
 <ol><li><b>Je na co čekat.</b> Tohle rozhoduje nejvíc. Povede se to? Co je uvnitř? Jak to bude vypadat? Odpověď přijde až na konci. Když jdou záběry prohodit a nic se nestane, je to sestřih a ten lidé přejedou.</li><li><b>Víte, kdo to pošle komu.</b> Reels se šíří tím, že ho lidé posílají. Vyberte jednoho konkrétního člověka: „Tip pro ty, kteří plešatí“, „Pokud často jezdíte na rezervu“.</li><li><b>Nejsilnější obraz a jedna krátká věta.</b> Otázka, něco rozbitého nebo špinavého, začátek děje, nebo místo, u kterého se člověk zastaví. K tomu titulek do sedmi slov a zvuk, který hraje hned naplno. Ne pozdrav ani logo.</li><li><b>Hlas, když má co vyprávět.</b> Vy mluvíte a ruce, postup a detaily běží přes to. Když nemluvíte, nechte mluvit obraz: titulek a nejvýš tři krátké popisky.</li><li><b>Neprodáváte.</b> Žádná cena, žádné „objednejte“, žádné logo na konci. Službu ukažte nejvýš jako řešení.</li><li><b>Konec hned po pointě.</b> Žádné loučení. Video skončí odpovědí nebo hotovým výsledkem.</li></ol>
-<table><thead><tr><th>Kolik videí lidi udrželo</th><th>Když ano</th><th>Když ne</th></tr></thead><tbody>
-<tr><td>Od začátku je na co čekat</td><td>79 %</td><td>22 %</td></tr>
-<tr><td>Je tam krátký titulek</td><td>77 %</td><td>28 %</td></tr>
-<tr><td>Něco je slyšet hned od první vteřiny</td><td>63 %</td><td>36 %</td></tr>
+<table class="st"><thead><tr><th>Kolik videí lidi udrželo</th><th>Když ano</th><th>Když ne</th></tr></thead><tbody>
+<tr><td data-h="Kolik videí lidi udrželo" class="t">Od začátku je na co čekat</td><td data-h="Když ano" class="k">79 %</td><td data-h="Když ne" class="k">22 %</td></tr>
+<tr><td data-h="Kolik videí lidi udrželo" class="t">Je tam krátký titulek</td><td data-h="Když ano" class="k">77 %</td><td data-h="Když ne" class="k">28 %</td></tr>
+<tr><td data-h="Kolik videí lidi udrželo" class="t">Něco je slyšet hned od první vteřiny</td><td data-h="Když ano" class="k">63 %</td><td data-h="Když ne" class="k">36 %</td></tr>
 </tbody></table>
 <p class="note">Udrželo znamená, že video patřilo do třetiny s nejdelší dobou sledování, ne do třetiny s nejkratší. Kdyby na tom nezáleželo, vyšlo by všude zhruba 50 %. Zvuk je změřený na 2 469 videích, první dva řádky na 240.</p>
 <h2 id="ukazujte-jak-vec-vznika-ne-hotovou">Ukazujte, jak věc vzniká, ne hotovou</h2>
 <p>Největší rozdíl, který máte v ruce i s obyčejným telefonem, je v tom, co natočíte:</p>
-<table><thead><tr><th>Co je vidět</th><th>Kolik videí lidi udrželo</th></tr></thead><tbody>
+<table class="sm"><thead><tr><th>Co je vidět</th><th>Kolik videí lidi udrželo</th></tr></thead><tbody>
 <tr><td>Dílna, stavba, řemeslo</td><td>73 %</td></tr>
 <tr><td>Před a po</td><td>65 %</td></tr>
 <tr><td>Vaření, ruce v kuchyni</td><td>60 %</td></tr>
@@ -264,11 +270,11 @@ tr:last-child>*{border-bottom:0}
 <h2 id="jednoduchy-scenar-na-40-vterin">Jednoduchý scénář na 40 vteřin</h2>
 <ol><li>0 až 2 s: ukážete problém a řeknete, pro koho video je.</li><li>2 až 8 s: proč se to děje nebo co lidé dělají špatně.</li><li>8 až 32 s: tři až pět kroků, u každého jeden záběr a jedna věta.</li><li>32 až 40 s: hotový výsledek vedle toho, jak to vypadalo na začátku. Konec.</li></ol>
 <h2 id="cim-se-reels-lisi-od-reklamy">Čím se Reels liší od reklamy</h2>
-<table><thead><tr><th></th><th>Reels na profil</th><th>Reklama</th></tr></thead><tbody>
-<tr><td>Cíl</td><td>dokoukat a poslat</td><td>kliknout a koupit</td></tr>
-<tr><td>Délka</td><td>místo nebo jedna odpověď 10 až 20 vteřin, rada nebo postup 25 až 70</td><td>12 až 25 vteřin</td></tr>
-<tr><td>Nabídka</td><td>nepatří do videa ani do popisku</td><td>zhruba ve třetině</td></tr>
-<tr><td>Konec</td><td>hned po pointě</td><td>jasná výzva, co udělat</td></tr>
+<table class="st"><thead><tr><th></th><th>Reels na profil</th><th>Reklama</th></tr></thead><tbody>
+<tr><td data-h="" class="t">Cíl</td><td data-h="Reels na profil">dokoukat a poslat</td><td data-h="Reklama">kliknout a koupit</td></tr>
+<tr><td data-h="" class="t">Délka</td><td data-h="Reels na profil">místo nebo jedna odpověď 10 až 20 vteřin, rada nebo postup 25 až 70</td><td data-h="Reklama">12 až 25 vteřin</td></tr>
+<tr><td data-h="" class="t">Nabídka</td><td data-h="Reels na profil">nepatří do videa ani do popisku</td><td data-h="Reklama">zhruba ve třetině</td></tr>
+<tr><td data-h="" class="t">Konec</td><td data-h="Reels na profil" class="k">hned po pointě</td><td data-h="Reklama">jasná výzva, co udělat</td></tr>
 </tbody></table>
 <p>Co prodává v reklamě, rozebíráme na stránce <a href="/co-prodava-ve-video-reklamach/">co prodává ve video reklamách</a>.</p>
 <h2 id="technika">Technika</h2>
@@ -280,7 +286,7 @@ tr:last-child>*{border-bottom:0}
 </article>
 <aside class="side"><nav class="toc" aria-label="Na této stránce"><p>Na této stránce</p><ul><li><a href="#jak-jsme-to-zjistovali">Jak jsme to zjišťovali</a></li><li><a href="#co-lidi-udrzi">Co lidi udrží</a></li><li><a href="#ukazujte-jak-vec-vznika-ne-hotovou">Ukazujte, jak věc vzniká, ne hotovou</a></li><li><a href="#hezke-video-a-video-ktere-lidi-udrzi-jsou-dve-ruzne-veci">Hezké video a video, které lidi udrží, jsou dvě různé věci</a></li><li><a href="#kdyz-jste-misto-kam-se-chodi">Když jste místo, kam se chodí</a></li><li><a href="#nic-nehrajte">Nic nehrajte</a></li><li><a href="#na-cem-skoro-nezalezi">Na čem skoro nezáleží</a></li><li><a href="#proc-se-jedno-video-rozjede-a-druhe-ne">Proč se jedno video rozjede a druhé ne</a></li><li><a href="#co-psat-do-popisku">Co psát do popisku</a></li><li><a href="#kdyz-nechcete-viral-ale-znacku">Když nechcete virál, ale značku</a></li><li><a href="#napady-ktere-ma-kazda-firma">Nápady, které má každá firma</a></li><li><a href="#jednoduchy-scenar-na-40-vterin">Jednoduchý scénář na 40 vteřin</a></li><li><a href="#cim-se-reels-lisi-od-reklamy">Čím se Reels liší od reklamy</a></li><li><a href="#technika">Technika</a></li><li><a href="#ukazky-z-nasich-kampani">Ukázky z našich kampaní</a></li><li><a href="#jak-s-tim-pomuze-reklo">Jak s tím pomůže Reklo</a></li><li><a href="#dotazy">Časté otázky</a></li></ul></nav><div class="mini"><p>První video a karusel vám uděláme zdarma</p><a class="btn btn-s" href="/#start">Vytvořit zdarma</a></div></aside>
 </div>
-<section class="more"><div class="in"><h2>Mohlo by vás zajímat</h2><ul class="cards"><li><a href="/reklama-na-tiktoku/">Reklama na TikToku</a></li><li><a href="/strih-videa-pro-firmy/">Střih videa pro firmy</a></li><li><a href="/jak-natocit-reklamu-na-mobil/">Jak natočit reklamu na mobil</a></li><li><a href="/jak-dlouhe-ma-byt-reklamni-video/">Jak dlouhé má být reklamní video</a></li><li><a href="/hodnoceni-reklamy-zdarma/">Hodnocení reklamy a Reels zdarma</a></li><li><a href="/reklamni-videa-pro-fitness/">Fitness a trenéři</a></li><li><a href="/kdy-pridavat-prispevky-na-instagram-a-tiktok/">Kdy přidávat příspěvky</a></li><li><a href="/cpa/">CPA</a></li><li><a href="/reklamni-videa-pro-salony/">Salony, kadeřnictví a wellness</a></li></ul></div></section>
+<section class="more"><div class="in"><h2>Mohlo by vás zajímat</h2><ul class="cards"><li><a href="/reklama-na-tiktoku/">Reklama na TikToku</a></li><li><a href="/strih-videa-pro-firmy/">Střih videa pro firmy</a></li><li><a href="/jak-natocit-reklamu-na-mobil/">Jak natočit reklamu na mobil</a></li><li><a href="/jak-dlouhe-ma-byt-reklamni-video/">Jak dlouhé má být reklamní video</a></li><li><a href="/hodnoceni-reklamy-zdarma/">Hodnocení reklamy a Reels zdarma</a></li><li><a href="/reklamni-videa-pro-salony/">Salony, kadeřnictví a wellness</a></li><li><a href="/co-prodava-ve-video-reklamach/">Co prodává ve video reklamách</a></li><li><a href="/roas/">ROAS</a></li><li><a href="/hook-rate/">Hook rate</a></li></ul></div></section>
 </div>
 <section class="end"><div class="in"><h2>Stačí adresa webu. První video vám uděláme zdarma.</h2><p>Reklo si z vašeho webu vezme fotky, videa i to, co prodáváte, a za pár minut máte hotovou reklamu se skóre. Bez karty a bez závazku.</p><div class="cta"><form class="webf" action="https://app.reklo.cz/prihlaseni" method="get"><input type="text" name="web" inputmode="url" autocomplete="url" autocapitalize="none" spellcheck="false" maxlength="200" placeholder="www.vasefirma.cz" aria-label="Adresa vašeho webu"><input type="hidden" name="utm_source" value="navod"><input type="hidden" name="utm_campaign" value="jak-natocit-reels"><button class="btn" type="submit">Vytvořit zdarma</button></form><p class="webn">Stačí adresa webu, fotky si z něj vezmeme. Vlastní záběry přidáte v dalším kroku. Bez karty a bez vodoznaku. <a href="https://app.reklo.cz/hodnoceni">Ohodnotit reklamu, kterou už mám</a></p></div></div></section>
 </main>

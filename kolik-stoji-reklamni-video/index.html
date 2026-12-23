@@ -114,7 +114,13 @@ table{width:100%;border-collapse:collapse;font-size:.9688rem;line-height:1.4}
 th,td{padding:14px 18px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
 thead th{color:#555b58;font-size:.875rem;font-weight:600}tbody th{font-weight:600}
 tr:last-child>*{border-bottom:0}
-.tw table{min-width:560px}tr.us>*{background:#0C4838;color:#F2FBF7;font-weight:600}
+.tw table{min-width:560px}.tw table.sm{min-width:0}
+@media(max-width:640px){.sm th,.sm td{padding:13px 14px}.tw:has(>.st),.txt>table.st{overflow:visible;background:none;border-radius:0}.tw table.st{min-width:0}.st,.st tbody,.st tr,.st th,.st td{display:block}.st thead{display:none}
+.st tr{margin-bottom:8px;padding:16px 18px;border-radius:18px;background:#fff}.st tr.us{background:#0C4838}.st th,.st td{padding:0;border:0}.st tbody th{margin-bottom:8px;font-size:1.0625rem}.st td+td,.st th+td,.st td+th{margin-top:8px}
+.st td::before{content:attr(data-h);display:block;margin-bottom:1px;color:#6b716e;font-size:.8125rem;line-height:1.35}.st td[data-h=""]::before,.st td.t::before{display:none}.st td.t{margin-bottom:8px;font-size:1.0625rem;font-weight:600;color:#000}.st tr.us td.t{color:#fff}
+.st tbody th.n{display:flex;gap:8px;align-items:baseline}.st tbody th.n::before{content:attr(data-h);color:#6b716e;font-size:.875rem;font-weight:400}.st td.k{display:flex;justify-content:space-between;gap:16px;align-items:baseline}.st td.k::before{margin:0;font-size:.875rem}
+.st tr.us td::before{color:#a9d3c3}}
+tr.us>*{background:#0C4838;color:#F2FBF7;font-weight:600}
 .note,.short{margin:0 0 32px;padding:clamp(20px,2.6vw,28px);border-radius:24px;background:#fff}
 .short>b:first-child{display:block;margin-bottom:12px;font-size:1.0625rem;font-weight:600}.short ul{margin:0}
 .note{margin:22px 0}.note p:last-child{margin:0}
@@ -219,11 +225,11 @@ tr:last-child>*{border-bottom:0}
 <div class="in body">
 <article class="txt">
 <h2 id="tri-zpusoby-jak-k-reklamnimu-videu-prijit">Tři způsoby, jak k reklamnímu videu přijít</h2>
-<table><thead><tr><th>Způsob</th><th>Typická cena</th><th>Co dostanete</th></tr></thead><tbody>
-<tr><td>Agentura s natáčením</td><td>desítky až stovky tisíc Kč</td><td>Natáčecí den, štáb, střih, obvykle jedno až tři videa.</td></tr>
-<tr><td>Střihač na volné noze</td><td>obvykle od 1 500 Kč za krátké video</td><td>Střih vašich záběrů, úpravy podle domluvy, řádově dny.</td></tr>
-<tr><td>Sám v telefonu</td><td>zdarma, ale hodiny času</td><td>Video podle vlastního citu.</td></tr>
-<tr><td>Reklo</td><td>od 1 990 Kč měsíčně</td><td>6 až 100 reklam měsíčně podle plánu, posty s popisky, skóre každého videa a scénář na další natáčení.</td></tr>
+<table class="st"><thead><tr><th>Způsob</th><th>Typická cena</th><th>Co dostanete</th></tr></thead><tbody>
+<tr><td data-h="Způsob" class="t">Agentura s natáčením</td><td data-h="Typická cena">desítky až stovky tisíc Kč</td><td data-h="Co dostanete">Natáčecí den, štáb, střih, obvykle jedno až tři videa.</td></tr>
+<tr><td data-h="Způsob" class="t">Střihač na volné noze</td><td data-h="Typická cena">obvykle od 1 500 Kč za krátké video</td><td data-h="Co dostanete">Střih vašich záběrů, úpravy podle domluvy, řádově dny.</td></tr>
+<tr><td data-h="Způsob" class="t">Sám v telefonu</td><td data-h="Typická cena">zdarma, ale hodiny času</td><td data-h="Co dostanete">Video podle vlastního citu.</td></tr>
+<tr><td data-h="Způsob" class="t">Reklo</td><td data-h="Typická cena">od 1 990 Kč měsíčně</td><td data-h="Co dostanete">6 až 100 reklam měsíčně podle plánu, posty s popisky, skóre každého videa a scénář na další natáčení.</td></tr>
 </tbody></table>
 <h2 id="za-co-u-agentury-platite">Za co u agentury platíte</h2>
 <ul><li><b>Natáčecí den</b>: kameraman, světla, někdy režisér a herci.</li><li><b>Střih a postprodukce</b>: barvy, zvuk, grafika.</li><li><b>Kreativní koncept</b>: nápad a scénář.</li><li><b>Kolečka připomínek</b>.</li></ul>
@@ -231,11 +237,11 @@ tr:last-child>*{border-bottom:0}
 <h2 id="proc-se-nevyplati-platit-za-jedno-video">Proč se nevyplatí platit za jedno video</h2>
 <p>Jedna reklama je sázka. Nevíte předem, jestli začátek zaujme a jestli nabídka zazní ve správnou chvíli. V našich kampaních se nejvíc vyplatilo pustit několik verzí vedle sebe a rozpočet dát té, která prodává. Proto má smysl počítat cenu za měsíc reklam, ne za natáčecí den.</p>
 <h2 id="plany-rekla">Plány Rekla</h2>
-<table><thead><tr><th>Plán</th><th>Cena měsíčně</th><th>Reklam</th><th>Postů</th></tr></thead><tbody>
-<tr><td>Mini</td><td>1 990 Kč</td><td>až 6</td><td>až 12</td></tr>
-<tr><td>Start</td><td>3 490 Kč</td><td>až 15</td><td>až 20</td></tr>
-<tr><td>Growth</td><td>6 490 Kč</td><td>až 40</td><td>až 30</td></tr>
-<tr><td>Scale</td><td>12 990 Kč</td><td>až 100</td><td>až 60</td></tr>
+<table class="st"><thead><tr><th>Plán</th><th>Cena měsíčně</th><th>Reklam</th><th>Postů</th></tr></thead><tbody>
+<tr><td data-h="Plán" class="t">Mini</td><td data-h="Cena měsíčně" class="k">1 990 Kč</td><td data-h="Reklam" class="k">až 6</td><td data-h="Postů" class="k">až 12</td></tr>
+<tr><td data-h="Plán" class="t">Start</td><td data-h="Cena měsíčně" class="k">3 490 Kč</td><td data-h="Reklam" class="k">až 15</td><td data-h="Postů" class="k">až 20</td></tr>
+<tr><td data-h="Plán" class="t">Growth</td><td data-h="Cena měsíčně" class="k">6 490 Kč</td><td data-h="Reklam" class="k">až 40</td><td data-h="Postů" class="k">až 30</td></tr>
+<tr><td data-h="Plán" class="t">Scale</td><td data-h="Cena měsíčně" class="k">12 990 Kč</td><td data-h="Reklam" class="k">až 100</td><td data-h="Postů" class="k">až 60</td></tr>
 </tbody></table>
 <p>Ceny jsou konečné, STRACTLY s.r.o. není plátce DPH. Bez závazku a první video je zdarma, bez karty.</p>
 <h2 id="co-video-nezahrnuje">Co video nezahrnuje</h2>
@@ -245,7 +251,7 @@ tr:last-child>*{border-bottom:0}
 </article>
 <aside class="side"><nav class="toc" aria-label="Na této stránce"><p>Na této stránce</p><ul><li><a href="#tri-zpusoby-jak-k-reklamnimu-videu-prijit">Tři způsoby, jak k reklamnímu videu přijít</a></li><li><a href="#za-co-u-agentury-platite">Za co u agentury platíte</a></li><li><a href="#proc-se-nevyplati-platit-za-jedno-video">Proč se nevyplatí platit za jedno video</a></li><li><a href="#plany-rekla">Plány Rekla</a></li><li><a href="#co-video-nezahrnuje">Co video nezahrnuje</a></li><li><a href="#ukazky-z-nasich-kampani">Ukázky z našich kampaní</a></li><li><a href="#dotazy">Časté otázky</a></li></ul></nav><div class="mini"><p>První video a karusel vám uděláme zdarma</p><a class="btn btn-s" href="/#start">Vytvořit zdarma</a></div></aside>
 </div>
-<section class="more"><div class="in"><h2>Mohlo by vás zajímat</h2><ul class="cards"><li><a href="/kolik-stoji-reklama-na-facebooku/">Kolik stojí reklama na Facebooku</a></li><li><a href="/sprava-socialnich-siti-cena/">Správa sociálních sítí: cena</a></li><li><a href="/kdy-pridavat-prispevky-na-instagram-a-tiktok/">Kdy přidávat příspěvky</a></li><li><a href="/co-zvysuje-dosah-na-instagramu-a-tiktoku/">Co zvyšuje dosah</a></li><li><a href="/co-prodava-ve-video-reklamach/">Co prodává ve video reklamách</a></li><li><a href="/popisky-na-instagram/">Popisky na Instagram</a></li><li><a href="/reklamni-videa-pro-fitness/">Fitness a trenéři</a></li><li><a href="/strih-videa-pro-firmy/">Střih videa pro firmy</a></li><li><a href="/cpm/">CPM</a></li></ul></div></section>
+<section class="more"><div class="in"><h2>Mohlo by vás zajímat</h2><ul class="cards"><li><a href="/kolik-stoji-reklama-na-facebooku/">Kolik stojí reklama na Facebooku</a></li><li><a href="/sprava-socialnich-siti-cena/">Správa sociálních sítí: cena</a></li><li><a href="/kdy-pridavat-prispevky-na-instagram-a-tiktok/">Kdy přidávat příspěvky</a></li><li><a href="/co-zvysuje-dosah-na-instagramu-a-tiktoku/">Co zvyšuje dosah</a></li><li><a href="/co-prodava-ve-video-reklamach/">Co prodává ve video reklamách</a></li><li><a href="/cpa/">CPA</a></li><li><a href="/napady-na-reels/">Nápady na Reels</a></li><li><a href="/reklamni-videa-pro-hotely/">Hotely a penziony</a></li><li><a href="/reklama-na-tiktoku/">Reklama na TikToku</a></li></ul></div></section>
 </div>
 <section class="end"><div class="in"><h2>Stačí adresa webu. První video vám uděláme zdarma.</h2><p>Reklo si z vašeho webu vezme fotky, videa i to, co prodáváte, a za pár minut máte hotovou reklamu se skóre. Bez karty a bez závazku.</p><div class="cta"><form class="webf" action="https://app.reklo.cz/prihlaseni" method="get"><input type="text" name="web" inputmode="url" autocomplete="url" autocapitalize="none" spellcheck="false" maxlength="200" placeholder="www.vasefirma.cz" aria-label="Adresa vašeho webu"><input type="hidden" name="utm_source" value="navod"><input type="hidden" name="utm_campaign" value="kolik-stoji-reklamni-video"><button class="btn" type="submit">Vytvořit zdarma</button></form><p class="webn">Stačí adresa webu, fotky si z něj vezmeme. Vlastní záběry přidáte v dalším kroku. Bez karty a bez vodoznaku. <a href="https://app.reklo.cz/hodnoceni">Ohodnotit reklamu, kterou už mám</a></p></div></div></section>
 </main>
