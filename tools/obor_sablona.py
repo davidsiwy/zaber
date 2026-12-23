@@ -5,10 +5,12 @@ from pages import page
 from temata import graf
 
 U = '2026-12-23'
+OBORY = {}  # obor: adresy stránek (česky, anglicky), pro přehledy
 
 
 def obor(g, slug, title, desc, h1, lead, typy, videa, popisky, tagy, reklama, faq, short, label, rel, ukazky=()):
     """Každý parametr kromě g je dvojice (česky, anglicky)."""
+    OBORY[g] = slug
     b = data('obory')[g]; pr = b.get('profily')  # profily vybrané podle hashtagů oboru
     for i, l in enumerate(('cs', 'en')):
         cs = l == 'cs'; t = lambda a, e: a if cs else e

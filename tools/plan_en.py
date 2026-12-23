@@ -95,19 +95,6 @@ obor(E, 'video-ads-for-yoga-studios', 'Video ads for yoga and pilates studios | 
      [('Should I show advanced poses?', 'Better not. They put beginners off.')],
      ['vouchery', 'tasker-auto'], '2027-09-28', label='Yoga and pilates studios')
 
-guide(E, 'holiday-facebook-ads', 'Holiday Facebook and Instagram ads: when and how | Reklo',
-      'How to prepare holiday Facebook and Instagram ads for a small business: when to start, what to film and how to sell gifts and vouchers.',
-      'Holiday ads on Facebook and Instagram',
-      'Before the holidays everyone advertises and ads get pricier. The winners start early and have a video that stops people. At Vista Resort holiday vouchers are one of the strongest campaigns of the year.',
-      f'''<h2>When to start</h2>
-{ul(['Film in October while it is quiet.', 'Launch in mid-November.', 'Most gifts are bought in the first two weeks of December.', 'Sell gift cards until Christmas Eve, they can be e-mailed.'])}
-<h2>What sells</h2>
-<p>A situation, not a discount. "Know someone who has time for everyone except themselves?" sold more vouchers than any percentage off. A gift is about the person you give it to.</p>
-<h2>What to film</h2>
-{ul(['Wrapping a gift or handing over a voucher.', 'The experience the gift brings.', 'A person saying who they would give it to.', 'Warm light, no studio backdrop.'])}''',
-      [('Are holiday ads worth it if they cost more?', 'Yes if you sell gifts. People buy more and faster in December.')],
-      ['vouchery', 'magu-tereza'], '2027-10-12', label='Holiday ads')
-
 obor(E, 'video-ads-for-med-spas', 'Video ads for med spas and aesthetic clinics | Reklo',
      'How to make a video ad for a med spa or aesthetic clinic that fills appointments and follows Meta\'s health advertising rules.',
      'Video ads for med spas',

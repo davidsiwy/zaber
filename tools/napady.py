@@ -131,20 +131,20 @@ page('marketingovy-kalendar-2027', 'Marketingový kalendář 2027: svátky a kdy
      'Marketingový kalendář na rok 2027 pro malé firmy: státní svátky, Valentýn, Velikonoce, Den matek, Black Friday a u každého, kdy začít a co přidat.',
      'Marketingový kalendář 2027', 'Všechny dny roku 2027, které se malé firmě hodí, i s dnem v týdnu a s tím, kdy na ně začít myslet. Většina firem začíná pozdě: voucher ke Dni matek se prodává dva týdny předem, ne v sobotu večer.',
      kal(KCS, True) + '''<h2>Kdy začít s přípravou</h2>
-<ul><li><b>Šest týdnů předem:</b> rozhodněte, co nabídnete, a natočte záběry.</li><li><b>Tři týdny předem:</b> spusťte první reklamu a nechte ji pár dní běžet.</li><li><b>Dva týdny předem:</b> přidejte další videa a rozpočet.</li><li><b>Poslední tři dny:</b> jen připomínka, dokdy se dá objednat.</li></ul>
+<ul><li><b>Běžné příspěvky co nejdřív:</b> vánoční vycházejí nejlíp v říjnu, valentýnské hned po Vánocích. Čísla jsou ve studii <a href="/kdy-zacit-s-vanocnimi-a-valentynskymi-prispevky/">kdy začít se svátky</a>.</li><li><b>Šest týdnů předem:</b> rozhodněte, co nabídnete, a natočte záběry.</li><li><b>Tři týdny předem:</b> spusťte první reklamu a nechte ji pár dní běžet.</li><li><b>Dva týdny předem:</b> přidejte další videa a rozpočet.</li><li><b>Poslední tři dny:</b> jen připomínka, dokdy se dá objednat.</li></ul>
 <h2>Nemusíte využít všechno</h2>
 <p>Vyberte si čtyři až šest dní, které k vám opravdu patří. Květinářství má Den žen, Valentýna a Den matek. Autoservis má jarní a podzimní přezouvání. Příspěvek ke Dni pizzy od účetní nikomu nechybí.</p>''',
      [('Kdy jsou Velikonoce 2027?', 'Velký pátek 26. března, Velikonoční pondělí 29. března. Je to nezvykle brzy, začněte koncem února.'), ('Kdy je Den matek 2027?', 'V neděli 9. května. Vouchery a květiny se vyplatí nabízet od 20. dubna.'), ('Kdy je Black Friday 2027?', 'V pátek 26. listopadu.')],
-     videos=[], kind='seznam', label='Marketingový kalendář 2027', updated=U, published=U, alt='en/social-media-calendar-2027', rel=['napady-na-prispevky-na-instagram', 'vanocni-reklama-na-facebooku', 'popisky-na-instagram'])
+     videos=[], kind='seznam', label='Marketingový kalendář 2027', updated=U, published=U, alt='en/social-media-calendar-2027', rel=['kdy-zacit-s-vanocnimi-a-valentynskymi-prispevky', 'valentyn-na-instagramu', 'vanocni-reklama-na-facebooku'])
 page('social-media-calendar-2027', 'Social Media Calendar 2027 for Small Business (US) | Reklo',
      'A 2027 social media calendar for small businesses: US holidays with weekdays, when to start each campaign and what to post. Easter is early this year.',
      'Social media calendar 2027', 'Every date in 2027 that is useful for a small business in the US, with the weekday and when to start thinking about it. Most businesses start late: Mother\'s Day gift cards sell two weeks before, not on Saturday night.',
      kal(KEN, False) + '''<h2>When to start preparing</h2>
-<ul><li><b>Six weeks before:</b> decide on the offer and film.</li><li><b>Three weeks before:</b> launch the first ad and let it run for a few days.</li><li><b>Two weeks before:</b> add more videos and budget.</li><li><b>The last three days:</b> just a reminder of the order deadline.</li></ul>
+<ul><li><b>Ordinary posts as early as you can:</b> Christmas content does best in October, Valentine's right after Christmas. The numbers are in our study on <a href="/en/when-to-start-posting-christmas-content/">when to start posting for holidays</a>.</li><li><b>Six weeks before:</b> decide on the offer and film.</li><li><b>Three weeks before:</b> launch the first ad and let it run for a few days.</li><li><b>Two weeks before:</b> add more videos and budget.</li><li><b>The last three days:</b> just a reminder of the order deadline.</li></ul>
 <h2>You do not need all of them</h2>
 <p>Pick four to six dates that really belong to you. A florist has Valentine's Day, Women's Day and Mother's Day. A garage has spring and fall tires. Nobody misses a Pizza Day post from an accountant.</p>''',
      [('When is Easter 2027?', 'Sunday, March 28. That is unusually early, so start in late February.'), ('When is Mother\'s Day 2027?', 'Sunday, May 9 in the US. Gift cards and flowers are worth promoting from April 20.'), ('When is Black Friday 2027?', 'Friday, November 26.')],
-     videos=[], kind='seznam', label='Calendar 2027', updated=U, published=U, lang='en', alt='marketingovy-kalendar-2027', rel=['instagram-post-ideas-for-business', 'reels-ideas-for-business', 'instagram-captions-for-business'])
+     videos=[], kind='seznam', label='Calendar 2027', updated=U, published=U, lang='en', alt='marketingovy-kalendar-2027', rel=['when-to-start-posting-christmas-content', 'valentines-day-marketing-ideas', 'christmas-marketing-ideas'])
 
 # ---------------------------------------------------------------- rozměry
 page('rozmery-na-instagram-facebook-a-tiktok', 'Rozměry na Instagram, Facebook a TikTok 2027: přehled | Reklo',

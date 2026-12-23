@@ -95,19 +95,6 @@ obor(C, 'reklamni-videa-pro-jogu-a-pilates', 'Reklamní videa pro jógová a pil
      [('Mám ukazovat náročné pozice?', 'Spíš ne. Začátečníky odrazují.')],
      ['vouchery', 'tasker-auto'], '2027-09-21', label='Jóga a pilates')
 
-guide(C, 'vanocni-reklama-na-facebooku', 'Vánoční reklama na Facebooku a Instagramu: kdy a jak | Reklo',
-      'Jak připravit vánoční reklamu na Facebooku a Instagramu pro malou firmu: kdy začít, co natočit a jak prodat dárky a vouchery.',
-      'Vánoční reklama na Facebooku',
-      'Před Vánoci inzerují všichni a reklama zdražuje. Vyhraje ten, kdo začne dřív a má video, které lidi zastaví. Ve Vista Resortu patří vánoční vouchery k nejsilnějším kampaním roku.',
-      f'''<h2>Kdy začít</h2>
-{ul(['Natáčet v říjnu, dokud je klid.', 'Spustit první reklamy v polovině listopadu.', 'Nejvíc dárků se kupuje v prvních dvou prosincových týdnech.', 'Vouchery prodávejte až do Štědrého dne, dají se poslat e-mailem.'])}
-<h2>Co prodává</h2>
-<p>Situace, ne sleva. „Znáte někoho, kdo má čas na všechny, jen ne na sebe?“ prodávalo vouchery víc než procenta. Dárek je o člověku, kterému ho dáváte.</p>
-<h2>Co natočit</h2>
-{ul(['Balení dárku nebo předání voucheru.', 'Zážitek, který dárek přinese.', 'Člověka, který řekne, komu by dárek dal.', 'Teplé světlo, žádné studiové pozadí.'])}''',
-      [('Vyplatí se vánoční reklama, když je dražší?', 'Ano, pokud prodáváte dárky. Lidé v prosinci kupují víc a rychleji.')],
-      ['vouchery', 'magu-tereza'], '2027-10-05', label='Vánoční reklama')
-
 obor(C, 'reklamni-videa-pro-kavarny', 'Reklamní videa pro kavárny | Reklo',
      'Jak natočit reklamu pro kavárnu, která přivede nové hosty a stálé zákazníky. Co natočit telefonem za baristickým pultem.',
      'Reklamní videa pro kavárny',
