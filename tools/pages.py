@@ -55,15 +55,15 @@ VIDEOS_EN = {
 }
 L = {
     'cs': dict(hub='navody', hubName='Návody', videos='Ukázky z našich kampaní', vidIntro='Skutečné reklamy firem naší skupiny, natočené telefonem. Pusťte si je se zvukem.',
-               trial='Udělat video zdarma', score='Ohodnotit reklamu, kterou už mám', webPh='www.vasefirma.cz', webL='Adresa vašeho webu', webQ='', webN='Stačí adresa webu, fotky si z něj vezmeme. Vlastní záběry přidáte v dalším kroku. Bez karty a bez vodoznaku.', scoreOnly='Ohodnotit reklamu zdarma', scoreNote='Stačí e-mail, bez karty.',
+               trial='Vytvořit zdarma', score='Ohodnotit reklamu, kterou už mám', webPh='www.vasefirma.cz', webL='Adresa vašeho webu', webQ='', webN='Stačí adresa webu, fotky si z něj vezmeme. Vlastní záběry přidáte v dalším kroku. Bez karty a bez vodoznaku.', scoreOnly='Ohodnotit reklamu zdarma', scoreNote='Stačí e-mail, bez karty.',
                boxH='Vyzkoušejte to na svých záběrech', boxP='Nahrajte pár záběrů z telefonu a za pár minut máte první reklamu zdarma, se skóre a scénářem, co natočit příště. Reklo stříhá podle toho, co nám v kampaních za přes 300 milionů korun skutečně prodávalo.',
-               faq='Časté otázky', related='Mohlo by vás zajímat', updated='Reklo, aktualizováno', login='Přihlásit', free='Video zdarma', pricing='Ceník', terms='Obchodní podmínky', privacy='Ochrana osobních údajů',
+               faq='Časté otázky', related='Mohlo by vás zajímat', updated='Reklo, aktualizováno', login='Přihlásit', free='Vytvořit zdarma', pricing='Ceník', terms='Obchodní podmínky', privacy='Ochrana osobních údajů',
                termsUrl='/podminky.html', privacyUrl='/ochrana-udaju.html', home='/', footer='Službu provozuje STRACTLY s.r.o., IČO 08314641, Nad Hliníkem 1202/2, 150 00 Praha 5.', crumbs='Drobečková navigace',
                locale='cs_CZ', switch=('/en/guides/', 'English', 'en'), q=''),
     'en': dict(hub='en/guides', hubName='Guides', videos='Examples from our campaigns', vidIntro='Real ads from our own companies: Vista Resort, the Tasker app and the Magu online store.',
-               trial='Make my free video', score='Score an ad I already have', webPh='www.yourcompany.com', webL='Your website address', webQ='<input type="hidden" name="lang" value="en">', webN='Your website is enough, we take the photos from it. Add your own clips in the next step. No card, no watermark.', scoreOnly='Score my ad for free', scoreNote='Just an e-mail, no card.',
+               trial='Create for free', score='Score an ad I already have', webPh='www.yourcompany.com', webL='Your website address', webQ='<input type="hidden" name="lang" value="en">', webN='Your website is enough, we take the photos from it. Add your own clips in the next step. No card, no watermark.', scoreOnly='Score my ad for free', scoreNote='Just an e-mail, no card.',
                boxH='Try it on your own footage', boxP='Upload a few clips from your phone and within minutes you get your first ad for free, with a score and a script for your next shoot. Reklo edits by what actually sold in our own campaigns, more than $13 million of ad spend.',
-               faq='Frequently asked questions', related='You might also like', updated='Reklo, updated', login='Sign in', free='Free video', pricing='Pricing', terms='Terms of service', privacy='Privacy policy',
+               faq='Frequently asked questions', related='You might also like', updated='Reklo, updated', login='Sign in', free='Create for free', pricing='Pricing', terms='Terms of service', privacy='Privacy policy',
                termsUrl='/en/terms.html', privacyUrl='/en/privacy.html', home='/en/', footer='Reklo is run by STRACTLY s.r.o., company ID 08314641, Nad Hliníkem 1202/2, 150 00 Prague 5, Czech Republic.', crumbs='Breadcrumb',
                locale='en_US', switch=('/navody/', 'Čeština', 'cs'), q='?lang=en'),
 }
@@ -76,18 +76,22 @@ def esc(s):
     return html.escape(s, quote=True)
 
 
+def shown(keys, lang):
+    if lang != 'en': return list(keys)
+    out = []
+    for k in keys:
+        e = EN_SWAP.get(k, k)
+        if e in out: e = next(x for x in EN_ORDER if x not in out)
+        out.append(e)
+    return out
+
+
 def video_block(keys, lang='cs'):
     t = L[lang]
     if not keys:
         return '', []
     figs, ld = [], []
-    if lang == 'en':
-        out = []
-        for k in keys:
-            e = EN_SWAP.get(k, k)
-            if e in out: e = next(x for x in EN_ORDER if x not in out)
-            out.append(e)
-        keys = out
+    keys = shown(keys, lang)
     for k in keys:
         mp4, jpg, name, desc = VIDEOS[k]
         if lang == 'en': name, desc = VIDEOS_EN[k]
@@ -97,100 +101,179 @@ def video_block(keys, lang='cs'):
     return f'<h2>{esc(t["videos"])}</h2><p>{esc(t["vidIntro"])}</p><div class="vids">{"".join(figs)}</div>', ld
 
 
-def page(slug, title, desc, h1, lead, body, faq, videos=(), cta='trial', kind='navod', label=None, updated=None, lang='cs', alt=None, publish=None):
-    """publish='YYYY-MM-DD': the page stays out of the site until that day (the daily GitHub job builds it then)."""
-    if publish and publish > NOW:
-        return None
-    updated = updated or publish or TODAY_FIXED
+import unicodedata as _ud
+import pata
+
+TEXTY = {
+    'cs': dict(nav=[('/#jak', 'Jak to funguje'), ('/#ukazky', 'Ukázky'), ('/#cenik', 'Ceník'), ('/navody/', 'Návody'), ('/#dotazy', 'Dotazy')], menu='Menu', short='Stručně', toc='Na této stránce', mini='První video a karusel vám uděláme zdarma', miniB='Vytvořit zdarma',
+               endH='Stačí adresa webu. První video vám uděláme zdarma.', endP='Reklo si z vašeho webu vezme fotky, videa i to, co prodáváte, a za pár minut máte hotovou reklamu se skóre. Bez karty a bez závazku.', read='min čtení', all='Všechny návody'),
+    'en': dict(nav=[('/en/#jak', 'How it works'), ('/en/#ukazky', 'Examples'), ('/en/#cenik', 'Pricing'), ('/en/guides/', 'Guides'), ('/en/#dotazy', 'FAQ')], menu='Menu', short='In short', toc='On this page', mini='Your first video and carousel are free', miniB='Create for free',
+               endH='All we need is your website. The first video is on us.', endP='Reklo takes the photos, videos and what you sell from your website, and a few minutes later you have a finished ad with a score. No card, no commitment.', read='min read', all='All guides'),
+}
+MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
+SPRITE = open(os.path.join(ROOT, 'tools', 'logo.html'), encoding='utf-8').read().strip()
+
+
+def slugify(x):
+    x = _ud.normalize('NFKD', html.unescape(re.sub(r'<[^>]+>', '', x))).encode('ascii', 'ignore').decode().lower()
+    return re.sub(r'[^a-z0-9]+', '-', x).strip('-')[:60]
+
+
+def day(iso, lang):
+    y, m, d = iso.split('-')
+    return f'{int(d)}. {int(m)}. {y}' if lang == 'cs' else f'{MONTHS[int(m) - 1]} {int(d)}, {y}'
+
+
+def nbsp(x):
+    """Čísla, jednotky a krátké předložky se na konci řádku neutrhnou. Jen v textu, ne ve značkách."""
+    def f(m):
+        t = m.group(0)
+        t = re.sub(r'(?<=\d) (?=\d{3}(?!\d))', '\u00a0', t)
+        t = re.sub(r'(?<=\d) (?=(?:Kč|mil\.|milion|%|s |sekund|vteřin|minut|let |dn)(?!\w)?)', '\u00a0', t)
+        return re.sub(r'(?<![\w\u00a0])([ksvzouaiKSVZOUAI]) (?=\w)', '\\1\u00a0', t)
+    return re.sub(r'(?<=>)[^<>]+(?=<)', f, x)
+
+
+def head(lang, title, desc, url, updated, lds, og, kind='article'):
     t = L[lang]
-    if lang == 'en' and not slug.startswith('en/'): slug = 'en/' + slug
-    url = f'{SITE}/{slug}/'
-    REGISTRY.append({'slug': slug, 'h1': h1, 'kind': kind, 'label': label or h1, 'desc': desc, 'lang': lang, 'alt': alt, 'updated': updated})
-    vids_html, vids_ld = video_block(list(videos), lang)
-    if '<!--videa-->' in body:
-        body = body.replace('<!--videa-->', vids_html)
-        vids_html = ''
-    words = len(re.sub(r'<[^>]+>', ' ', body).split())
-    article = {"@context": "https://schema.org", "@type": "Article", "headline": h1, "description": desc,
-               "inLanguage": lang, "mainEntityOfPage": url, "datePublished": "2026-12-08", "dateModified": updated,
-               "wordCount": words, "image": f"{SITE}/media/og.png",
-               "author": {"@type": "Organization", "name": "Reklo", "url": SITE + '/'},
-               "publisher": {"@type": "Organization", "name": "Reklo", "url": SITE + '/', "logo": {"@type": "ImageObject", "url": f"{SITE}/media/icon.png"}}}
-    faq_ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
-        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}
-    crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
-        {"@type": "ListItem", "position": 1, "name": "Reklo", "item": SITE + t['home']},
-        {"@type": "ListItem", "position": 2, "name": t['hubName'], "item": f"{SITE}/{t['hub']}/"},
-        {"@type": "ListItem", "position": 3, "name": h1, "item": url}]}
-    lds = [article, faq_ld, crumbs] + vids_ld
-    if cta == 'score':
-        cta_html = f'<a class="btn" href="{APP}/hodnoceni{t["q"]}">{t["scoreOnly"]}</a><span>{t["scoreNote"]}</span>'
-    else:
-        # The address goes straight to the app, which reads the website and makes the first video from it.
-        cta_html = (f'<form class="webf" action="{APP}/prihlaseni" method="get"><input type="text" name="web" inputmode="url" autocomplete="url" autocapitalize="none" spellcheck="false" maxlength="200" placeholder="{t["webPh"]}" aria-label="{t["webL"]}">'
-                    f'<input type="hidden" name="utm_source" value="navod"><input type="hidden" name="utm_campaign" value="{esc(slug.split("/")[-1])}">{t["webQ"]}<button class="btn" type="submit">{t["trial"]}</button></form>'
-                    f'<p class="webn">{t["webN"]} <a href="{APP}/hodnoceni{t["q"]}">{t["score"]}</a></p>')
-    faq_html = ''.join(f'<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q, a in faq)
-    doc = f'''<!doctype html>
+    return f"""<!doctype html>
 <html lang="{lang}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
 <link rel="canonical" href="{url}">
 <!--hreflang-->
-<meta property="og:type" content="article">
+<meta property="og:type" content="{kind}">
 <meta property="og:locale" content="{t['locale']}">
 <meta property="og:site_name" content="Reklo">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{SITE}/media/og.png?v=2">
-<meta property="article:modified_time" content="{updated}">
+<meta property="og:image" content="{SITE}{og}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+{f'<meta property="article:modified_time" content="{updated}">' if kind == 'article' else ''}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#000000">
 <link rel="preload" href="/fonts/instrument-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="/media/icon.svg?v=3" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/media/icon.png?v=3">
-<script src="/t.js?v=3" defer></script>
+<script src="/t.js?v=4" defer></script>
 <style>{CSS}</style>
 {''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in lds)}
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
-<linearGradient id="zcu" x1="0" y1="0" x2="750" y2="750" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#04241C"/><stop offset=".28" stop-color="#137A60"/><stop offset=".44" stop-color="#3FB592"/><stop offset=".5" stop-color="#7FD6BB"/><stop offset=".62" stop-color="#137A60"/><stop offset="1" stop-color="#04241C"/></linearGradient>
-<radialGradient id="zdm" cx=".36" cy=".3" r=".8"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".4" stop-color="#DCE8F5"/><stop offset=".72" stop-color="#A9BED3"/><stop offset=".88" stop-color="#EEE6FF"/><stop offset="1" stop-color="#C9D9E9"/></radialGradient>
-</defs><symbol id="zlogo" viewBox="0 0 3218 750"><path d="M0 0h210v56h-154v154h-56zM750 0h-210v56h154v154h56zM0 750h210v-56h-154v-154h-56zM750 750h-210v-56h154v-154h56z" fill="url(#zcu)"/><circle cx="375.0" cy="375.0" r="128" fill="url(#zdm)"/><polygon points="375.0,375.0 375.0,247.0 465.5,284.5" fill="#fff" fill-opacity="0.0"/><polygon points="375.0,375.0 465.5,284.5 503.0,375.0" fill="#E6F4FF" fill-opacity="0.55"/><polygon points="375.0,375.0 503.0,375.0 465.5,465.5" fill="#fff" fill-opacity="0.15"/><polygon points="375.0,375.0 465.5,465.5 375.0,503.0" fill="#F1E9FF" fill-opacity="0.6"/><polygon points="375.0,375.0 375.0,503.0 284.5,465.5" fill="#fff" fill-opacity="0.05"/><polygon points="375.0,375.0 284.5,465.5 247.0,375.0" fill="#E3FBF6" fill-opacity="0.4"/><polygon points="375.0,375.0 247.0,375.0 284.5,284.5" fill="#fff" fill-opacity="0.2"/><polygon points="375.0,375.0 284.5,284.5 375.0,247.0" fill="#EAF2FF" fill-opacity="0.65"/><circle cx="375.0" cy="375.0" r="125" fill="none" stroke="#7E93A8" stroke-opacity=".55" stroke-width="6"/><g transform="translate(1015 740)" fill="currentColor"><path d="M73.333740234375 0.0V-510.0H172.332275390625V-383.3331298828125H176.6656494140625V0.0ZM176.6656494140625 -266.0 163.6656494140625 -387.0Q181.6656494140625 -452.0 225.99908447265625 -486.0Q270.33251953125 -520.0 330.66583251953125 -520.0Q353.66595458984375 -520.0 362.66595458984375 -516.0V-418.00128173828125Q357.66595458984375 -420.00128173828125 348.66595458984375 -420.50128173828125Q339.66595458984375 -421.00128173828125 326.66595458984375 -421.00128173828125Q251.99920654296875 -421.00128173828125 214.33242797851562 -382.16754150390625Q176.6656494140625 -343.33380126953125 176.6656494140625 -266.0ZM649.6664428710938 10.0Q572.6666870117188 10.0 514.33349609375 -24.16668701171875Q456.00030517578125 -58.3333740234375 423.1670227050781 -118.3333740234375Q390.333740234375 -178.3333740234375 390.333740234375 -256.3333740234375Q390.333740234375 -334.66668701171875 422.83367919921875 -394.16668701171875Q455.3336181640625 -453.66668701171875 514.0001831054688 -486.8333435058594Q572.666748046875 -520.0 649.333251953125 -520.0Q722.999755859375 -520.0 777.3329772949219 -488.66668701171875Q831.6661987304688 -457.3333740234375 861.3327941894531 -401.00006103515625Q890.9993896484375 -344.666748046875 890.9993896484375 -268.33343505859375Q890.9993896484375 -256.33355712890625 890.3327331542969 -245.83364868164062Q889.6660766601562 -235.333740234375 887.6660766601562 -224.00042724609375H459.66650390625V-301.66644287109375H814.6675415039062L788.6675415039062 -270.9993896484375Q788.6675415039062 -353.0 751.833984375 -395.833740234375Q715.0004272460938 -438.66748046875 648.6666259765625 -438.66748046875Q578.3329467773438 -438.66748046875 536.4993286132812 -390.3338928222656Q494.66571044921875 -342.00030517578125 494.66571044921875 -256.0001220703125Q494.66571044921875 -169.33319091796875 536.4993286132812 -120.33285522460938Q578.3329467773438 -71.33251953125 651.9998779296875 -71.33251953125Q696.6668090820312 -71.33251953125 730.0003662109375 -89.66604614257812Q763.3339233398438 -107.99957275390625 779.0006713867188 -143.66650390625H876.666015625Q851.666015625 -72.333251953125 792.4993896484375 -31.1666259765625Q733.332763671875 10.0 649.6664428710938 10.0ZM971.333740234375 0.0V-733.333740234375H1074.6656494140625V0.0ZM1302.3338623046875 0.0 1050.9993286132812 -265.0 1294.0004272460938 -510.0H1424.9991455078125L1148.664794921875 -242.0L1154.3314208984375 -289.0L1434.9991455078125 0.0ZM1491.333740234375 0.0V-720.0H1594.6656494140625V0.0ZM1937.3331298828125 10.0Q1859.3333129882812 10.0 1800.1667785644531 -24.500030517578125Q1741.000244140625 -59.00006103515625 1708.1669921875 -119.50006103515625Q1675.333740234375 -180.00006103515625 1675.333740234375 -257.0Q1675.333740234375 -334.6666259765625 1708.5003356933594 -393.6666259765625Q1741.6669311523438 -452.6666259765625 1800.5001220703125 -486.33331298828125Q1859.3333129882812 -520.0 1937.3331298828125 -520.0Q2016.3329467773438 -520.0 2075.1661376953125 -486.33331298828125Q2133.9993286132812 -452.6666259765625 2166.6659240722656 -393.6666259765625Q2199.33251953125 -334.6666259765625 2199.33251953125 -257.0Q2199.33251953125 -180.00006103515625 2166.499267578125 -119.50006103515625Q2133.666015625 -59.00006103515625 2074.8328247070312 -24.500030517578125Q2015.9996337890625 10.0 1937.3331298828125 10.0ZM1937.3331298828125 -74.6656494140625Q1983.6668090820312 -74.6656494140625 2018.5003356933594 -97.66580200195312Q2053.3338623046875 -120.66595458984375 2073.0006103515625 -161.83285522460938Q2092.6673583984375 -202.999755859375 2092.6673583984375 -258.0Q2092.6673583984375 -339.66705322265625 2049.50048828125 -387.5007019042969Q2006.3336181640625 -435.3343505859375 1937.3331298828125 -435.3343505859375Q1868.9993286132812 -435.3343505859375 1825.4991149902344 -387.33404541015625Q1781.9989013671875 -339.333740234375 1781.9989013671875 -258.0Q1781.9989013671875 -202.999755859375 1801.6656494140625 -161.83285522460938Q1821.3323974609375 -120.66595458984375 1856.499267578125 -97.66580200195312Q1891.6661376953125 -74.6656494140625 1937.3331298828125 -74.6656494140625Z"/></g></symbol></svg>
-<header class="top"><div class="in"><a class="logo" href="{t['home']}" aria-label="Reklo"><svg viewBox="0 0 3218 750" aria-hidden="true"><use href="#zlogo"/></svg></a><a class="login" href="/{t['hub']}/">{t['hubName']}</a><a class="login" href="{APP}/{t['q']}">{t['login']}</a><a class="btn btn-s" href="{SITE}{t['home']}#top">{t['free']}</a></div></header>
-<main>
-<article class="in">
-<nav class="crumbs" aria-label="{t['crumbs']}"><a href="{t['home']}">Reklo</a> <span aria-hidden="true">/</span> <a href="/{t['hub']}/">{t['hubName']}</a> <span aria-hidden="true">/</span> <span>{esc(h1)}</span></nav>
+{SPRITE}
+"""
+
+
+def top(lang, here=None):
+    t, x = L[lang], TEXTY[lang]
+    links = ''.join(f'<a href="{u}"{" class=" + chr(34) + "on" + chr(34) + (" aria-current=" + chr(34) + "page" + chr(34) if here == "hub" else "") if u.endswith("/" + t["hub"] + "/") and here != "law" else ""}>{n}</a>' for u, n in x['nav'])
+    menu = ''.join(f'<a href="{u}">{n}</a>' for u, n in x['nav'])
+    return (f'<header class="top"><div class="top-in"><a class="logo" href="{t["home"]}" aria-label="Reklo">{pata.LOGO}</a><nav aria-label="{x["menu"]}">{links}</nav>'
+            f'<a class="login" href="{APP}/{t["q"]}">{t["login"]}</a><a class="btn btn-s" href="{t["home"]}#start">{t["free"]}</a>'
+            f'<details class="mm"><summary aria-label="{x["menu"]}"><i></i><i></i><i></i></summary><div>{menu}<a href="{APP}/{t["q"]}">{t["login"]}</a></div></details></div></header>\n')
+
+
+def og_image(slug):
+    """Vlastní obrázek stránky pro sdílení, vyrábí ho tools/og.mjs. Dokud není, platí společný."""
+    f = f'/media/og/{slug.replace("/", "-")}.jpg'
+    return f if os.path.exists(os.path.join(ROOT, f[1:])) else '/media/og.png?v=2'
+
+
+# Co je vidět vpravo nahoře: tři skutečné kusy, které Reklo udělalo jen z adresy webu (druh, obrázek, skóre, popisek).
+HERO = {
+    'cs': ([('ad', 't-sumava', 64, 'Reklama'), ('car', 't-babicka', 78, 'Karusel'), ('reel', 't-osm', 62, 'Reel')], 'Tohle Reklo udělalo jen z adresy webu.'),
+    'en': ([('ad', 'en-t-ad', 63, 'Ad'), ('car', 'en-t-friend', 74, 'Carousel'), ('reel', 'en-t-forest', 58, 'Reel')], 'Reklo made these from a website address.'),
+}
+
+
+def hero_visual(lang):
+    kusy, text = HERO[lang]
+    return ('<div class="hv" aria-hidden="true"><div>' + ''.join(f'<span data-k="{k}"><img src="/media/app/{f}.jpg" alt="" width="320" height="400" loading="lazy" decoding="async"><b>{n}</b><i>{w}</i></span>' for k, f, n, w in kusy) + f'</div><p>{text}</p></div>')
+
+
+def form(lang, slug, cta='trial'):
+    t = L[lang]
+    if cta == 'score':
+        return f'<a class="btn" href="{APP}/hodnoceni{t["q"]}">{t["scoreOnly"]}</a><span>{t["scoreNote"]}</span>'
+    # The address goes straight to the app, which reads the website and makes the first video from it.
+    return (f'<form class="webf" action="{APP}/prihlaseni" method="get"><input type="text" name="web" inputmode="url" autocomplete="url" autocapitalize="none" spellcheck="false" maxlength="200" placeholder="{t["webPh"]}" aria-label="{t["webL"]}">'
+            f'<input type="hidden" name="utm_source" value="navod"><input type="hidden" name="utm_campaign" value="{esc(slug.split("/")[-1])}">{t["webQ"]}<button class="btn" type="submit">{t["trial"]}</button></form>'
+            f'<p class="webn">{t["webN"]} <a href="{APP}/hodnoceni{t["q"]}">{t["score"]}</a></p>')
+
+
+def page(slug, title, desc, h1, lead, body, faq, videos=(), cta='trial', kind='navod', label=None, updated=None, lang='cs', alt=None, publish=None, short=None, rel=(), published=None):
+    """publish='YYYY-MM-DD': the page stays out of the site until that day (the daily GitHub job builds it then).
+    short: tři až pět vět „Stručně" nad textem. rel: adresy stránek, které s touhle souvisí nejvíc."""
+    if publish and publish > NOW:
+        return None
+    published = published or publish or '2026-12-08'
+    updated = max(updated or publish or TODAY_FIXED, published)
+    t, x = L[lang], TEXTY[lang]
+    if lang == 'en' and not slug.startswith('en/'): slug = 'en/' + slug
+    url = f'{SITE}/{slug}/'
+    if any(p['slug'] == slug for p in REGISTRY): raise SystemExit(f'adresa dvakrát: {slug}')
+    REGISTRY.append({'slug': slug, 'h1': h1, 'kind': kind, 'label': label or h1, 'desc': desc, 'lang': lang, 'alt': alt, 'updated': updated, 'rel': list(rel), 'videos': list(videos), 'title': title})
+    vids_html, vids_ld = video_block(list(videos), lang)
+    if '<!--videa-->' in body:
+        body = body.replace('<!--videa-->', vids_html)
+        vids_html = ''
+    body += vids_html
+    # každý nadpis má svou adresu, z nich se skládá obsah stránky
+    toc, seen = [], set()
+    def anchor(m):
+        i = slugify(m.group(1)) or 'cast'
+        while i in seen: i += '-2'
+        seen.add(i); toc.append((i, re.sub(r'<[^>]+>', '', m.group(1)))); return f'<h2 id="{i}">{m.group(1)}</h2>'
+    body = re.sub(r'<h2>(.*?)</h2>', anchor, body, flags=re.S)
+    words = len(re.sub(r'<[^>]+>', ' ', body).split())
+    og = og_image(slug)
+    article = {"@context": "https://schema.org", "@type": "Article", "headline": h1, "description": desc,
+               "inLanguage": lang, "mainEntityOfPage": url, "datePublished": published, "dateModified": updated,
+               "wordCount": words, "image": SITE + og,
+               "author": {"@type": "Organization", "name": "Reklo", "url": SITE + t['home'] + '#o-nas'},
+               "publisher": {"@type": "Organization", "name": "Reklo", "url": SITE + '/', "logo": {"@type": "ImageObject", "url": f"{SITE}/media/icon.png"}}}
+    faq_ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": re.sub(r'<[^>]+>', '', a)}} for q, a in faq]}
+    crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Reklo", "item": SITE + t['home']},
+        {"@type": "ListItem", "position": 2, "name": t['hubName'], "item": f"{SITE}/{t['hub']}/"},
+        {"@type": "ListItem", "position": 3, "name": h1, "item": url}]}
+    faq_html = ''.join(f'<details><summary>{esc(q)}</summary><p>{a if "<a " in a else esc(a)}</p></details>' for q, a in faq)
+    short_html = f'<div class="short"><b>{x["short"]}</b>{ul(short)}</div>' if short else ''
+    items = toc + ([('dotazy' if lang == 'cs' else 'faq', t['faq'])] if faq else [])
+    side = f'<aside class="side"><nav class="toc" aria-label="{x["toc"]}"><p>{x["toc"]}</p><ul>{"".join(f"<li><a href={chr(34)}#{i}{chr(34)}>{esc(html.unescape(n))}</a></li>" for i, n in items)}</ul></nav><div class="mini"><p>{x["mini"]}</p><a class="btn btn-s" href="{t["home"]}#start">{x["miniB"]}</a></div></aside>'
+    main = f"""<main>
+<div class="hero"><div class="in hero-in"><div>
+<nav class="crumbs" aria-label="{t['crumbs']}"><a href="{t['home']}">Reklo</a> <span aria-hidden="true">/</span> <a href="/{t['hub']}/">{t['hubName']}</a> <span aria-hidden="true">/</span> <span>{esc(label or h1)}</span></nav>
 <h1>{esc(h1)}</h1>
-<p class="meta">{t['updated']} {f"{int(updated[8:])}. {int(updated[5:7])}. {updated[:4]}" if lang == 'cs' else f"{['January','February','March','April','May','June','July','August','September','October','November','December'][int(updated[5:7])-1]} {int(updated[8:])}, {updated[:4]}"}</p>
 <p class="lead">{lead}</p>
-<div class="cta">{cta_html}</div>
-{body}
-{vids_html}
-<section class="box">
-<h2>{t['boxH']}</h2>
-<p>{t['boxP']}</p>
-<div class="cta">{cta_html}</div>
-</section>
-<section class="faq">
-<h2>{t['faq']}</h2>
-{faq_html}
-</section>
-<!--related-->
+<div class="cta">{form(lang, slug, cta)}</div>
+<p class="meta">{t['updated']} {day(updated, lang)}, {max(2, round(words / 190))} {x['read']}</p>
+</div>{hero_visual(lang)}</div></div>
+<div class="lt">
+<div class="in body">
+<article class="txt">
+{short_html}{body}
+<section class="faqs"><h2 id="{'dotazy' if lang == 'cs' else 'faq'}">{t['faq']}</h2><div class="faq">{faq_html}</div></section>
 </article>
+{side}
+</div>
+<!--related-->
+</div>
+<section class="end"><div class="in"><h2>{x['endH']}</h2><p>{x['endP']}</p><div class="cta">{form(lang, slug, cta)}</div></div></section>
 </main>
-<footer class="foot"><div class="in"><a href="{t['home']}">reklo.cz</a><a href="/{t['hub']}/">{t['hubName']}</a><a href="{t['home']}#cenik">{t['pricing']}</a><a href="{t['termsUrl']}">{t['terms']}</a><a href="{t['privacyUrl']}">{t['privacy']}</a><!--switch--><p>{t['footer']}</p></div></footer>
-<script>document.querySelectorAll('.vid video').forEach(function(v){{v.addEventListener('play',function(){{document.querySelectorAll('.vid video').forEach(function(o){{if(o!==v)o.pause();}});}});}});</script>
-</body>
-</html>
-'''
+"""
+    script = """<script>(function(){var d=document,q=function(s){return [].slice.call(d.querySelectorAll(s))};q('.vid video').forEach(function(v){v.addEventListener('play',function(){q('.vid video').forEach(function(o){if(o!==v)o.pause()})})});
+var l=q('.toc a');if(l.length&&'IntersectionObserver' in window){var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)l.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)})})},{rootMargin:'-15% 0px -70% 0px'});q('.txt h2[id]').forEach(function(h){o.observe(h)})}})()</script>"""
+    doc = head(lang, title, desc, url, updated, [article, faq_ld, crumbs] + vids_ld, og) + top(lang) + (nbsp(main) if lang == 'cs' else main) + '<!--foot-->\n' + script + '\n</body>\n</html>\n'
     os.makedirs(os.path.join(ROOT, slug), exist_ok=True)
-    open(os.path.join(ROOT, slug, 'index.html'), 'w').write(doc)
+    open(os.path.join(ROOT, slug, 'index.html'), 'w', encoding='utf-8').write(doc)
     return url
 
 
@@ -207,76 +290,115 @@ def link(slug, text):
 
 
 HUB = {
-    'cs': dict(groups=[('obor', 'Reklamní videa podle oboru'), ('navod', 'Návody'), ('data', 'Data a ceny')],
-               title='Návody: reklamní videa a reklama na sociálních sítích | Reklo', h1='Návody na reklamní videa',
-               desc='Návody, jak natočit a sestříhat reklamní video, které prodává, a kolik stojí reklama na Facebooku a Instagramu. Postavené na kampaních za přes 300 milionů korun.',
-               lead='Co natočit, jak to sestříhat a kolik to stojí. Všechno vychází z kampaní Vista Resortu, Taskeru a e-shopu Magu, do kterých šlo přes 300 milionů korun.'),
-    'en': dict(groups=[('obor', 'Video ads by industry'), ('navod', 'Guides'), ('data', 'Data and costs')],
-               title='Guides: video ads and social media advertising | Reklo', h1='Guides to video ads that sell',
+    'cs': dict(groups=[('obor', 'obory', 'Podle oboru', 'Co natočit, na co reklamu pustit a kolik verzí mít, pro každý obor zvlášť.'),
+                       ('navod', 'navody', 'Jak na to', 'Reklama, Reels, natáčení a střih krok za krokem.'),
+                       ('delka', 'formaty', 'Formáty a délky', 'Rozměry, délky a co kam patří.'),
+                       ('data', 'ceny', 'Data a ceny', 'Kolik co stojí a co jsme naměřili ve vlastních kampaních.'),
+                       ('porovnani', 'porovnani', 'Porovnání', 'Co se vám vyplatí, když vybíráte.'),
+                       ('slovnik', 'slovnik', 'Slovník', 'Pojmy z reklamy jednou větou a s příkladem.')],
+               title='Návody: reklamní videa a reklama na sociálních sítích | Reklo', h1='Návody na reklamní videa a sociální sítě',
+               desc='Jak natočit a sestříhat reklamní video, které prodává, a kolik stojí reklama na Facebooku a Instagramu. Z kampaní za přes 300 milionů korun.',
+               lead='Co natočit, jak to sestříhat a kolik to stojí. Všechno vychází z kampaní Vista Resortu, Taskeru a e-shopu Magu, do kterých šlo přes 300 milionů korun, a z tisíců videí, která jsme proměřili.',
+               find='Hledejte v návodech, třeba kadeřnictví nebo cena', none='Nic takového tu zatím není. Zkuste kratší slovo.'),
+    'en': dict(groups=[('obor', 'obory', 'By industry', 'What to film, what to promote and how many versions you need, for each business.'),
+                       ('navod', 'navody', 'How to', 'Ads, Reels, filming and editing step by step.'),
+                       ('delka', 'formaty', 'Formats and lengths', 'Sizes, lengths and what goes where.'),
+                       ('data', 'ceny', 'Data and costs', 'What things cost and what we measured in our own campaigns.'),
+                       ('porovnani', 'porovnani', 'Comparisons', 'What pays off when you are choosing.'),
+                       ('slovnik', 'slovnik', 'Glossary', 'Advertising terms in one sentence, with an example.')],
+               title='Guides: video ads and social media advertising | Reklo', h1='Guides to video ads and social media',
                desc='How to film and edit a video ad that sells, and what Facebook and Instagram ads cost. Built on more than $13 million in real ad spend.',
-               lead='What to film, how to edit it and what it costs. Everything comes from the campaigns of Vista Resort, Tasker and the Magu online store, which have taken more than $13 million in ad spend.'),
+               lead='What to film, how to edit it and what it costs. Everything comes from the campaigns of Vista Resort, Tasker and the Magu online store, which have taken more than $13 million in ad spend, and from thousands of videos we measured.',
+               find='Search the guides, for example salon or cost', none='Nothing like that yet. Try a shorter word.'),
 }
+HOME_UPDATED = '2026-12-23'          # poslední změna textu úvodní stránky, jde do mapy stránek
+
+
+def related(p, pages_l, by):
+    """Nejdřív ručně vybrané, pak sousedé ze stejné skupiny (do kruhu, ať má každá stránka odkud přijít) a pár z ostatních skupin."""
+    pick = [x for r in p['rel'] for x in pages_l if x['slug'].split('/')[-1] == r.split('/')[-1]]
+    same = by[p['kind']]; i = same.index(p)
+    pick += [same[(i + k) % len(same)] for k in range(1, min(6, len(same)))]
+    n = pages_l.index(p); rest = [x for x in pages_l if x['kind'] != p['kind']]
+    pick += [rest[(n * 3 + k * 7) % len(rest)] for k in range(8)] if rest else []
+    out = []
+    for x in pick:
+        if x is not p and x not in out: out.append(x)
+    return out[:9]
 
 
 def finish():
-    """Related links, hreflang, language switch, the hub page per language and the sitemap."""
+    """Related links, hreflang, language switch, footer, the hub page per language, the sitemap and llms.txt."""
     by_slug = {p['slug']: p for p in REGISTRY}
     pairs = {}
     for p in REGISTRY:
         if p.get('alt') and p['alt'] in by_slug:
             pairs[p['slug']] = p['alt']; pairs[p['alt']] = p['slug']
-    urls = [('', TODAY_FIXED), ('en/', TODAY_FIXED)]
+    urls = [('', HOME_UPDATED, []), ('en/', HOME_UPDATED, [])]
     for lang in ('cs', 'en'):
         t, h = L[lang], HUB[lang]
         pages_l = [p for p in REGISTRY if p['lang'] == lang]
         if not pages_l: continue
-        by = {g: [p for p in pages_l if p['kind'] == g] for g, _ in h['groups']}
+        by = {g: [p for p in pages_l if p['kind'] == g] for g, *_ in h['groups']}
         for p in pages_l:
             f = os.path.join(ROOT, p['slug'], 'index.html')
-            s = open(f).read()
-            same = [x for x in by[p['kind']] if x['slug'] != p['slug']]
-            other = [x for x in pages_l if x['kind'] != p['kind']][:6]
-            items = ''.join(f'<li><a href="/{x["slug"]}/">{esc(x["label"])}</a></li>' for x in same + other)
-            s = s.replace('<!--related-->', f'<section class="more"><h2>{t["related"]}</h2><ul>{items}</ul></section>')
-            other_lang = pairs.get(p['slug'])
-            if other_lang:
-                cs_url, en_url = (p['slug'], other_lang) if lang == 'cs' else (other_lang, p['slug'])
+            s = open(f, encoding='utf-8').read()
+            items = ''.join(f'<li><a href="/{x["slug"]}/">{esc(x["label"])}</a></li>' for x in related(p, pages_l, by))
+            s = s.replace('<!--related-->', f'<section class="more"><div class="in"><h2>{t["related"]}</h2><ul class="cards">{items}</ul></div></section>')
+            other = pairs.get(p['slug'])
+            if other:
+                cs_url, en_url = (p['slug'], other) if lang == 'cs' else (other, p['slug'])
                 s = s.replace('<!--hreflang-->', f'<link rel="alternate" hreflang="cs" href="{SITE}/{cs_url}/">\n<link rel="alternate" hreflang="en" href="{SITE}/{en_url}/">\n<link rel="alternate" hreflang="x-default" href="{SITE}/{en_url}/">')
-                s = s.replace('<!--switch-->', f'<a href="/{other_lang}/" hreflang="{t["switch"][2]}" lang="{t["switch"][2]}">{t["switch"][1]}</a>')
             else:
-                s = s.replace('<!--hreflang-->', '').replace('<!--switch-->', f'<a href="{t["switch"][0]}" hreflang="{t["switch"][2]}" lang="{t["switch"][2]}">{t["switch"][1]}</a>')
-            open(f, 'w').write(s)
-            urls.append((p['slug'] + '/', p['updated']))
-        secs = ''
-        for g, name in h['groups']:
+                s = s.replace('<!--hreflang-->\n', '')
+            s = s.replace('<!--foot-->', pata.html(lang, 'in', f'/{other}/' if other else t['switch'][0], t['home'] + '#start'))
+            open(f, 'w', encoding='utf-8').write(s)
+            urls.append((p['slug'] + '/', p['updated'], p['videos']))
+        secs = ''; jump = ''
+        for g, anchor, name, sub in h['groups']:
             if not by[g]: continue
-            cards = ''.join(f'<li><a href="/{x["slug"]}/"><b>{esc(x["h1"])}</b><span>{esc(x["desc"])}</span></a></li>' for x in by[g])
-            secs += f'<h2>{name}</h2><ul class="hub">{cards}</ul>'
+            jump += f'<a href="#{anchor}">{name}</a>'
+            cards = ''.join(f'<li><a href="/{x["slug"]}/"><b>{esc(x["label"])}</b><span>{esc(x["desc"])}</span></a></li>' for x in by[g])
+            secs += f'<section id="{anchor}"><h2>{name}</h2><p class="sub">{sub}</p><ul class="hub">{cards}</ul></section>'
         hub_url = f"{SITE}/{t['hub']}/"
-        hub_ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": h['h1'], "url": hub_url, "inLanguage": lang,
-                  "hasPart": [{"@type": "Article", "headline": x['h1'], "url": f"{SITE}/{x['slug']}/"} for x in pages_l]}
-        doc = open(os.path.join(ROOT, pages_l[0]['slug'], 'index.html')).read()
-        head_end = doc.index('</head>')
-        head = doc[:head_end]
-        head = re.sub(r'<title>.*?</title>', f"<title>{esc(h['title'])}</title>", head)
-        head = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{esc(h["desc"])}">', head)
-        head = re.sub(r'<link rel="canonical" href="[^"]*">', f'<link rel="canonical" href="{hub_url}">', head)
-        head = re.sub(r'<link rel="alternate" hreflang=[^>]*>\n?', '', head)
-        head = head.replace(f'<link rel="canonical" href="{hub_url}">', f'<link rel="canonical" href="{hub_url}">\n<link rel="alternate" hreflang="cs" href="{SITE}/navody/">\n<link rel="alternate" hreflang="en" href="{SITE}/en/guides/">\n<link rel="alternate" hreflang="x-default" href="{SITE}/en/guides/">')
-        head = re.sub(r'<meta property="og:(title|description|url)" content="[^"]*">\n', '', head)
-        head = re.sub(r'<meta property="article:modified_time" content="[^"]*">\n', '', head)
-        head = re.sub(r'<script type="application/ld\+json">.*?</script>', '', head, flags=re.S)
-        head += f'<script type="application/ld+json">{json.dumps(hub_ld, ensure_ascii=False)}</script>\n'
-        body = doc[head_end:]
-        body = re.sub(r'<article class="in">.*</article>', f'<article class="in"><nav class="crumbs" aria-label="{t["crumbs"]}"><a href="{t["home"]}">Reklo</a> <span aria-hidden="true">/</span> <span>{t["hubName"]}</span></nav><h1>{esc(h["h1"])}</h1><p class="lead">{esc(h["lead"])}</p>{secs}</article>', body, flags=re.S)
-        body = re.sub(r'<a href="/[^"]*" hreflang="(cs|en)" lang="\1">[^<]*</a>', f'<a href="/{L["en" if lang == "cs" else "cs"]["hub"]}/" hreflang="{t["switch"][2]}" lang="{t["switch"][2]}">{t["switch"][1]}</a>', body)
+        hub_ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": h['h1'], "description": h['desc'], "url": hub_url, "inLanguage": lang,
+                  "mainEntity": {"@type": "ItemList", "numberOfItems": len(pages_l), "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": x['h1'], "url": f"{SITE}/{x['slug']}/"} for i, x in enumerate(pages_l)]}}
+        crumb_ld = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Reklo", "item": SITE + t['home']}, {"@type": "ListItem", "position": 2, "name": t['hubName'], "item": hub_url}]}
+        last = max(p['updated'] for p in pages_l)
+        doc = head(lang, h['title'], h['desc'], hub_url, last, [hub_ld, crumb_ld], '/media/og.png?v=2', 'website')
+        doc = doc.replace('<!--hreflang-->', f'<link rel="alternate" hreflang="cs" href="{SITE}/navody/">\n<link rel="alternate" hreflang="en" href="{SITE}/en/guides/">\n<link rel="alternate" hreflang="x-default" href="{SITE}/en/guides/">')
+        body = (f'<main>\n<div class="hero"><div class="in"><nav class="crumbs" aria-label="{t["crumbs"]}"><a href="{t["home"]}">Reklo</a> <span aria-hidden="true">/</span> <span>{t["hubName"]}</span></nav><h1>{esc(h["h1"])}</h1><p class="lead">{esc(h["lead"])}</p>'
+                f'<label class="find" hidden><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><circle cx="8" cy="8" r="5.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 12l3.6 3.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><input type="search" placeholder="{h["find"]}" aria-label="{h["find"]}" autocomplete="off"></label>'
+                f'<nav class="jump" aria-label="{t["hubName"]}">{jump}</nav></div></div>\n<div class="lt"><div class="in hubs">{secs}<p class="none" hidden>{h["none"]}</p></div></div>\n</main>\n')
+        find = """<script>(function(){var d=document,b=d.querySelector('.find'),i=b.querySelector('input'),s=[].slice.call(d.querySelectorAll('.hubs section')),n=d.querySelector('.none'),
+c=function(x){return x.toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'')};b.hidden=false;
+i.addEventListener('input',function(){var w=c(i.value).split(/\\s+/).filter(Boolean),any=false;s.forEach(function(e){var on=0;[].forEach.call(e.querySelectorAll('li'),function(l){var t=l.t||(l.t=c(l.textContent)),y=w.every(function(k){return t.indexOf(k)>-1});l.hidden=!y;if(y)on++});e.hidden=!on;if(on)any=true});n.hidden=any})})()</script>"""
         os.makedirs(os.path.join(ROOT, t['hub']), exist_ok=True)
-        open(os.path.join(ROOT, t['hub'], 'index.html'), 'w').write(head + body)
-        urls.append((t['hub'] + '/', max(p['updated'] for p in pages_l)))
-    sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-    sm += ''.join(f'<url><loc>{SITE}/{u}</loc><lastmod>{d}</lastmod></url>\n' for u, d in urls) + '</urlset>\n'
-    open(os.path.join(ROOT, 'sitemap.xml'), 'w').write(sm)
-    return [SITE + '/' + u for u, _ in urls]
+        open(os.path.join(ROOT, t['hub'], 'index.html'), 'w', encoding='utf-8').write(doc + top(lang, 'hub') + (nbsp(body) if lang == 'cs' else body) + pata.html(lang, 'in', t['switch'][0], t['home'] + '#start') + '\n' + find + '\n</body>\n</html>\n')
+        urls.append((t['hub'] + '/', last, []))
+    sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">\n'
+    for u, d, vids in urls:
+        lang = 'en' if u.startswith('en/') else 'cs'; v = ''
+        for k in shown(vids, lang):
+            mp4, jpg, name, desc = VIDEOS[k]
+            if lang == 'en': name, desc = VIDEOS_EN[k]
+            v += f'<video:video><video:thumbnail_loc>{SITE}/media/{jpg}</video:thumbnail_loc><video:title>{esc(name)}</video:title><video:description>{esc(desc)}</video:description><video:content_loc>{SITE}/media/{mp4}</video:content_loc></video:video>'
+        sm += f'<url><loc>{SITE}/{u}</loc><lastmod>{d}</lastmod>{v}</url>\n'
+    open(os.path.join(ROOT, 'sitemap.xml'), 'w', encoding='utf-8').write(sm + '</urlset>\n')
+    llms()
+    return [SITE + '/' + u for u, *_ in urls]
+
+
+def llms():
+    """llms.txt: krátký přehled webu pro vyhledávače s umělou inteligencí."""
+    o = ['# Reklo', '', '> Reklo (reklo.cz) dělá firmám reklamní videa, Reels a karusely z adresy webu nebo ze záběrů z telefonu. Každému kusu dá skóre před spuštěním a napíše, co natočit příště. Pravidla vycházejí z kampaní Vista Resortu, Taskeru a e-shopu Magu za přes 300 milionů korun a z proměřených videí. První video a karusel jsou zdarma, plány od 1 990 Kč měsíčně. Provozuje STRACTLY s.r.o., Praha.', '',
+         '> Reklo turns a website address or phone footage into video ads, Reels and carousels, scores each one before launch and writes the script for the next shoot. Plans from $89 a month, the first video and carousel are free.', '']
+    for lang in ('cs', 'en'):
+        pages_l = [p for p in REGISTRY if p['lang'] == lang]
+        for g, _, name, _ in HUB[lang]['groups']:
+            x = [p for p in pages_l if p['kind'] == g]
+            if x: o += [f'## {name}' + (' (English)' if lang == 'en' else ''), ''] + [f"- [{p['h1']}]({SITE}/{p['slug']}/): {p['desc']}" for p in x] + ['']
+    open(os.path.join(ROOT, 'llms.txt'), 'w', encoding='utf-8').write('\n'.join(o))
 
 
 RULES_LIST = [
