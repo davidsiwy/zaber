@@ -73,7 +73,7 @@ page(
 page(
     'reklamni-videa-pro-e-shopy',
     'Reklamní videa pro e-shopy, která prodávají | Reklo',
-    'Jak natočit produktové video pro e-shop, které prodává na Facebooku, Instagramu a TikToku. Zkušenosti e-shopu Magu, který dělá z reklam přes 10 000 objednávek měsíčně.',
+    'Jak natočit produktové video, které prodává na Facebooku, Instagramu a TikToku. Zkušenosti e-shopu Magu s 10 000 objednávkami z reklam měsíčně.',
     'Reklamní videa pro e-shopy',
     'Produkt na bílém pozadí dnes na Instagramu skoro nikoho nezastaví. Prodává člověk, který produkt drží, používá a řekne, proč ho má rád. Tak to dělá i e-shop Magu, který z reklam udělá přes 10 000 objednávek měsíčně.',
     f'''<h2>Proč produktové fotky v reklamě nestačí</h2>
@@ -121,8 +121,8 @@ page(
 
 page(
     'reklamni-videa-pro-hotely',
-    'Reklamní videa pro hotely a penziony: co natočit, aby to plnilo pokoje | Reklo',
-    'Jak natočit reklamu pro hotel nebo penzion na Facebook a Instagram, která přivede přímé rezervace. Co natočit telefonem a na co reklamu pustit. Zkušenosti Vista Resortu.',
+    'Reklamní videa pro hotely a penziony: co natočit | Reklo',
+    'Jak natočit reklamu pro hotel nebo penzion, která přivede přímé rezervace. Co natočit telefonem, na co reklamu pustit a zkušenosti Vista Resortu.',
     'Reklamní videa pro hotely a penziony',
     'Hosté si dnes hotel vybírají podle videí, ne podle fotek na Bookingu. Video, které ukáže, jaké to u vás je, přivede přímé rezervace bez provize. Tady je, co natočit a jak, podle kampaní Vista Resortu.',
     f'''<h2>Proč hotelu nestačí fotky</h2>

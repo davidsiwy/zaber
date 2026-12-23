@@ -8,9 +8,9 @@
 
 - [Reklamní videa pro restaurace a kavárny](https://reklo.cz/reklamni-videa-pro-restaurace/): Jak natočit reklamu pro restauraci nebo kavárnu, která přivede hosty. Co natočit na telefon, jak dlouhé video udělat a na co ho pustit. Ukázky skutečných reklam.
 - [Reklamní videa pro salony, kadeřnictví a wellness](https://reklo.cz/reklamni-videa-pro-salony/): Jak natočit reklamu pro kosmetický salon, kadeřnictví nebo wellness, která zaplní volné termíny. Co natočit na telefon, proměna před a po a co v reklamě nedělat.
-- [Reklamní videa pro e-shopy](https://reklo.cz/reklamni-videa-pro-e-shopy/): Jak natočit produktové video pro e-shop, které prodává na Facebooku, Instagramu a TikToku. Zkušenosti e-shopu Magu, který dělá z reklam přes 10 000 objednávek měsíčně.
+- [Reklamní videa pro e-shopy](https://reklo.cz/reklamni-videa-pro-e-shopy/): Jak natočit produktové video, které prodává na Facebooku, Instagramu a TikToku. Zkušenosti e-shopu Magu s 10 000 objednávkami z reklam měsíčně.
 - [Reklamní videa pro řemeslníky a služby](https://reklo.cz/reklamni-videa-pro-remeslniky/): Jak natočit reklamu pro řemeslníky, úklidové a servisní firmy, která přinese poptávky. Co natočit na zakázce a jak video sestříhat. Zkušenosti z kampaní Taskeru.
-- [Reklamní videa pro hotely a penziony](https://reklo.cz/reklamni-videa-pro-hotely/): Jak natočit reklamu pro hotel nebo penzion na Facebook a Instagram, která přivede přímé rezervace. Co natočit telefonem a na co reklamu pustit. Zkušenosti Vista Resortu.
+- [Reklamní videa pro hotely a penziony](https://reklo.cz/reklamni-videa-pro-hotely/): Jak natočit reklamu pro hotel nebo penzion, která přivede přímé rezervace. Co natočit telefonem, na co reklamu pustit a zkušenosti Vista Resortu.
 - [Reklamní videa pro fitness a trenéry](https://reklo.cz/reklamni-videa-pro-fitness/): Jak natočit reklamu pro fitness, posilovnu, studio nebo osobního trenéra, která přivede nové klienty. Co natočit telefonem, jak má video vypadat a na co ho pustit.
 - [Reklamní videa pro autoservisy a autodetailing](https://reklo.cz/reklamni-videa-pro-autoservisy/): Jak natočit reklamu pro autoservis, pneuservis nebo autodetailing, která přivede zákazníky. Co natočit v dílně telefonem a na co reklamu pustit.
 - [Reklamní videa pro pekárny a cukrárny](https://reklo.cz/reklamni-videa-pro-pekarny-a-cukrarny/): Jak natočit reklamu pro pekárnu, cukrárnu nebo bistro, která přivede zákazníky a objednávky dortů. Co natočit telefonem v provozu a na co reklamu pustit.
@@ -19,26 +19,48 @@
 
 - [Jak udělat reklamu na Facebooku](https://reklo.cz/jak-udelat-reklamu-na-facebooku/): Návod, jak udělat reklamu na Facebooku: založení účtu, Správce reklam, cíl kampaně, rozpočet, publikum a video, které prodává. Bez agentury, z pohledu malé firmy.
 - [Reklama na Instagramu pro firmy](https://reklo.cz/reklama-na-instagramu/): Jak udělat reklamu na Instagramu pro firmu: propagace přímo v aplikaci, nebo Správce reklam, formáty Reels a Stories, rozpočet a video, které prodává.
-- [Jak natočit Reels pro firmu](https://reklo.cz/jak-natocit-reels/): Jak natočit Reels pro firmu telefonem. Změřili jsme přes dva tisíce krátkých videí a 92 tisíc popisků malých firem. Co lidi udrží do konce, co je pověra a co psát do popisku.
+- [Jak natočit Reels pro firmu](https://reklo.cz/jak-natocit-reels/): Jak natočit Reels pro firmu telefonem. Z dat dvou tisíc videí a 92 tisíc popisků malých firem: co lidi udrží, co je pověra a co psát do popisku.
 - [Reklama na TikToku pro firmy](https://reklo.cz/reklama-na-tiktoku/): Jak udělat reklamu na TikToku pro malou firmu: TikTok Ads Manager, Spark Ads, formát videa a co natočit, aby reklama nevypadala jako reklama.
 - [Střih videa pro firmy](https://reklo.cz/strih-videa-pro-firmy/): Jak sestříhat reklamní video pro firmu: sám v telefonu, se střihačem, nebo s AI. Srovnání času, ceny a výsledku a na co si při střihu reklamy dát pozor.
-- [Jak natočit reklamu na mobil](https://reklo.cz/jak-natocit-reklamu-na-mobil/): Návod, jak natočit reklamní video na telefon, které prodává. Pravidla z dat kampaní za přes 300 milionů korun: začátek, mluvící člověk, nabídka, světlo, délka a scénář.
+- [Jak natočit reklamu na mobil](https://reklo.cz/jak-natocit-reklamu-na-mobil/): Jak natočit na telefon reklamní video, které prodává. Pravidla z kampaní za 300 milionů korun: začátek, mluvící člověk, nabídka, světlo a scénář.
 - [Jak dlouhé má být reklamní video](https://reklo.cz/jak-dlouhe-ma-byt-reklamni-video/): Ideální délka reklamního videa a postu na Instagram, Facebook a TikTok podle dat z kampaní za přes 300 milionů korun. Kdy říct nabídku, jak začít a jak skončit.
-- [Ohodnoťte svou reklamu nebo Reels zdarma](https://reklo.cz/hodnoceni-reklamy-zdarma/): Nahrajte reklamu nebo Reels, který už máte, a zdarma dostanete skóre a tři konkrétní opravy. Reklamu měříme podle dat z kampaní za přes 300 milionů korun, Reels podle toho, co si lidé posílají.
+- [Ohodnoťte svou reklamu nebo Reels zdarma](https://reklo.cz/hodnoceni-reklamy-zdarma/): Nahrajte reklamu nebo Reels a zdarma dostanete skóre a tři konkrétní opravy. Reklamu měříme podle kampaní za 300 milionů korun, Reels podle sdílení.
 - [Čím dělat reklamní videa: agentura, střihač, CapCut, nebo AI](https://reklo.cz/cim-delat-reklamni-videa/): Srovnání pěti cest k reklamnímu videu podle ceny, rychlosti a práce, která zůstane na vás. I s tím, kdy se vyplatí agentura a kdy Reklo není dobrá volba.
+
+## K okamžitému použití
+
+- [Popisky na Instagram](https://reklo.cz/popisky-na-instagram/): Popisky na Instagram ke zkopírování: krátké, vtipné, k fotce sebe, s kamarády, z cest, na Vánoce i pro firmy. Plus popisky do bia a co říkají data.
+- [Hashtagy na Instagram](https://reklo.cz/hashtagy-na-instagram/): České hashtagy na Instagram podle oboru ke zkopírování. Kolik hashtagů dát, když jich Instagram pustí jen pět, a jestli má smysl #fyp a #viral.
+
+## Formáty a délky
+
+- [Jak dlouhý má být Reel a TikTok](https://reklo.cz/jak-dlouhy-ma-byt-reel/): Jak dlouhý má být Reel nebo TikTok? Podle 4,5 milionu videí délka zhlédnutí skoro nemění. Limity Instagramu a TikToku a jak délku zvolit podle obsahu.
 
 ## Data a ceny
 
 - [Co prodává ve video reklamách](https://reklo.cz/co-prodava-ve-video-reklamach/): Co mají společného video reklamy, které přinesly nákupy a poptávky. Deset pravidel z kampaní Vista Resortu, Taskeru a e-shopu Magu za přes 300 milionů korun.
-- [Kolik stojí reklamní video](https://reklo.cz/kolik-stoji-reklamni-video/): Kolik stojí reklamní video: agentura s natáčením, střihač na volné noze, nebo vlastní natáčení s Reklem. Srovnání cen, co za ně dostanete a kolik verzí reklamy potřebujete.
-- [Kolik stojí reklama na Facebooku a Instagramu](https://reklo.cz/kolik-stoji-reklama-na-facebooku/): Kolik stojí reklama na Facebooku a Instagramu: jak Meta účtuje, s jakým rozpočtem začít, jak spočítat cenu za zákazníka a proč nejvíc rozhoduje video.
+- [Kolik stojí reklamní video](https://reklo.cz/kolik-stoji-reklamni-video/): Kolik stojí reklamní video od agentury, od střihače a s Reklem. Srovnání cen, co za ně dostanete a kolik verzí reklamy opravdu potřebujete.
+- [Kolik stojí reklama na Facebooku a Instagramu](https://reklo.cz/kolik-stoji-reklama-na-facebooku/): Kolik stojí reklama na Facebooku a Instagramu: jak Meta účtuje, s jakým rozpočtem začít, jak spočítat cenu za zákazníka a co ji v našich kampaních opravdu snížilo.
 - [Správa sociálních sítí: kolik stojí a kdy se vyplatí](https://reklo.cz/sprava-socialnich-siti-cena/): Kolik stojí správa sociálních sítí u agentury nebo freelancera, co za to dostanete a kdy se vyplatí dělat sociální sítě sami s nástroji jako Reklo.
+- [Kdy přidávat příspěvky na Instagram a TikTok](https://reklo.cz/kdy-pridavat-prispevky-na-instagram-a-tiktok/): Změřili jsme 1,2 milionu příspěvků. Hodina zveřejnění mění zhlédnutí nejvýš o čtyři procenta, den o devět. Kdy přidávat a kdy na čase opravdu záleží.
+- [Co opravdu zvyšuje dosah příspěvků](https://reklo.cz/co-zvysuje-dosah-na-instagramu-a-tiktoku/): Změřili jsme 4,5 milionu příspěvků ze 172 tisíc profilů. Odpověď na komentář přidá 16 % zhlédnutí, soutěž jich čtvrtinu ubere. Co na dosah vliv nemá.
+
+## Kalkulačky a slovník
+
+- [ROAS: co to je a jak ho spočítat](https://reklo.cz/roas/): ROAS říká, kolik korun tržeb přinese koruna v reklamě. Vzorec, kalkulačka i s marží, jaký ROAS je dobrý a kdy vás číslo ošálí.
+- [CPM: cena za tisíc zobrazení](https://reklo.cz/cpm/): CPM je cena za tisíc zobrazení reklamy. Vzorec, kalkulačka oběma směry, kolik stojí CPM na Facebooku v Česku a proč ho neladit jako první.
+- [CTR: míra prokliku](https://reklo.cz/ctr/): CTR říká, kolik procent lidí na reklamu klikne. Vzorec, kalkulačka, průměrné CTR na Facebooku v roce 2026 a co ho v našich kampaních zvedalo.
+- [CPC: cena za proklik](https://reklo.cz/cpc/): CPC je cena za jedno kliknutí na reklamu. Vzorec, kalkulačka, která rovnou spočítá i cenu zákazníka, a průměrné CPC na Facebooku v roce 2026.
+- [CPA: cena za jednoho zákazníka](https://reklo.cz/cpa/): CPA je cena, za kterou vám reklama přivede jednoho zákazníka. Kalkulačka spočítá, jestli se reklama vyplácí, i když zákazník přijde víckrát.
+- [Konverzní poměr](https://reklo.cz/konverzni-pomer/): Konverzní poměr říká, kolik návštěvníků webu nakoupí. Vzorec, kalkulačka, obvyklé hodnoty e-shopů v roce 2026 a šest věcí, které ho zvednou.
+- [Engagement rate: kalkulačka a běžné hodnoty](https://reklo.cz/engagement-rate/): Spočítejte si engagement rate a porovnejte ho se svým oborem. Kalkulačka s hodnotami ze 106 tisíc příspěvků místních firem ve 29 oborech.
+- [Hook rate a hold rate](https://reklo.cz/hook-rate/): Hook rate říká, kolik lidí reklama zastaví, hold rate, kolik jich vydrží. Vzorce, kde čísla najít ve Správci reklam a jak zlepšit začátek videa.
 
 ## By industry (English)
 
 - [Video ads for restaurants and cafes](https://reklo.cz/en/video-ads-for-restaurants/): How to make a restaurant or cafe video ad that fills tables. What to film on your phone, how long it should be and what to promote. Real ad examples.
 - [Video ads for salons and spas](https://reklo.cz/en/video-ads-for-salons/): How to make a video ad for a beauty salon, hair salon or spa that fills empty slots. What to film on your phone, before and after, and what to avoid.
-- [Video ads for online stores](https://reklo.cz/en/video-ads-for-ecommerce/): How to make product video ads for an online store that sell on Facebook, Instagram and TikTok. Lessons from the Magu store, which gets over 10,000 orders a month from ads.
+- [Video ads for online stores](https://reklo.cz/en/video-ads-for-ecommerce/): How to make product video ads that sell on Facebook, Instagram and TikTok. Lessons from Magu, a store with over 10,000 ad orders a month.
 - [Video ads for home services](https://reklo.cz/en/video-ads-for-home-services/): How to make a video ad for a cleaning company, contractor or home service business that brings in leads. What to film on the job and how to edit it.
 - [Video ads for hotels and B&Bs](https://reklo.cz/en/video-ads-for-hotels/): How to make a hotel or B&B video ad for Facebook and Instagram that brings direct bookings. What to film on a phone and what to promote. Lessons from Vista Resort.
 - [Video ads for gyms and trainers](https://reklo.cz/en/video-ads-for-gyms/): How to make a video ad for a gym, studio or personal trainer that brings new clients. What to film on a phone, what the video should look like and what to promote.
@@ -47,14 +69,36 @@
 
 - [How to make a Facebook ad](https://reklo.cz/en/how-to-make-a-facebook-ad/): How to make a Facebook ad: Business Suite, Ads Manager, campaign objective, budget, audience and a video that sells. Written for small businesses, no agency needed.
 - [Instagram ads for business](https://reklo.cz/en/instagram-ads/): How to run Instagram ads for your business: boosting in the app or Ads Manager, Reels and Stories formats, budget and a video that sells.
-- [How to make Reels for your business](https://reklo.cz/en/how-to-make-reels-for-business/): How to film Reels for a business on your phone. We measured over two thousand short videos and 92 thousand captions of small companies. What keeps people to the end, what is a myth and what to write in the caption.
+- [How to make Reels for your business](https://reklo.cz/en/how-to-make-reels-for-business/): How to film Reels for a business on your phone. Data from 2,000 videos and 92,000 captions: what keeps people watching and what is a myth.
 - [TikTok ads for business](https://reklo.cz/en/tiktok-ads-for-business/): How to run TikTok ads for a small business: TikTok Ads Manager, Spark Ads, video format, and what to film so your ad does not look like an ad.
-- [How to film a video ad on your phone](https://reklo.cz/en/how-to-film-an-ad-on-your-phone/): How to film a video ad that sells on your phone. Rules from data on more than $13 million in ad spend: the opening, a person talking, the offer, light, length and a script.
+- [How to film a video ad on your phone](https://reklo.cz/en/how-to-film-an-ad-on-your-phone/): How to film a video ad that sells on your phone. Rules from more than $13 million in ad spend: the opening, the offer, light, length and a script.
 - [How long should a video ad be?](https://reklo.cz/en/how-long-should-a-video-ad-be/): The ideal length of a video ad and a post on Instagram, Facebook and TikTok, from data on more than $13 million in ad spend. When to state the offer and how to open.
-- [Score your ad or Reel for free](https://reklo.cz/en/free-ad-score/): Upload an ad or a Reel you already have and get a free score with three specific fixes. Ads are measured by data from more than $13 million in ad spend, Reels by what people send on.
+- [Score your ad or Reel for free](https://reklo.cz/en/free-ad-score/): Upload an ad or a Reel and get a free score with three specific fixes. Ads are measured by $13 million of ad spend, Reels by what people share.
+
+## Ready to use (English)
+
+- [Instagram captions for business](https://reklo.cz/en/instagram-captions-for-business/): Instagram captions for small businesses, sorted by industry and ready to copy. Short, specific and human, plus what 4.5 million posts say about captions.
+- [Instagram hashtags for business](https://reklo.cz/en/instagram-hashtags-for-business/): Hashtags that real local businesses use, sorted by 28 industries. How many to use now that Instagram allows only five, and whether #fyp and #viral help.
+
+## Formats and lengths (English)
+
+- [How long should a Reel or TikTok be](https://reklo.cz/en/how-long-should-a-reel-be/): How long should a Reel or TikTok be? Across 4.5 million videos, length hardly changes views. Current limits and how to choose a length for your content.
 
 ## Data and costs (English)
 
-- [What sells in video ads](https://reklo.cz/en/what-sells-in-video-ads/): What the video ads that brought purchases and leads have in common. Ten rules from the campaigns of Vista Resort, Tasker and the Magu online store, more than $13 million of ad spend.
+- [What sells in video ads](https://reklo.cz/en/what-sells-in-video-ads/): What the video ads that brought purchases and leads have in common. Ten rules from campaigns with more than $13 million of ad spend.
 - [How much does a video ad cost?](https://reklo.cz/en/how-much-does-a-video-ad-cost/): What a video ad costs: an agency with a shoot, a freelance editor, or filming it yourself with Reklo. Prices compared, what you get and how many versions you need.
-- [How much do Facebook and Instagram ads cost?](https://reklo.cz/en/how-much-do-facebook-ads-cost/): How much Facebook and Instagram ads cost: how Meta charges, what budget to start with, how to work out your cost per customer and why the video decides most.
+- [How much do Facebook and Instagram ads cost?](https://reklo.cz/en/how-much-do-facebook-ads-cost/): How much Facebook and Instagram ads cost: how Meta charges, what budget to start with and what really lowered our cost per customer.
+- [The best time to post on TikTok and Instagram](https://reklo.cz/en/best-time-to-post-on-tiktok-and-instagram/): We measured 1.2 million posts. The hour you publish changes views by 4% at most, the day by about 9%. When to post and when timing really matters.
+- [What actually gets more views](https://reklo.cz/en/what-gets-more-views-on-tiktok-and-instagram/): We measured 4.5 million posts from 172,000 profiles. Replying to a comment adds 16% views, a giveaway takes a quarter away. And what makes no difference.
+
+## Calculators and glossary (English)
+
+- [ROAS calculator](https://reklo.cz/en/roas-calculator/): Calculate ROAS and see whether you actually make money. Free calculator with margin, the formula, what a good ROAS is and when the number misleads.
+- [CPM calculator](https://reklo.cz/en/cpm-calculator/): Free CPM calculator that works both ways: cost per thousand impressions, or how many impressions your budget buys. Formula and 2026 benchmarks.
+- [Click-through rate (CTR)](https://reklo.cz/en/click-through-rate/): CTR is the share of people who click an ad when they see it. Calculator, formula, 2026 Facebook benchmarks and what raised it in our own campaigns.
+- [Cost per click (CPC)](https://reklo.cz/en/cost-per-click/): CPC is the price of one click on your ad. Calculator that also shows the cost of a customer, the formula and average Facebook CPC in 2026.
+- [Cost per acquisition (CPA)](https://reklo.cz/en/cost-per-acquisition/): CPA is what one new customer from ads costs you. The calculator shows whether your ads pay off, including repeat visits, and how to bring the cost down.
+- [Conversion rate calculator](https://reklo.cz/en/conversion-rate-calculator/): Calculate your conversion rate and see what half a point more would earn you. Formula, 2026 online store benchmarks and six ways to raise it.
+- [Engagement rate calculator](https://reklo.cz/en/engagement-rate-calculator/): Calculate your engagement rate and compare it with your industry. Benchmarks from 106,000 posts by local businesses in 29 industries.
+- [Hook rate and hold rate](https://reklo.cz/en/hook-rate-benchmark/): Hook rate shows how many people an ad stops, hold rate how many stay. Formulas, how to add them in Ads Manager, benchmarks and fixes.

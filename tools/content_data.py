@@ -2,7 +2,7 @@ from pages import page, ul, ol, link, RULES, RULES_LIST
 
 page(
     'co-prodava-ve-video-reklamach',
-    'Co prodává ve video reklamách: 10 pravidel z kampaní za 300 milionů Kč | Reklo',
+    'Co prodává ve video reklamách: 10 pravidel z dat | Reklo',
     'Co mají společného video reklamy, které přinesly nákupy a poptávky. Deset pravidel z kampaní Vista Resortu, Taskeru a e-shopu Magu za přes 300 milionů korun.',
     'Co prodává ve video reklamách',
     'Za reklamy Vista Resortu, aplikace Tasker a e-shopu Magu jsme utratili přes 300 milionů korun. Porovnávali jsme, čím se liší videa, která přinesla nákupy a poptávky, od těch, která jen spálila rozpočet. Tady je, co jsme zjistili.',
@@ -29,8 +29,8 @@ page(
 
 page(
     'kolik-stoji-reklamni-video',
-    'Kolik stojí reklamní video v roce 2026: agentura, střihač, nebo vlastní | Reklo',
-    'Kolik stojí reklamní video: agentura s natáčením, střihač na volné noze, nebo vlastní natáčení s Reklem. Srovnání cen, co za ně dostanete a kolik verzí reklamy potřebujete.',
+    'Kolik stojí reklamní video: agentura, střihač, nebo sám | Reklo',
+    'Kolik stojí reklamní video od agentury, od střihače a s Reklem. Srovnání cen, co za ně dostanete a kolik verzí reklamy opravdu potřebujete.',
     'Kolik stojí reklamní video',
     'Cena reklamního videa se pohybuje od nuly po statisíce korun. Záleží na tom, kdo ho točí, kdo stříhá a kolik verzí potřebujete. Tady je přehled, ať víte, za co platíte, a co z toho opravdu prodává.',
     f'''<h2>Tři způsoby, jak k reklamnímu videu přijít</h2>
@@ -64,9 +64,9 @@ page(
 page(
     'kolik-stoji-reklama-na-facebooku',
     'Kolik stojí reklama na Facebooku a Instagramu v roce 2026 | Reklo',
-    'Kolik stojí reklama na Facebooku a Instagramu: jak Meta účtuje, s jakým rozpočtem začít, jak spočítat cenu za zákazníka a proč nejvíc rozhoduje video.',
+    'Kolik stojí reklama na Facebooku a Instagramu: jak Meta účtuje, s jakým rozpočtem začít, jak spočítat cenu za zákazníka a co ji v našich kampaních opravdu snížilo.',
     'Kolik stojí reklama na Facebooku a Instagramu',
-    'Reklama na Facebooku nemá ceník. Kolik dáte, určujete sami. Otázka proto nezní, kolik reklama stojí, ale kolik vás bude stát jeden zákazník. A to rozhoduje hlavně video.',
+    'Reklama na Facebooku nemá ceník. Kolik dáte, určujete sami. Otázka proto nezní, kolik reklama stojí, ale kolik vás bude stát jeden zákazník a kolik si za něj můžete dovolit dát.',
     f'''<h2>Jak Meta účtuje</h2>
 <p>Platíte za zobrazení reklamy. Meta peníze strhává průběžně z karty podle toho, kolik utratíte. Rozpočet nastavujete denní nebo celkový za kampaň. V jednotlivých dnech ho Meta může mírně překročit, za týden ale v průměru ne. Reklamu můžete kdykoli pozastavit.</p>
 <p>Cena za tisíc zobrazení se mění podle oboru, sezóny a konkurence. Před Vánoci je reklama dražší, protože inzerují všichni. Pro malou firmu ale není důležitá cena za zobrazení. Důležitá je cena za výsledek.</p>
@@ -76,7 +76,9 @@ page(
 <p>Spočítejte, kolik vám vydělá jeden zákazník. Ne tržba, ale zisk. Pokud zákazník salonu přijde v průměru čtyřikrát a pokaždé na vás vydělá 400 Kč, je jeho hodnota 1 600 Kč. Reklama se vyplácí, dokud jeden nový zákazník stojí méně.</p>
 {ol(['Cena za výsledek = utracený rozpočet / počet výsledků (poptávek, rezervací, nákupů).', 'Porovnejte ji se ziskem z jednoho zákazníka.', 'Reklamy s nejnižší cenou za výsledek nechte běžet a přidejte jim rozpočet. Ostatní vypněte.'])}
 <h2>Co cenu za zákazníka nejvíc snižuje</h2>
-<p>Dvě firmy se stejným rozpočtem a nastavením mohou platit za zákazníka úplně jinou cenu. Nejvíc rozhoduje video. Meta dnes cílí sama a reklamu, která lidi zastaví a přesvědčí, ukazuje levněji a víc lidem. V kampaních za přes 300 milionů korun nám cenu za nákup nejvíc snižovala tato pravidla:</p>
+<p><b>Správný cíl kampaně.</b> Tohle byl v našich datech největší rozdíl ze všech. U jednoho e-shopu jsme ve stejných měsících porovnali kampaně nastavené na nákup s kampaněmi nastavenými na přidání do košíku. Nákup z těch druhých vyšel pětkrát dráž, i když šlo o stejné zboží. Meta najde přesně ty lidi, o které si řeknete. Proto nastavte rovnou nákup, rezervaci nebo poptávku.</p>
+<p><b>Víc různých videí.</b> Cenu nákupu Meta mezi videi v jedné kampani srovnává. Lepší video tedy nepoznáte podle levnějšího nákupu, ale podle toho, kolik peněz do něj Meta dokáže pustit, než začne zdražovat. Slabé se zastaví na pár korunách. Pouštějte tři až pět různých videí a přidávejte další.</p>
+<p><b>Video, u kterého se zastaví ti správní lidé.</b> V kampaních za přes 300 milionů korun měla videa, do kterých šlo nejvíc peněz, společných deset věcí:</p>
 {RULES}
 <!--videa-->
 <h2>Skryté náklady</h2>

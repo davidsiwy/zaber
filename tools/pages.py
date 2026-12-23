@@ -134,6 +134,14 @@ def nbsp(x):
     return re.sub(r'(?<=>)[^<>]+(?=<)', f, x)
 
 
+def curly(x):
+    """Anglické uvozovky a apostrofy v textu, ne ve značkách."""
+    def f(m):
+        t = m.group(0); t = re.sub(r'(^|[\s(\[\u2014])&quot;|(^|[\s(\[\u2014])"', lambda k: (k.group(1) or k.group(2) or '') + '\u201c', t); t = t.replace('&quot;', '\u201d').replace('"', '\u201d')
+        return re.sub(r"(?<=\w)(?:&#x27;|')(?=\w)|(?<=s)(?:&#x27;|')(?=\s)", '\u2019', t)
+    return re.sub(r'(?<=>)[^<>]+(?=<)', f, x)
+
+
 def head(lang, title, desc, url, updated, lds, og, kind='article'):
     t = L[lang]
     return f"""<!doctype html>
@@ -207,7 +215,7 @@ def form(lang, slug, cta='trial'):
             f'<p class="webn">{t["webN"]} <a href="{APP}/hodnoceni{t["q"]}">{t["score"]}</a></p>')
 
 
-def page(slug, title, desc, h1, lead, body, faq, videos=(), cta='trial', kind='navod', label=None, updated=None, lang='cs', alt=None, publish=None, short=None, rel=(), published=None):
+def page(slug, title, desc, h1, lead, body, faq, videos=(), cta='trial', kind='navod', label=None, updated=None, lang='cs', alt=None, publish=None, short=None, rel=(), published=None, js=None):
     """publish='YYYY-MM-DD': the page stays out of the site until that day (the daily GitHub job builds it then).
     short: tři až pět vět „Stručně" nad textem. rel: adresy stránek, které s touhle souvisí nejvíc."""
     if publish and publish > NOW:
@@ -246,6 +254,10 @@ def page(slug, title, desc, h1, lead, body, faq, videos=(), cta='trial', kind='n
         {"@type": "ListItem", "position": 3, "name": h1, "item": url}]}
     faq_html = ''.join(f'<details><summary>{esc(q)}</summary><p>{a if "<a " in a else esc(a)}</p></details>' for q, a in faq)
     short_html = f'<div class="short"><b>{x["short"]}</b>{ul(short)}</div>' if short else ''
+    k = re.search(r'(<div class="calc" data-calc=.*?</div>)', body, re.S)
+    if short_html and k and body.find('<h2') < 5 and k.start() < 200:   # kalkulačka je hned první věc na stránce, shrnutí až pod ní
+        body = body[:k.end()] + short_html + body[k.end():]; short_html = ''
+    if k: vids_ld = vids_ld + [{"@context": "https://schema.org", "@type": "WebApplication", "name": h1, "url": url, "inLanguage": lang, "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CZK" if lang == 'cs' else "USD"}}]
     items = toc + ([('dotazy' if lang == 'cs' else 'faq', t['faq'])] if faq else [])
     side = f'<aside class="side"><nav class="toc" aria-label="{x["toc"]}"><p>{x["toc"]}</p><ul>{"".join(f"<li><a href={chr(34)}#{i}{chr(34)}>{esc(html.unescape(n))}</a></li>" for i, n in items)}</ul></nav><div class="mini"><p>{x["mini"]}</p><a class="btn btn-s" href="{t["home"]}#start">{x["miniB"]}</a></div></aside>'
     main = f"""<main>
@@ -271,7 +283,8 @@ def page(slug, title, desc, h1, lead, body, faq, videos=(), cta='trial', kind='n
 """
     script = """<script>(function(){var d=document,q=function(s){return [].slice.call(d.querySelectorAll(s))};q('.vid video').forEach(function(v){v.addEventListener('play',function(){q('.vid video').forEach(function(o){if(o!==v)o.pause()})})});
 var l=q('.toc a');if(l.length&&'IntersectionObserver' in window){var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)l.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)})})},{rootMargin:'-15% 0px -70% 0px'});q('.txt h2[id]').forEach(function(h){o.observe(h)})}})()</script>"""
-    doc = head(lang, title, desc, url, updated, [article, faq_ld, crumbs] + vids_ld, og) + top(lang) + (nbsp(main) if lang == 'cs' else main) + '<!--foot-->\n' + script + '\n</body>\n</html>\n'
+    if js or 'data-calc' in body or 'data-copy' in body or 'class="pick"' in body: script += '\n<script src="/n.js?v=1" defer></script>'
+    doc = head(lang, title, desc, url, updated, [article, faq_ld, crumbs] + vids_ld, og) + top(lang) + (nbsp(main) if lang == 'cs' else curly(main)) + '<!--foot-->\n' + script + '\n</body>\n</html>\n'
     os.makedirs(os.path.join(ROOT, slug), exist_ok=True)
     open(os.path.join(ROOT, slug, 'index.html'), 'w', encoding='utf-8').write(doc)
     return url
@@ -292,20 +305,22 @@ def link(slug, text):
 HUB = {
     'cs': dict(groups=[('obor', 'obory', 'Podle oboru', 'Co natočit, na co reklamu pustit a kolik verzí mít, pro každý obor zvlášť.'),
                        ('navod', 'navody', 'Jak na to', 'Reklama, Reels, natáčení a střih krok za krokem.'),
+                       ('seznam', 'seznamy', 'K okamžitému použití', 'Popisky, hashtagy, nápady a kalendář. Zkopírujete a máte hotovo.'),
                        ('delka', 'formaty', 'Formáty a délky', 'Rozměry, délky a co kam patří.'),
                        ('data', 'ceny', 'Data a ceny', 'Kolik co stojí a co jsme naměřili ve vlastních kampaních.'),
                        ('porovnani', 'porovnani', 'Porovnání', 'Co se vám vyplatí, když vybíráte.'),
-                       ('slovnik', 'slovnik', 'Slovník', 'Pojmy z reklamy jednou větou a s příkladem.')],
+                       ('slovnik', 'slovnik', 'Kalkulačky a slovník', 'Pojmy z reklamy jednou větou, s výpočtem a s hodnotami na porovnání.')],
                title='Návody: reklamní videa a reklama na sociálních sítích | Reklo', h1='Návody na reklamní videa a sociální sítě',
                desc='Jak natočit a sestříhat reklamní video, které prodává, a kolik stojí reklama na Facebooku a Instagramu. Z kampaní za přes 300 milionů korun.',
                lead='Co natočit, jak to sestříhat a kolik to stojí. Všechno vychází z kampaní Vista Resortu, Taskeru a e-shopu Magu, do kterých šlo přes 300 milionů korun, a z tisíců videí, která jsme proměřili.',
                find='Hledejte v návodech, třeba kadeřnictví nebo cena', none='Nic takového tu zatím není. Zkuste kratší slovo.'),
     'en': dict(groups=[('obor', 'obory', 'By industry', 'What to film, what to promote and how many versions you need, for each business.'),
                        ('navod', 'navody', 'How to', 'Ads, Reels, filming and editing step by step.'),
+                       ('seznam', 'seznamy', 'Ready to use', 'Captions, hashtags, ideas and a calendar. Copy and you are done.'),
                        ('delka', 'formaty', 'Formats and lengths', 'Sizes, lengths and what goes where.'),
                        ('data', 'ceny', 'Data and costs', 'What things cost and what we measured in our own campaigns.'),
                        ('porovnani', 'porovnani', 'Comparisons', 'What pays off when you are choosing.'),
-                       ('slovnik', 'slovnik', 'Glossary', 'Advertising terms in one sentence, with an example.')],
+                       ('slovnik', 'slovnik', 'Calculators and glossary', 'Advertising terms in one sentence, with a calculator and benchmarks.')],
                title='Guides: video ads and social media advertising | Reklo', h1='Guides to video ads and social media',
                desc='How to film and edit a video ad that sells, and what Facebook and Instagram ads cost. Built on more than $13 million in real ad spend.',
                lead='What to film, how to edit it and what it costs. Everything comes from the campaigns of Vista Resort, Tasker and the Magu online store, which have taken more than $13 million in ad spend, and from thousands of videos we measured.',
@@ -374,7 +389,7 @@ def finish():
 c=function(x){return x.toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'')};b.hidden=false;
 i.addEventListener('input',function(){var w=c(i.value).split(/\\s+/).filter(Boolean),any=false;s.forEach(function(e){var on=0;[].forEach.call(e.querySelectorAll('li'),function(l){var t=l.t||(l.t=c(l.textContent)),y=w.every(function(k){return t.indexOf(k)>-1});l.hidden=!y;if(y)on++});e.hidden=!on;if(on)any=true});n.hidden=any})})()</script>"""
         os.makedirs(os.path.join(ROOT, t['hub']), exist_ok=True)
-        open(os.path.join(ROOT, t['hub'], 'index.html'), 'w', encoding='utf-8').write(doc + top(lang, 'hub') + (nbsp(body) if lang == 'cs' else body) + pata.html(lang, 'in', t['switch'][0], t['home'] + '#start') + '\n' + find + '\n</body>\n</html>\n')
+        open(os.path.join(ROOT, t['hub'], 'index.html'), 'w', encoding='utf-8').write(doc + top(lang, 'hub') + (nbsp(body) if lang == 'cs' else curly(body)) + pata.html(lang, 'in', t['switch'][0], t['home'] + '#start') + '\n' + find + '\n</body>\n</html>\n')
         urls.append((t['hub'] + '/', last, []))
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">\n'
     for u, d, vids in urls:

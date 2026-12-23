@@ -62,7 +62,7 @@ page('video-ads-for-salons',
 
 page('video-ads-for-ecommerce',
      'Video ads for online stores that actually sell | Reklo',
-     'How to make product video ads for an online store that sell on Facebook, Instagram and TikTok. Lessons from the Magu store, which gets over 10,000 orders a month from ads.',
+     'How to make product video ads that sell on Facebook, Instagram and TikTok. Lessons from Magu, a store with over 10,000 ad orders a month.',
      'Video ads for online stores',
      'A product on a white background stops almost nobody on Instagram today. What sells is a person holding the product, using it and saying why they love it. That is how the Magu store gets over 10,000 orders a month from ads.',
      f'''<h2>Why product photos are not enough</h2>
@@ -159,8 +159,10 @@ page('how-to-make-a-facebook-ad',
      '<b>Placements.</b> Keep Advantage+ placements. Your ad runs in the feed, Reels and Stories on Facebook and Instagram.',
      '<b>The ad.</b> Upload a 9:16 video plus a 4:5 version for the feed. Write a short text and pick a button such as Book Now or Shop Now.',
      '<b>Several versions.</b> Put three to five different videos in one ad set. After a few days you see which has the lowest cost per result.'])}
-<h2>The video matters more than the settings</h2>
-<p>Two businesses with the same budget and settings can pay several times more or less per customer. The creative makes the difference: Meta now targets by itself, and the creative is the main signal of who to show your ad to. Across more than $13 million in our own campaigns these ten rules kept coming back:</p>
+<h2>What decides the result</h2>
+<p><b>The right campaign objective.</b> This was the biggest difference in all our data. For one online store we compared, in the same months, campaigns set to purchases with campaigns set to add to cart. A purchase from the latter cost five times more, for the same products. Meta finds exactly the people you ask for, so ask for purchases, bookings or leads.</p>
+<p><b>Several different videos.</b> Within a campaign, Meta evens out the cost per purchase between videos. You do not recognize a better video by a cheaper purchase, but by how much money Meta can put behind it before the price climbs. A weak one stalls after a few dollars. Run three to five different videos and keep adding new ones.</p>
+<p><b>What is in the video.</b> Meta now targets by itself and reads from the video who to show the ad to. Across more than $13 million in our own campaigns, the strongest videos had ten things in common:</p>
 {RULES}
 <!--videa-->
 <h2>How to tell it is working</h2>
@@ -173,7 +175,7 @@ page('how-to-make-a-facebook-ad',
      videos=['vouchery', 'tasker-auto', 'magu-julie'], label='How to make a Facebook ad', alt='jak-udelat-reklamu-na-facebooku', **E)
 
 page('instagram-ads',
-     'Instagram ads for business: how to launch them and what to film | Reklo',
+     'Instagram Ads for Business: How to Launch Them | Reklo',
      'How to run Instagram ads for your business: boosting in the app or Ads Manager, Reels and Stories formats, budget and a video that sells.',
      'Instagram ads for business',
      'Instagram ads are set up in the same Ads Manager as Facebook ads. The difference is what stops people on Instagram. Here is how to launch an ad and how to film a video that sells there.',
@@ -194,8 +196,8 @@ page('instagram-ads',
      videos=['magu-nikola', 'tasker-recenze', 'vecirek'], label='Instagram ads', alt='reklama-na-instagramu', **E)
 
 page('how-to-make-reels-for-business',
-     'How to make Reels for your business: what keeps people watching | Reklo',
-     'How to film Reels for a business on your phone. We measured over two thousand short videos and 92 thousand captions of small companies. What keeps people to the end, what is a myth and what to write in the caption.',
+     'How to Make Reels for Business: What Keeps People Watching',
+     'How to film Reels for a business on your phone. Data from 2,000 videos and 92,000 captions: what keeps people watching and what is a myth.',
      'How to make Reels for your business',
      'A Reel is not a short ad. An ad has to sell, a Reel has to be watched to the end by a stranger and sent to somebody. We measured on thousands of short videos what really keeps people watching, and what is just a myth.',
      f'''<h2>How we found out</h2>
@@ -269,8 +271,8 @@ page('tiktok-ads-for-business',
      videos=['tasker-auto', 'magu-nikola'], label='TikTok ads', alt='reklama-na-tiktoku', **E)
 
 page('how-to-film-an-ad-on-your-phone',
-     'How to film a video ad on your phone: 10 rules from $13M in ad spend | Reklo',
-     'How to film a video ad that sells on your phone. Rules from data on more than $13 million in ad spend: the opening, a person talking, the offer, light, length and a script.',
+     'How to Film a Video Ad on Your Phone: 10 Rules | Reklo',
+     'How to film a video ad that sells on your phone. Rules from more than $13 million in ad spend: the opening, the offer, light, length and a script.',
      'How to film a video ad on your phone',
      'You do not need a film crew for an ad that sells. You need a phone, ten minutes and to know what to film. We learned these rules from the campaigns of Vista Resort, Tasker and Magu, more than $13 million of ad spend.',
      f'''<h2>Why phone ads outsell expensive production</h2>
@@ -288,7 +290,7 @@ page('how-to-film-an-ad-on-your-phone',
      videos=['tasker-auto', 'vouchery', 'magu-julie'], label='How to film an ad on your phone', alt='jak-natocit-reklamu-na-mobil', **E)
 
 page('how-long-should-a-video-ad-be',
-     'How long should a video ad be on Instagram, Facebook and TikTok? | Reklo',
+     'How Long Should a Video Ad Be? Lengths That Sold | Reklo',
      'The ideal length of a video ad and a post on Instagram, Facebook and TikTok, from data on more than $13 million in ad spend. When to state the offer and how to open.',
      'How long should a video ad be?',
      'Shorter is not automatically better. A video ad has to be long enough to show the problem, the offer and the proof, and short enough that people finish it. Clear numbers settled in our campaigns.',
@@ -313,7 +315,7 @@ page('how-long-should-a-video-ad-be',
 
 page('free-ad-score',
      'Free ad and Reel score: a score and 3 fixes in minutes | Reklo',
-     'Upload an ad or a Reel you already have and get a free score with three specific fixes. Ads are measured by data from more than $13 million in ad spend, Reels by what people send on.',
+     'Upload an ad or a Reel and get a free score with three specific fixes. Ads are measured by $13 million of ad spend, Reels by what people share.',
      'Score your ad or Reel for free',
      'Got an ad that is not working or a Reel nobody sees and do not know why? Upload it and within minutes you see a score and three specific fixes, ranked by how much they will help.',
      f'''<h2>What you get</h2>
@@ -335,7 +337,7 @@ page('free-ad-score',
 
 page('what-sells-in-video-ads',
      'What sells in video ads: 10 rules from $13M in ad spend | Reklo',
-     'What the video ads that brought purchases and leads have in common. Ten rules from the campaigns of Vista Resort, Tasker and the Magu online store, more than $13 million of ad spend.',
+     'What the video ads that brought purchases and leads have in common. Ten rules from campaigns with more than $13 million of ad spend.',
      'What sells in video ads',
      'Our group has spent more than $13 million on ads for Vista Resort, the Tasker app and the Magu online store. We compared the videos that brought purchases and leads with the ones that just burned budget. Here is what we found.',
      f'''<h2>Where the data comes from</h2>
@@ -356,7 +358,7 @@ page('what-sells-in-video-ads',
      videos=['vouchery', 'tasker-recenze', 'magu-julie'], kind='data', label='What sells in video ads', alt='co-prodava-ve-video-reklamach', **E)
 
 page('how-much-does-a-video-ad-cost',
-     'How much does a video ad cost in 2026? Agency vs freelancer vs DIY | Reklo',
+     'How Much Does a Video Ad Cost? Agency, Freelancer, DIY | Reklo',
      'What a video ad costs: an agency with a shoot, a freelance editor, or filming it yourself with Reklo. Prices compared, what you get and how many versions you need.',
      'How much does a video ad cost?',
      'A video ad can cost anything from nothing to tens of thousands of dollars. It depends on who films it, who edits it and how many versions you need. Here is what you pay for, and what actually sells.',
@@ -384,9 +386,9 @@ page('how-much-does-a-video-ad-cost',
 
 page('how-much-do-facebook-ads-cost',
      'How much do Facebook and Instagram ads cost in 2026? | Reklo',
-     'How much Facebook and Instagram ads cost: how Meta charges, what budget to start with, how to work out your cost per customer and why the video decides most.',
+     'How much Facebook and Instagram ads cost: how Meta charges, what budget to start with and what really lowered our cost per customer.',
      'How much do Facebook and Instagram ads cost?',
-     'Facebook ads have no price list. You decide what to spend. So the real question is not what an ad costs, but what one customer costs you. And that is decided mostly by the video.',
+     'Facebook ads have no price list. You decide what to spend. So the real question is not what an ad costs, but what one customer costs you and how much you can afford to pay for one.',
      f'''<h2>How Meta charges</h2>
 <p>You pay for impressions and Meta charges your card as you spend. You set a daily or lifetime budget. On individual days Meta may spend a little more than the daily budget, but not over the week on average. You can pause any time.</p>
 <p>The cost per thousand impressions changes with industry, season and competition. Before Christmas ads are more expensive because everyone advertises. For a small business the number that matters is the cost per result.</p>
@@ -396,7 +398,9 @@ page('how-much-do-facebook-ads-cost',
 <p>Work out what one customer earns you. Not revenue, profit. If a salon client comes four times on average and you make $20 each visit, they are worth $80. Ads pay off as long as a new customer costs less.</p>
 {ol(['Cost per result = budget spent / number of results.', 'Compare it with the profit from one customer.', 'Give more budget to the ads with the lowest cost per result and switch off the rest.'])}
 <h2>What lowers cost per customer most</h2>
-<p>The video. Meta targets by itself and shows ads that stop and convince people more cheaply and to more people. These rules lowered our cost per purchase across more than $13 million in spend:</p>
+<p><b>The right campaign objective.</b> This was the biggest difference in all our data. For one online store we compared, in the same months, campaigns set to purchases with campaigns set to add to cart. A purchase from the latter cost five times more, for the same products. Meta finds exactly the people you ask for, so ask for purchases, bookings or leads.</p>
+<p><b>Several different videos.</b> Within a campaign, Meta evens out the cost per purchase between videos. You do not recognize a better video by a cheaper purchase, but by how much money Meta can put behind it before the price climbs. A weak one stalls after a few dollars. Run three to five different videos and keep adding new ones.</p>
+<p><b>A video that stops the right people.</b> Across more than $13 million in spend, the videos that took the most budget had ten things in common:</p>
 {RULES}
 <!--videa-->
 <p>How to set it up step by step: {link('how-to-make-a-facebook-ad', 'how to make a Facebook ad')}.</p>''',

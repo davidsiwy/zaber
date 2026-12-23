@@ -44,6 +44,9 @@ s = re.sub(r'\x00(\d+)\x00', lambda m: blocks[int(m.group(1))], s)
 
 # Head, links, assets
 s = s.replace('<html lang="cs">', '<html lang="en">')
+for a, b in (('Napište adresu webu a Reklo z ní udělá reklamy, Reels, karusely i popisky na celý měsíc. První video a karusel zdarma, bez karty. Od 1 990 Kč měsíčně.', 'Enter your website and Reklo turns it into ads, Reels, carousels and captions for a whole month. First video and carousel free, no card. From $89 a month.'),
+             ('Reklamy, které prodávají. A posty na celý měsíc. | Reklo', 'Ads that sell. And posts for the whole month. | Reklo')):
+    assert s.count(f'content="{a}"'), a[:40]; s = s.replace(f'content="{a}"', f'content="{b}"')
 must('<link rel="canonical" href="https://reklo.cz/">', '<link rel="canonical" href="https://reklo.cz/en/">\n<link rel="alternate" hreflang="cs" href="https://reklo.cz/">\n<link rel="alternate" hreflang="en" href="https://reklo.cz/en/">\n<link rel="alternate" hreflang="x-default" href="https://reklo.cz/en/">')
 s = s.replace('content="cs_CZ"', 'content="en_US"').replace('content="https://reklo.cz/"', 'content="https://reklo.cz/en/"')
 s = re.sub(r'(href|src|data-src|data-lz|data-day-src|data-poster|poster)="(media|fonts)/', r'\1="/\2/', s)

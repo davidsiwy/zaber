@@ -7,7 +7,7 @@ page(
     'Jak udělat reklamu na Facebooku krok za krokem (2026) | Reklo',
     'Návod, jak udělat reklamu na Facebooku: založení účtu, Správce reklam, cíl kampaně, rozpočet, publikum a video, které prodává. Bez agentury, z pohledu malé firmy.',
     'Jak udělat reklamu na Facebooku',
-    'Reklamu na Facebooku si dnes malá firma zvládne nastavit sama za odpoledne. Nastavení je ale ta jednodušší polovina. O tom, jestli reklama prodá, rozhoduje hlavně video. Tady je obojí, krok za krokem.',
+    'Reklamu na Facebooku si dnes malá firma zvládne nastavit sama za odpoledne. O výsledku přitom rozhodnou dvě věci: správný cíl kampaně a videa, která do ní dáte. Tady je obojí, krok za krokem.',
     f'''<h2>Co budete potřebovat</h2>
 {ul(['<b>Facebookovou stránku firmy</b>. Reklama běží jménem stránky, ne vašeho osobního profilu.', '<b>Firemní portfolio v Meta Business Suite</b> (dříve Business Manager). Tam spravujete stránky, reklamní účty a přístupy kolegů.', '<b>Reklamní účet a platební kartu</b>. Meta strhává peníze průběžně podle útraty.', '<b>Meta Pixel nebo Conversions API na webu</b>, pokud chcete měřit nákupy a poptávky. Bez měření nevíte, která reklama prodává.', '<b>Tři až pět videí</b>. Ne jedno. Proč, vysvětlujeme níže.'])}
 <h2>Propagovat příspěvek, nebo Správce reklam</h2>
@@ -19,8 +19,10 @@ page(
      '<b>Umístění.</b> Nechte automatická umístění (Advantage+). Reklama poběží ve feedu, v Reels i ve Stories na Facebooku a Instagramu.',
      '<b>Reklama.</b> Nahrajte video ve formátu 9:16 a k tomu verzi 4:5 do feedu. Napište krátký text a vyberte tlačítko, třeba Rezervovat nebo Nakoupit.',
      '<b>Víc verzí.</b> Do jedné sady dejte tři až pět různých videí. Po několika dnech uvidíte, které mají nejnižší cenu za výsledek.'])}
-<h2>Video rozhoduje víc než nastavení</h2>
-<p>Dvě firmy se stejným rozpočtem a stejným nastavením mohou mít cenu za zákazníka klidně několikanásobně jinou. Rozdíl dělá kreativa. Meta dnes cílí sama a kreativa je to hlavní, čím jí řeknete, komu reklamu ukázat. V kampaních Vista Resortu, Taskeru a Magu za přes 300 milionů korun se opakovalo deset pravidel:</p>
+<h2>Co rozhodne o výsledku</h2>
+<p><b>Správný cíl kampaně.</b> Tohle byl v našich datech největší rozdíl ze všech. U jednoho e-shopu jsme ve stejných měsících porovnali kampaně nastavené na nákup s kampaněmi nastavenými na přidání do košíku. Nákup z těch druhých vyšel pětkrát dráž, i když šlo o stejné zboží. Meta najde přesně ty lidi, o které si řeknete. Proto nastavte rovnou nákup, rezervaci nebo poptávku.</p>
+<p><b>Víc různých videí.</b> Cenu nákupu Meta mezi videi v jedné kampani srovnává. Lepší video tedy nepoznáte podle levnějšího nákupu, ale podle toho, kolik peněz do něj Meta dokáže pustit, než začne zdražovat. Slabé se zastaví na pár korunách. Pouštějte tři až pět různých videí a přidávejte další.</p>
+<p><b>Co je ve videu.</b> Meta dnes cílí sama a podle videa pozná, komu reklamu ukázat. V kampaních Vista Resortu, Taskeru a Magu za přes 300 milionů korun se u nejsilnějších videí opakovalo deset věcí:</p>
 {RULES}
 <!--videa-->
 <h2>Jak poznat, že reklama funguje</h2>
@@ -64,8 +66,8 @@ page(
 
 page(
     'jak-natocit-reels',
-    'Jak natočit Reels pro firmu: co lidi udrží, změřeno na tisících videí | Reklo',
-    'Jak natočit Reels pro firmu telefonem. Změřili jsme přes dva tisíce krátkých videí a 92 tisíc popisků malých firem. Co lidi udrží do konce, co je pověra a co psát do popisku.',
+    'Jak natočit Reels pro firmu: co lidi udrží, změřeno | Reklo',
+    'Jak natočit Reels pro firmu telefonem. Z dat dvou tisíc videí a 92 tisíc popisků malých firem: co lidi udrží, co je pověra a co psát do popisku.',
     'Jak natočit Reels pro firmu',
     'Reels není krátká reklama. Reklama má prodat, Reels má cizí člověk dokoukat a někomu poslat. Změřili jsme na tisících krátkých videí, co lidi opravdu udrží, a co je jen pověra.',
     f'''<h2>Jak jsme to zjišťovali</h2>
@@ -182,8 +184,8 @@ page(
 
 page(
     'jak-natocit-reklamu-na-mobil',
-    'Jak natočit reklamu na mobil: 10 pravidel z kampaní za 300 milionů | Reklo',
-    'Návod, jak natočit reklamní video na telefon, které prodává. Pravidla z dat kampaní za přes 300 milionů korun: začátek, mluvící člověk, nabídka, světlo, délka a scénář.',
+    'Jak natočit reklamu na mobil: 10 pravidel a scénář | Reklo',
+    'Jak natočit na telefon reklamní video, které prodává. Pravidla z kampaní za 300 milionů korun: začátek, mluvící člověk, nabídka, světlo a scénář.',
     'Jak natočit reklamu na mobil',
     'Na reklamu, která prodává, nepotřebujete štáb. Potřebujete telefon, deset minut a vědět, co natočit. Tahle pravidla jsme vyčetli z kampaní Vista Resortu, Taskeru a Magu, do kterých šlo přes 300 milionů korun.',
     f'''<h2>Proč reklama z telefonu prodává víc než drahá produkce</h2>
@@ -206,7 +208,7 @@ page(
 
 page(
     'jak-dlouhe-ma-byt-reklamni-video',
-    'Jak dlouhé má být reklamní video na Instagram, Facebook a TikTok | Reklo',
+    'Jak dlouhé má být reklamní video: délky, které prodávaly | Reklo',
     'Ideální délka reklamního videa a postu na Instagram, Facebook a TikTok podle dat z kampaní za přes 300 milionů korun. Kdy říct nabídku, jak začít a jak skončit.',
     'Jak dlouhé má být reklamní video',
     'Krátké video není automaticky lepší. Musí být dost dlouhé, aby stihlo říct problém, nabídku a ukázat ji, a dost krátké, aby ho lidé dokoukali. V našich kampaních se ustálila jasná čísla.',
@@ -236,8 +238,8 @@ page(
 
 page(
     'hodnoceni-reklamy-zdarma',
-    'Hodnocení reklamy a Reels zdarma: skóre a 3 opravy do pár minut | Reklo',
-    'Nahrajte reklamu nebo Reels, který už máte, a zdarma dostanete skóre a tři konkrétní opravy. Reklamu měříme podle dat z kampaní za přes 300 milionů korun, Reels podle toho, co si lidé posílají.',
+    'Hodnocení reklamy a Reels zdarma: skóre a 3 opravy | Reklo',
+    'Nahrajte reklamu nebo Reels a zdarma dostanete skóre a tři konkrétní opravy. Reklamu měříme podle kampaní za 300 milionů korun, Reels podle sdílení.',
     'Ohodnoťte svou reklamu nebo Reels zdarma',
     'Máte reklamu, která nejede, nebo Reels, který nikdo nevidí, a nevíte proč? Nahrajte ho a do pár minut uvidíte skóre a tři konkrétní opravy seřazené podle toho, jak moc pomůžou.',
     f'''<h2>Co dostanete</h2>
@@ -261,7 +263,7 @@ page(
 
 page(
     'cim-delat-reklamni-videa',
-    'Agentura, střihač, CapCut, nebo AI: čím dělat reklamní videa (2026) | Reklo',
+    'Agentura, střihač, CapCut, nebo AI: čím dělat videa | Reklo',
     'Srovnání pěti cest k reklamnímu videu podle ceny, rychlosti a práce, která zůstane na vás. I s tím, kdy se vyplatí agentura a kdy Reklo není dobrá volba.',
     'Čím dělat reklamní videa: agentura, střihač, CapCut, nebo AI',
     'Cest k reklamnímu videu je dnes pět a každá se hodí někomu jinému. Srovnali jsme je podle ceny, rychlosti a toho, kolik práce zůstane na vás. A napsali jsme i to, kdy Reklo není dobrá volba.',

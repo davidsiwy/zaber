@@ -1,0 +1,107 @@
+"""Kusy stránek s daty: teplotní mapa, sloupce, příklady, kalkulačky a texty ke zkopírování. Čísla jsou v tools/data/*.json."""
+import html, json, math, os, re
+
+DATA = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data')
+_c = {}
+
+
+def data(name):
+    if name not in _c: _c[name] = json.load(open(os.path.join(DATA, name + '.json'), encoding='utf-8'))
+    return _c[name]
+
+
+def esc(s):
+    return html.escape(str(s), quote=True)
+
+
+def num(x, lang, d=0):
+    """1234.5 -> „1 234,5" nebo „1,234.5"."""
+    s = f'{x:,.{d}f}'
+    return s.replace(',', '\u00a0').replace('.', ',') if lang == 'cs' else s
+
+
+def pct(x, lang, d=0, plus=True):
+    s = num(abs(x), lang, d)
+    sign = '−' if x < 0 and float(f'{abs(x):.{d}f}') else ('+' if plus and float(f'{abs(x):.{d}f}') else '')
+    return f'{sign}{s}\u00a0%' if lang == 'cs' else f'{sign}{s}%'
+
+
+def big(x, lang):
+    """Zhlédnutí jedním slovem: 88 mil., 1,7 mil., 383 tis."""
+    if x >= 1e6:
+        v = x / 1e6; t = num(v, lang, 0 if v >= 10 else 1)
+        return f'{t}\u00a0mil.' if lang == 'cs' else f'{t}M'
+    return f'{num(x / 1e3, lang)}\u00a0tis.' if lang == 'cs' else f'{num(x / 1e3, lang)}K'
+
+
+DNY = {'cs': ['Pondělí', 'Úterý', 'Středa', 'Čtvrtek', 'Pátek', 'Sobota', 'Neděle'], 'en': ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']}
+
+
+def heat(lang):
+    """Den a hodina: o kolik procent se liší zhlédnutí od obvyklého příspěvku téhož profilu."""
+    h = data('casy')['heat']; dny = DNY[lang]
+    def cell(d, t, v):
+        a = min(1, abs(v) / 14)
+        col = f'rgba(19,122,96,{.08 + .82 * a:.2f})' if v >= 0 else f'rgba(214,120,72,{.06 + .62 * a:.2f})'
+        time = f'{t}:00' if lang == 'cs' else f'{(t % 12) or 12} {"AM" if t < 12 else "PM"}'
+        return f'<td style="background:{col}" title="{dny[d]} {time}: {pct(v, lang)}"><span>{pct(v, lang)}</span></td>'
+    hd = ''.join(f'<th scope="col">{t if t % 3 == 0 else ""}</th>' for t in range(24))
+    rows = ''.join(f'<tr><th scope="row"><b>{dny[d]}</b><i>{dny[d][:2]}</i></th>{"".join(cell(d, t, h[d][t]) for t in range(24))}</tr>' for d in range(7))
+    cap = 'Zhlédnutí podle dne a hodiny zveřejnění proti obvyklému příspěvku téhož profilu' if lang == 'cs' else 'Views by day and hour of posting compared with the usual post of the same profile'
+    leg = ('méně', 'víc než obvykle') if lang == 'cs' else ('fewer', 'more than usual')
+    return f'<div class="heat"><table><caption>{cap}</caption><thead><tr><td></td>{hd}</tr></thead><tbody>{rows}</tbody></table><p class="leg"><span>{leg[0]}</span><i></i><span>{leg[1]}</span></p></div>'
+
+
+def bars2(rows, lang, note=None, d=0):
+    """Sloupce doleva a doprava od nuly. rows: (popisek, procenta, malý text)."""
+    m = max(abs(r[1]) for r in rows) or 1
+    out = ''
+    for r in rows:
+        w = abs(r[1]) / m * 100; k = 'nu' if abs(r[1]) < .5 and d == 0 else 'up' if r[1] >= 0 else 'dn'
+        out += f'<li class="{k}"><span>{r[0]}{f"<small>{r[2]}</small>" if len(r) > 2 and r[2] else ""}</span><i><u style="width:{w:.0f}%"></u></i><b>{pct(r[1], lang, d)}</b></li>'
+    return f'<ul class="b2">{out}</ul>' + (f'<p class="src">{note}</p>' if note else '')
+
+
+def tiles(rows):
+    return '<div class="big">' + ''.join(f'<div><b>{a}</b><span>{b}</span></div>' for a, b in rows) + '</div>'
+
+
+def quote(s, lang, n=13):
+    """Začátek popisku, nejvýš pár slov, bez hashtagů."""
+    s = re.sub(r'[#@]\S+', '', html.unescape(s)); s = re.sub(r'\s+', ' ', s).strip(' .·•-_|')
+    w = s.split(' '); s = ' '.join(w[:n]) + ('…' if len(w) > n else '')
+    return f'„{esc(s)}“' if lang == 'cs' else f'“{esc(s)}”'
+
+
+def examples(obor, idx, lang, text=None):
+    """Skutečné příspěvky, které se rozjely: násobek obvyklého, profil, začátek popisku a odkaz."""
+    t = data('trhaky')[obor]; out = ''
+    for i in idx:
+        pn, city, p, r, dur, d, url = t[i]
+        q = quote(d, lang)
+        m = f'{num(r, lang)}×'
+        views = f'{big(p, lang)} {"zhlédnutí" if lang == "cs" else "views"}'
+        out += f'<li><a href="{esc(url)}" target="_blank" rel="noopener nofollow"><b>{m}</b><span><strong>{esc(pn)}</strong>{q if len(q) > 6 else ""}<small>{views}, {dur}\u00a0s</small></span></a></li>'
+    return f'<ul class="exs" lang="en">{out}</ul>'
+
+
+def script(title, steps, lang):
+    """Scénář: časy a co se děje."""
+    return f'<div class="scr"><b>{title}</b><ol>{"".join(f"<li data-t={chr(34)}{esc(t)}{chr(34)}>{x}</li>" for t, x in steps)}</ol></div>'
+
+
+def copylist(items, lang):
+    b = 'Kopírovat' if lang == 'cs' else 'Copy'
+    return '<ul class="cp">' + ''.join(f'<li><span>{esc(x)}</span><button type="button" data-copy>{b}</button></li>' for x in items) + '</ul>'
+
+
+def calc(kind, lang, **kw):
+    """Kalkulačka. Pole a výpočet jsou v /n.js, tady je jen místo a výchozí hodnoty."""
+    extra = f" data-x='{json.dumps(kw, ensure_ascii=False)}'" if kw else ''
+    no = 'Kalkulačka potřebuje zapnutý JavaScript.' if lang == 'cs' else 'The calculator needs JavaScript.'
+    return f'<div class="calc" data-calc="{kind}"{extra}><noscript>{no}</noscript></div>'
+
+
+def bench(lang):
+    """Zapojení podle oboru pro kalkulačku i tabulku: 25., 50., 75. a 90. percentil v procentech ze zhlédnutí."""
+    return {g: [round(b['zapoj25'], 1), round(b['zapoj'], 1), round(b['zapoj75'], 1), round(b['zapoj90'], 1), b['postu'], b['firem']] for g, b in data('obory').items()}
