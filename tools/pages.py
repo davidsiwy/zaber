@@ -301,7 +301,7 @@ def page(slug, title, desc, h1, lead, body, faq, videos=(), cta='trial', kind='n
 """
     script = """<script>(function(){var d=document,q=function(s){return [].slice.call(d.querySelectorAll(s))};q('.vid video').forEach(function(v){v.addEventListener('play',function(){q('.vid video').forEach(function(o){if(o!==v)o.pause()})})});
 var l=q('.toc a');if(l.length&&'IntersectionObserver' in window){var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)l.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)})})},{rootMargin:'-15% 0px -70% 0px'});q('.txt h2[id]').forEach(function(h){o.observe(h)})}})()</script>"""
-    if js or 'data-calc' in body or 'data-copy' in body or 'class="pick"' in body: script += '\n<script src="/n.js?v=1" defer></script>'
+    if js or 'data-calc' in body or 'data-copy' in body or 'class="pick"' in body: script += '\n<script src="/n.js?v=2" defer></script>'
     doc = head(lang, title, desc, url, updated, [article, faq_ld, crumbs] + vids_ld, og) + top(lang) + (nbsp(main) if lang == 'cs' else curly(main)) + '<!--foot-->\n' + script + '\n</body>\n</html>\n'
     os.makedirs(os.path.join(ROOT, slug), exist_ok=True)
     open(os.path.join(ROOT, slug, 'index.html'), 'w', encoding='utf-8').write(doc)

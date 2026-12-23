@@ -26,6 +26,17 @@
 - [Jak dlouhé má být reklamní video](https://reklo.cz/jak-dlouhe-ma-byt-reklamni-video/): Ideální délka reklamního videa a postu na Instagram, Facebook a TikTok podle dat z kampaní za přes 300 milionů korun. Kdy říct nabídku, jak začít a jak skončit.
 - [Ohodnoťte svou reklamu nebo Reels zdarma](https://reklo.cz/hodnoceni-reklamy-zdarma/): Nahrajte reklamu nebo Reels a zdarma dostanete skóre a tři konkrétní opravy. Reklamu měříme podle kampaní za 300 milionů korun, Reels podle sdílení.
 - [Čím dělat reklamní videa: agentura, střihač, CapCut, nebo AI](https://reklo.cz/cim-delat-reklamni-videa/): Srovnání pěti cest k reklamnímu videu podle ceny, rychlosti a práce, která zůstane na vás. I s tím, kdy se vyplatí agentura a kdy Reklo není dobrá volba.
+- [Facebook pixel: co to je a jak ho nasadit](https://reklo.cz/facebook-pixel/): Facebook pixel je kousek kódu na webu, který řekne reklamě, kdo nakoupil. Jak ho získat, vložit do Shoptetu, WordPressu nebo Webflow a jak ověřit, že měří.
+- [Algoritmus Instagramu: jak funguje a co s ním může malá firma dělat](https://reklo.cz/algoritmus-instagramu/): Jak funguje algoritmus Instagramu: tři signály, které podle šéfa Instagramu váží nejvíc, čím se liší Reels od Stories a co ukázalo 4,5 milionu příspěvků.
+- [Karusel na Instagramu: jak udělat takový, který lidé prolistují](https://reklo.cz/karusel-na-instagramu/): Karusel je příspěvek s více obrázky, kterými se listuje. Kolik jich dát, jaký rozměr, jak postavit úvodní obrázek a pět hotových osnov pro firmy.
+- [Jak napsat text k reklamě na Facebooku](https://reklo.cz/jak-napsat-text-k-reklame-na-facebooku/): Jak napsat text k reklamě na Facebooku a Instagramu: první řádek, délka, výzva a osm příkladů pro různé firmy, které si přepíšete na svoje.
+- [Jak začít reklamní video](https://reklo.cz/jak-zacit-reklamni-video/): Jak začít reklamní video nebo Reels, aby ho lidé nepřejeli: 20 prvních vět ke zkopírování, co má být vidět v první vteřině a co podle dat odrazuje.
+- [Titulky do videa: jak je přidat a jak mají vypadat](https://reklo.cz/titulky-do-videa/): Jak přidat titulky do videa v CapCutu, na Instagramu a na TikToku, jak mají být velké, kam je umístit, aby je nezakryla tlačítka, a pět nejčastějších chyb.
+- [Jak natočit video recenzi zákazníka](https://reklo.cz/jak-natocit-recenzi-zakaznika/): Jak natočit video recenzi spokojeného zákazníka telefonem: osm otázek, na které se dobře odpovídá, jak ho posadit, vzor souhlasu a sestřih do reklamy.
+- [Online marketing pro malé firmy](https://reklo.cz/reklama-pro-male-firmy/): Online marketing pro malou firmu bez agentury: co udělat první, druhý a třetí měsíc, jak rozdělit 5, 15 a 30 tisíc korun a na co se vykašlat.
+- [Jak poznat, že reklama funguje](https://reklo.cz/jak-poznat-ze-reklama-funguje/): Čtyři čísla ve Správci reklam, podle kterých poznáte, že reklama funguje, co znamenají jejich kombinace a kdy reklamu vypnout, nechat nebo přidat.
+- [A/B testování reklam: kalkulačka a postup](https://reklo.cz/ab-testovani-reklam/): Kalkulačka A/B testu ukáže, jestli je rozdíl mezi dvěma reklamami skutečný, nebo náhoda. Co testovat jako první, kolik verzí a jak dlouho.
+- [Proč reklama na Facebooku nefunguje](https://reklo.cz/proc-reklama-na-facebooku-nefunguje/): Osm nejčastějších důvodů, proč reklama na Facebooku nebo Instagramu neprodává, jak každý z nich poznáte ve Správci reklam a co s ním udělat.
 
 ## K okamžitému použití
 
@@ -49,6 +60,10 @@
 - [Kdy přidávat příspěvky na Instagram a TikTok](https://reklo.cz/kdy-pridavat-prispevky-na-instagram-a-tiktok/): Změřili jsme 1,2 milionu příspěvků. Hodina zveřejnění mění zhlédnutí nejvýš o čtyři procenta, den o devět. Kdy přidávat a kdy na čase opravdu záleží.
 - [Co opravdu zvyšuje dosah příspěvků](https://reklo.cz/co-zvysuje-dosah-na-instagramu-a-tiktoku/): Změřili jsme 4,5 milionu příspěvků ze 172 tisíc profilů. Odpověď na komentář přidá 16 % zhlédnutí, soutěž jich čtvrtinu ubere. Co na dosah vliv nemá.
 
+## Porovnání
+
+- [Reels, nebo TikTok?](https://reklo.cz/reels-nebo-tiktok/): Instagram Reels, nebo TikTok? Srovnání pro malou firmu: kdo tam je, jak se video šíří, co stojí reklama a jestli jde použít stejné video na obojím.
+
 ## Kalkulačky a slovník
 
 - [ROAS: co to je a jak ho spočítat](https://reklo.cz/roas/): ROAS říká, kolik korun tržeb přinese koruna v reklamě. Vzorec, kalkulačka i s marží, jaký ROAS je dobrý a kdy vás číslo ošálí.
@@ -59,6 +74,16 @@
 - [Konverzní poměr](https://reklo.cz/konverzni-pomer/): Konverzní poměr říká, kolik návštěvníků webu nakoupí. Vzorec, kalkulačka, obvyklé hodnoty e-shopů v roce 2026 a šest věcí, které ho zvednou.
 - [Engagement rate: kalkulačka a běžné hodnoty](https://reklo.cz/engagement-rate/): Spočítejte si engagement rate a porovnejte ho se svým oborem. Kalkulačka s hodnotami ze 106 tisíc příspěvků místních firem ve 29 oborech.
 - [Hook rate a hold rate](https://reklo.cz/hook-rate/): Hook rate říká, kolik lidí reklama zastaví, hold rate, kolik jich vydrží. Vzorce, kde čísla najít ve Správci reklam a jak zlepšit začátek videa.
+- [UGC: co to je a jak ho použít v reklamě](https://reklo.cz/ugc/): UGC je obsah, který o firmě natočí zákazník nebo najatý tvůrce, ne firma sama. Kolik UGC video stojí v Česku, jak napsat zadání a na co si dát pozor.
+- [KPI: co to je a která čísla má sledovat malá firma](https://reklo.cz/kpi/): KPI jsou čísla, podle kterých poznáte, že se blížíte k cíli. Co zkratka znamená, sedm KPI pro reklamu a sociální sítě i s dobrou hodnotou a příklady.
+- [Lead: co to je a kolik za něj můžete zaplatit](https://reklo.cz/lead/): Lead je člověk, který vám nechal kontakt nebo poslal poptávku. Kolik stojí, jak spočítat, kolik za něj smíte dát, a proč levný lead často vyjde draho.
+- [Call to action: příklady výzvy k akci](https://reklo.cz/call-to-action/): Call to action je věta, která říká, co má člověk udělat dál. 19 příkladů ke zkopírování, kdy výzva pomáhá a kdy podle dat ubírá zhlédnutí.
+- [Remarketing: co to je a kdy se vyplatí](https://reklo.cz/remarketing/): Remarketing ukazuje reklamu lidem, kteří už byli na vašem webu nebo profilu. Kdy se vyplatí, jak ho nastavit na Facebooku a proč na něm nestavět všechno.
+- [Dosah a zobrazení: jaký je mezi nimi rozdíl](https://reklo.cz/dosah-a-zobrazeni/): Dosah počítá lidi, zobrazení a zhlédnutí počítají, kolikrát se obsah ukázal. Co se na Instagramu změnilo v roce 2025, co je frekvence a kdy ji hlídat.
+- [Copywriting: co to je a jak psát, aby to lidé četli](https://reklo.cz/copywriting/): Copywriting je psaní textů, po kterých se člověk rozhodne nakoupit, zavolat nebo přijít. Příklady před a po, pět pravidel a kdy se vyplatí najmout copywritera.
+- [Storytelling: co to je a jak ho použít](https://reklo.cz/storytelling/): Storytelling je vyprávění příběhu místo výčtu výhod. Jednoduchá stavba, čtyři hotové příklady pro malé firmy a jak příběh dostat do dvacetivteřinového videa.
+- [PPC reklama: co to je a kde začít](https://reklo.cz/ppc-reklama/): PPC je reklama, za kterou platíte až po kliknutí. Rozdíl mezi Googlem, Sklikem a Metou, kolik stojí klik a jak si vybrat první kampaň pro malou firmu.
+- [Influencer: kdo to je a kdy se vyplatí malé firmě](https://reklo.cz/influencer/): Kdo je influencer, kolik stojí spolupráce s mikroinfluencerem, jak poznat koupené sledující a zpráva, kterou mu můžete poslat. Pro malé firmy.
 
 ## By industry (English)
 
@@ -78,6 +103,16 @@
 - [How to film a video ad on your phone](https://reklo.cz/en/how-to-film-an-ad-on-your-phone/): How to film a video ad that sells on your phone. Rules from more than $13 million in ad spend: the opening, the offer, light, length and a script.
 - [How long should a video ad be?](https://reklo.cz/en/how-long-should-a-video-ad-be/): The ideal length of a video ad and a post on Instagram, Facebook and TikTok, from data on more than $13 million in ad spend. When to state the offer and how to open.
 - [Score your ad or Reel for free](https://reklo.cz/en/free-ad-score/): Upload an ad or a Reel and get a free score with three specific fixes. Ads are measured by $13 million of ad spend, Reels by what people share.
+- [Meta pixel: what it is and how to set it up](https://reklo.cz/en/meta-pixel/): The Meta pixel tells your ads who actually bought. How to get your pixel ID, add it to Shopify, WordPress or Webflow, choose events and check that it works.
+- [How the Instagram algorithm works](https://reklo.cz/en/instagram-algorithm/): How the Instagram algorithm works: the three signals its head says matter most, how Reels differ from Stories, and what 4.5 million posts showed about reach.
+- [What is a carousel on Instagram?](https://reklo.cz/en/instagram-carousel/): A carousel is an Instagram post with several slides you swipe through. How many slides to use, the right size, the first slide and five outlines for business.
+- [Ad copy examples for Facebook and Instagram](https://reklo.cz/en/ad-copy-examples/): Facebook and Instagram ad copy examples for eight kinds of small business, plus how to write the first line, how long to make it and what Meta rejects.
+- [Hook examples for videos and ads](https://reklo.cz/en/video-ad-hooks/): 20 hook examples for video ads and Reels that you can rewrite for your business, what to show in the first second and what makes people scroll past.
+- [How to add captions to a video](https://reklo.cz/en/how-to-add-captions-to-video/): How to add captions to a video on Instagram, TikTok and in CapCut, how big they should be, where to place them so buttons do not cover them and what to avoid.
+- [How to film a customer testimonial video](https://reklo.cz/en/how-to-film-a-customer-testimonial/): How to film a customer testimonial video on your phone: eight questions people answer well, how to set it up, a consent template and a 20-second edit plan.
+- [Social media marketing for small business](https://reklo.cz/en/social-media-marketing-for-small-business/): A three-month plan for social media marketing in a small business: what to do first, how to split $300, $1,000 or $2,000 a month and what to skip.
+- [How to tell if your Facebook ads are working](https://reklo.cz/en/how-to-tell-if-your-facebook-ad-is-working/): Four numbers in Ads Manager that show whether your Facebook ads work, what their combinations mean and when to stop an ad, keep it or spend more.
+- [Why your Facebook ads are not working](https://reklo.cz/en/why-facebook-ads-are-not-working/): Eight common reasons why Facebook and Instagram ads do not sell, how to recognize each one in Ads Manager and what to do about it, ordered by what they cost.
 
 ## Ready to use (English)
 
@@ -100,6 +135,10 @@
 - [The best time to post on TikTok and Instagram](https://reklo.cz/en/best-time-to-post-on-tiktok-and-instagram/): We measured 1.2 million posts. The hour you publish changes views by 4% at most, the day by about 9%. When to post and when timing really matters.
 - [What actually gets more views](https://reklo.cz/en/what-gets-more-views-on-tiktok-and-instagram/): We measured 4.5 million posts from 172,000 profiles. Replying to a comment adds 16% views, a giveaway takes a quarter away. And what makes no difference.
 
+## Comparisons (English)
+
+- [Reels vs TikTok](https://reklo.cz/en/reels-vs-tiktok/): Instagram Reels vs TikTok for a small business: who is there, how videos spread, what ads cost and whether you can post the same video to both.
+
 ## Calculators and glossary (English)
 
 - [ROAS calculator](https://reklo.cz/en/roas-calculator/): Calculate ROAS and see whether you actually make money. Free calculator with margin, the formula, what a good ROAS is and when the number misleads.
@@ -110,3 +149,10 @@
 - [Conversion rate calculator](https://reklo.cz/en/conversion-rate-calculator/): Calculate your conversion rate and see what half a point more would earn you. Formula, 2026 online store benchmarks and six ways to raise it.
 - [Engagement rate calculator](https://reklo.cz/en/engagement-rate-calculator/): Calculate your engagement rate and compare it with your industry. Benchmarks from 106,000 posts by local businesses in 29 industries.
 - [Hook rate and hold rate](https://reklo.cz/en/hook-rate-benchmark/): Hook rate shows how many people an ad stops, hold rate how many stay. Formulas, how to add them in Ads Manager, benchmarks and fixes.
+- [What is UGC?](https://reklo.cz/en/what-is-ugc/): UGC is content about a business made by customers or hired creators instead of the brand. What it costs in 2026, how to get it, a brief template and the rules.
+- [Social media and marketing KPIs](https://reklo.cz/en/social-media-kpis/): Marketing KPIs for a small business: which seven numbers to track in ads and social media, how to calculate them, what a good value is and which to ignore.
+- [Cost per lead calculator](https://reklo.cz/en/cost-per-lead-calculator/): Calculate your cost per lead and per customer and see the most you can pay. Includes 2026 benchmarks and why a cheap lead often turns out expensive.
+- [Call to action examples](https://reklo.cz/en/call-to-action-examples/): 19 call to action examples for ads and websites, sorted by goal. The rules behind a good CTA, and why the same words cost you views in an ordinary post.
+- [Retargeting ads](https://reklo.cz/en/retargeting-ads/): Retargeting ads reach people who already visited your website or watched your videos. Who to target, how to set it up on Meta and why not to spend it all there.
+- [Reach vs impressions: what is the difference?](https://reklo.cz/en/reach-vs-impressions/): Reach counts people, impressions and views count how many times content was shown. What changed on Instagram in 2025, what frequency is and when to watch it.
+- [A/B test calculator](https://reklo.cz/en/ab-test-calculator/): Free A/B test calculator: enter clicks and purchases for two ads and see whether the difference is real or luck. Plus what to test first and for how long.
