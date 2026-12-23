@@ -97,7 +97,7 @@ p('en', 'social-media-kpis', 'Social Media KPIs: 7 That Matter and Good Values |
 <p>Instagram shows you dozens of numbers. A KPI is only the one that makes you <b>decide something</b>. If your follower count drops and you change nothing, it is not a KPI. If your cost per customer rises and you pause the ad, it is.</p>
 <h2>Seven KPIs for ads and social media</h2>
 {tab(('What you want', 'KPI', 'How to calculate it', 'Good value'), KPE)}
-<p class="src">Sources: WordStream 2026 (CTR, cost per lead), Littledata (conversion rate), our own analysis of 106,000 posts by local businesses (engagement).</p>
+<p class="src">Sources: WordStream 2026 (CTR, cost per lead), Littledata (conversion rate), our own analysis of 177,000 posts by businesses (engagement).</p>
 <h2>How to pick your two</h2>
 {ol(['<b>Write the goal in one sentence.</b> "In January I want twenty new color clients."', '<b>Find the number closest to money.</b> Here it is the cost per new client, not likes.', '<b>Add one number that warns you early.</b> The cost per online booking, for example. It moves a week before revenue does.', '<b>Set a line that triggers action.</b> "If a client costs more than $40, I change the video."'])}
 <h2>Examples for three businesses</h2>

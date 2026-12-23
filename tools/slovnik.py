@@ -229,34 +229,34 @@ def tab_zapojeni(cs):
 
 N = sum(v[4] for g, v in bench('cs').items() if g in OB); NF = sum(v[5] for g, v in bench('cs').items() if g in OB)
 dvojice(
-    ('engagement-rate', 'Engagement rate: kalkulačka a běžné hodnoty podle oboru | Reklo', 'Spočítejte si engagement rate a porovnejte ho se svým oborem. Kalkulačka s hodnotami ze 106 tisíc příspěvků místních firem ve 29 oborech.',
+    ('engagement-rate', 'Engagement rate: kalkulačka a běžné hodnoty podle oboru | Reklo', f'Spočítejte si engagement rate a porovnejte ho se svým oborem. Kalkulačka s hodnotami ze {N // 1000} tisíc příspěvků firem v {len(OB)} oborech.',
      'Engagement rate: kalkulačka a běžné hodnoty', 'Engagement rate (míra zapojení) říká, kolik lidí ze sta, kteří příspěvek viděli, na něj nějak zareagovalo. Tady si ho spočítáte a rovnou uvidíte, jak na tom je váš obor.',
      f'''<h2>Kalkulačka</h2>
 {calc('er', 'cs', b={g: v[:4] for g, v in bench('cs').items() if g in OB}, n={g: OB[g][0] for g in OB}, d='restaurace')}
 <h2>Vzorec</h2>
 <p><b>Engagement rate = (lajky + komentáře + sdílení + uložení) ÷ zhlédnutí × 100.</b> Někdo místo zhlédnutí dosazuje počet sledujících. To dávalo smysl dřív, když příspěvky viděli hlavně oni. Dnes je většina zhlédnutí od lidí, kteří vás nesledují, a číslo podle sledujících proto neříká skoro nic.</p>
 <h2>Běžné hodnoty podle oboru</h2>
-<p>Hodnoty z {num(N, 'cs')} příspěvků {num(NF, 'cs')} místních firem na TikToku, převážně z USA. „Obvyklé“ znamená, že polovina příspěvků má víc a polovina míň.</p>
+<p>Hodnoty z {num(N, 'cs')} příspěvků od {num(NF, 'cs')} firem a profilů z oboru na TikToku, převážně z USA. „Obvyklé“ znamená, že polovina příspěvků má víc a polovina míň.</p>
 {tab_zapojeni(True)}
 <p class="src">TikTok-10M, příspěvky z let 2022 až 2025, bez placených reklam. Vlastní výpočet Reklo.</p>
 <h2>Co z čísla vyčtete</h2>
 {ul(['<b>Lajk je nejslabší reakce.</b> Pochválí, ale nikam video neposune.', '<b>Sdílení a uložení</b> jsou cennější. Kdo video pošle kamarádovi, přivede vám dalšího diváka zadarmo.', '<b>Vysoké zapojení a málo zhlédnutí</b> znamená, že obsah je dobrý, ale začátek nezastaví nové lidi. Zkuste stejné video s jinou první vteřinou.', '<b>Hodně zhlédnutí a nízké zapojení</b> bývá u videí, která viděli cizí lidé. To je v pořádku, dosah roste právě tak.'])}''',
-     [('Jaký engagement rate je dobrý?', 'Ze zhlédnutí obvykle 4 až 6 procent. Nejlepší čtvrtina příspěvků místních firem začíná podle oboru mezi 5 a 10 procenty.'), ('Proč mi klesá, když mám víc zhlédnutí?', 'Protože video vidí i lidé, kteří vás neznají, a ti reagují méně než sledující. Pokles při rostoucích zhlédnutích je dobrá zpráva.'), ('Platí hodnoty i pro Instagram?', 'Přibližně. Data jsou z TikToku. Reels se šíří podobně, proto je berte jako orientační srovnání.')],
-     ['Engagement rate = všechny reakce děleno zhlédnutími krát sto.', 'Počítejte ho ze zhlédnutí, ne ze sledujících.', 'Obvyklá hodnota místních firem je 4 až 6 %.', 'Sdílení a uložení mají větší cenu než lajky.'], 'Engagement rate', ['co-zvysuje-dosah-na-instagramu-a-tiktoku', 'hook-rate', 'jak-natocit-reels']),
-    ('engagement-rate-calculator', 'Engagement Rate Calculator With Industry Benchmarks | Reklo', 'Calculate your engagement rate and compare it with your industry. Benchmarks from 106,000 posts by local businesses in 29 industries.',
-     'Engagement rate calculator', 'Enter the numbers of a post and see its engagement rate next to typical values for your industry. The benchmarks come from 106,000 posts by local businesses.',
+     [('Jaký engagement rate je dobrý?', 'Ze zhlédnutí obvykle 4 až 6 procent. Nejlepší čtvrtina příspěvků firem začíná podle oboru mezi 5 a 12 procenty.'), ('Proč mi klesá, když mám víc zhlédnutí?', 'Protože video vidí i lidé, kteří vás neznají, a ti reagují méně než sledující. Pokles při rostoucích zhlédnutích je dobrá zpráva.'), ('Platí hodnoty i pro Instagram?', 'Přibližně. Data jsou z TikToku. Reels se šíří podobně, proto je berte jako orientační srovnání.')],
+     ['Engagement rate = všechny reakce děleno zhlédnutími krát sto.', 'Počítejte ho ze zhlédnutí, ne ze sledujících.', 'Obvyklá hodnota firem je 4 až 6 %.', 'Sdílení a uložení mají větší cenu než lajky.'], 'Engagement rate', ['co-zvysuje-dosah-na-instagramu-a-tiktoku', 'hook-rate', 'jak-natocit-reels']),
+    ('engagement-rate-calculator', 'Engagement Rate Calculator With Industry Benchmarks | Reklo', f'Calculate your engagement rate and compare it with your industry. Benchmarks from {N // 1000},000 posts by businesses in {len(OB)} industries.',
+     'Engagement rate calculator', 'Enter the numbers of a post and see its engagement rate next to typical values for your industry. The benchmarks come from more than 170,000 posts by businesses.',
      f'''<h2>Calculate your engagement rate</h2>
 {calc('er', 'en', b={g: v[:4] for g, v in bench('en').items() if g in OB}, n={g: OB[g][1] for g in OB}, d='restaurace')}
 <h2>The formula</h2>
 <p><b>Engagement rate = (likes + comments + shares + saves) ÷ views × 100.</b> Some people divide by followers instead of views. That made sense when followers were the ones who saw your posts. Today most views come from people who do not follow you, so a rate based on followers says very little.</p>
 <h2>Typical values by industry</h2>
-<p>Based on {num(N, 'en')} TikTok posts by {num(NF, 'en')} local businesses, mostly in the US. "Typical" means half of the posts score higher and half lower.</p>
+<p>Based on {num(N, 'en')} TikTok posts by {num(NF, 'en')} businesses and professionals, mostly in the US. "Typical" means half of the posts score higher and half lower.</p>
 {tab_zapojeni(False)}
 <p class="src">TikTok-10M, posts from 2022 to 2025, paid ads excluded. Calculated by Reklo.</p>
 <h2>How to read the number</h2>
 {ul(['<b>A like is the weakest signal.</b> It is a compliment, but it takes the video nowhere.', '<b>Shares and saves</b> are worth more. Someone who sends your video to a friend brings you another viewer for free.', '<b>High engagement and few views</b> mean the content is good but the opening does not stop new people. Try the same video with a different first second.', '<b>Many views and low engagement</b> are common for videos seen by strangers. That is fine, this is how reach grows.'])}''',
-     [('What is a good engagement rate?', 'Measured by views, 4 to 6 percent is typical. The top quarter of local business posts starts between 5 and 10 percent depending on the industry.'), ('Why does it drop when I get more views?', 'Because the video reaches people who do not know you, and they react less than followers. A lower rate with growing views is good news.'), ('Do the benchmarks apply to Instagram?', 'Roughly. The data comes from TikTok. Reels spread in a similar way, so treat them as a guide.')],
-     ['Engagement rate = all reactions divided by views, times 100.', 'Use views, not followers.', 'A typical value for local businesses is 4 to 6%.', 'Shares and saves are worth more than likes.'], 'Engagement rate calculator', ['what-gets-more-views-on-tiktok-and-instagram', 'hook-rate-benchmark', 'how-to-make-reels-for-business']))
+     [('What is a good engagement rate?', 'Measured by views, 4 to 6 percent is typical. The top quarter of business posts starts between 5 and 12 percent depending on the industry.'), ('Why does it drop when I get more views?', 'Because the video reaches people who do not know you, and they react less than followers. A lower rate with growing views is good news.'), ('Do the benchmarks apply to Instagram?', 'Roughly. The data comes from TikTok. Reels spread in a similar way, so treat them as a guide.')],
+     ['Engagement rate = all reactions divided by views, times 100.', 'Use views, not followers.', 'A typical value for businesses is 4 to 6%.', 'Shares and saves are worth more than likes.'], 'Engagement rate calculator', ['what-gets-more-views-on-tiktok-and-instagram', 'hook-rate-benchmark', 'how-to-make-reels-for-business']))
 
 dvojice(
     ('hook-rate', 'Hook rate a hold rate: výpočet a dobré hodnoty | Reklo', 'Hook rate říká, kolik lidí reklama zastaví, hold rate, kolik jich vydrží. Vzorce, kde čísla najít ve Správci reklam a jak zlepšit začátek videa.',
