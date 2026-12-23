@@ -37,6 +37,15 @@
 - [Jak poznat, že reklama funguje](https://reklo.cz/jak-poznat-ze-reklama-funguje/): Čtyři čísla ve Správci reklam, podle kterých poznáte, že reklama funguje, co znamenají jejich kombinace a kdy reklamu vypnout, nechat nebo přidat.
 - [A/B testování reklam: kalkulačka a postup](https://reklo.cz/ab-testovani-reklam/): Kalkulačka A/B testu ukáže, jestli je rozdíl mezi dvěma reklamami skutečný, nebo náhoda. Co testovat jako první, kolik verzí a jak dlouho.
 - [Proč reklama na Facebooku nefunguje](https://reklo.cz/proc-reklama-na-facebooku-nefunguje/): Osm nejčastějších důvodů, proč reklama na Facebooku nebo Instagramu neprodává, jak každý z nich poznáte ve Správci reklam a co s ním udělat.
+- [Meta Business Suite: návod pro malou firmu](https://reklo.cz/meta-business-suite/): Meta Business Suite je zdarma a naplánujete v ní příspěvky na Facebook i Instagram. Kde se přihlásit, co v ní najdete a co se v listopadu 2026 přestěhovalo.
+- [Správce reklam: jak se v něm vyznat](https://reklo.cz/spravce-reklam/): Správce reklam na Facebooku krok za krokem: jak je poskládaný, jaký cíl vybrat, kam dát rozpočet, které sloupce si zapnout a které volby nechat být.
+- [CapCut: návod pro malou firmu](https://reklo.cz/capcut/): CapCut je nejrozšířenější aplikace na střih videí do telefonu. Co umí zdarma, kolik stojí Pro, jak sestříhat první Reels a jestli ho smíte použít na reklamu.
+- [Video z fotek: jak ho udělat](https://reklo.cz/video-z-fotek/): Jak udělat video z fotek v telefonu, na počítači i automaticky z webu. Kolik fotek vybrat, jak dlouho je ukazovat a jak z nich poskládat příběh.
+- [Instagram Reels: co to je a jak na ně](https://reklo.cz/instagram-reels/): Instagram Reels jsou krátká videa na výšku, která Instagram ukazuje i lidem, kteří vás nesledují. Jak je přidat, jaká délka, rozměr, hudba a úvodní obrázek.
+- [Marketingová agentura: kolik stojí a kdy se vyplatí](https://reklo.cz/marketingova-agentura/): Kolik stojí marketingová agentura v Česku, za co přesně platíte, deset otázek na první schůzku a kdy ji malá firma nepotřebuje. S cenami za rok 2026.
+- [Social media manager: co dělá a kdy ho firma potřebuje](https://reklo.cz/social-media-manager/): Co dělá social media manager celý den, co má umět, jak si ho otestovat před přijetím a co z jeho práce zvládne nástroj. Pro firmy i zájemce o práci.
+- [Scénář k reklamnímu videu](https://reklo.cz/scenar-k-reklame/): Pět hotových scénářů k reklamnímu videu: služba, e-shop, restaurace, recenze a nábor. Vteřinu po vteřině, co je vidět a co zazní, stačí přepsat na vaše.
+- [Příklady reklam na Facebooku a Instagramu](https://reklo.cz/priklady-reklam/): Skutečné příklady reklam na Facebooku a Instagramu z našich kampaní i s rozborem: co je v první vteřině, kdy přijde nabídka a co si z nich můžete vzít.
 
 ## K okamžitému použití
 
@@ -50,6 +59,7 @@
 
 - [Jak dlouhý má být Reel a TikTok](https://reklo.cz/jak-dlouhy-ma-byt-reel/): Jak dlouhý má být Reel nebo TikTok? Podle 4,5 milionu videí délka zhlédnutí skoro nemění. Limity Instagramu a TikToku a jak délku zvolit podle obsahu.
 - [Rozměry na Instagram, Facebook a TikTok](https://reklo.cz/rozmery-na-instagram-facebook-a-tiktok/): Rozměry příspěvků, Reels, Stories, titulní fotky na Facebooku a videa na TikTok v pixelech. A kam nedávat text, aby ho nezakryla tlačítka.
+- [Úvodní fotka na Facebook: rozměry a šablona](https://reklo.cz/uvodni-fotka-na-facebook/): Úvodní fotka na Facebook má mít 1640 × 624 pixelů. Kolik z ní uvidí telefon, šablona ke stažení, rozměry pro skupinu a událost a co na ni dát.
 
 ## Data a ceny
 
@@ -63,6 +73,8 @@
 ## Porovnání
 
 - [Reels, nebo TikTok?](https://reklo.cz/reels-nebo-tiktok/): Instagram Reels, nebo TikTok? Srovnání pro malou firmu: kdo tam je, jak se video šíří, co stojí reklama a jestli jde použít stejné video na obojím.
+- [AI video: co dnes umělá inteligence umí a co ne](https://reklo.cz/ai-video/): Čtyři druhy AI videa pro firmu: střih vlastních záběrů, rozhýbané fotky, video z textu a mluvící postavy. Co se hodí na reklamu a co se musí označit.
+- [Propagovat příspěvek, nebo udělat reklamu?](https://reklo.cz/propagovat-prispevek/): Co dělá tlačítko Propagovat příspěvek na Instagramu a Facebooku, kdy se vyplatí, kdy jsou to vyhozené peníze a čím se liší od reklamy ve Správci reklam.
 
 ## Kalkulačky a slovník
 
@@ -113,6 +125,9 @@
 - [Social media marketing for small business](https://reklo.cz/en/social-media-marketing-for-small-business/): A three-month plan for social media marketing in a small business: what to do first, how to split $300, $1,000 or $2,000 a month and what to skip.
 - [How to tell if your Facebook ads are working](https://reklo.cz/en/how-to-tell-if-your-facebook-ad-is-working/): Four numbers in Ads Manager that show whether your Facebook ads work, what their combinations mean and when to stop an ad, keep it or spend more.
 - [Why your Facebook ads are not working](https://reklo.cz/en/why-facebook-ads-are-not-working/): Eight common reasons why Facebook and Instagram ads do not sell, how to recognize each one in Ads Manager and what to do about it, ordered by what they cost.
+- [Video script examples for short ads](https://reklo.cz/en/video-script-examples/): Five video script examples for short ads: a service, an online store, a restaurant, a testimonial and hiring. Second by second, ready to rewrite as yours.
+- [Facebook ad examples: one product, five ads](https://reklo.cz/en/facebook-ad-examples/): Five Facebook video ad examples that sell the same gift voucher to five different people. See the first line, the shots and how to do it for your business.
+- [How much do Instagram ads cost?](https://reklo.cz/en/instagram-ads-cost/): Instagram ads cost about $0.40 to $1.20 per click and $4 to $16 per 1,000 views in the US. See costs by placement, a budget calculator and how to pay less.
 
 ## Ready to use (English)
 
@@ -126,6 +141,7 @@
 
 - [How long should a Reel or TikTok be](https://reklo.cz/en/how-long-should-a-reel-be/): How long should a Reel or TikTok be? Across 4.5 million videos, length hardly changes views. Current limits and how to choose a length for your content.
 - [Instagram, Facebook and TikTok sizes](https://reklo.cz/en/social-media-image-sizes/): Instagram Reel size, post size, Stories, Facebook cover and TikTok video dimensions in pixels, plus the safe zones where buttons cover your text.
+- [Facebook cover photo size](https://reklo.cz/en/facebook-cover-photo-size/): The best Facebook cover photo size is 1640 × 624 pixels. See what phones cut off, download a free template and get sizes for groups, events and banners.
 
 ## Data and costs (English)
 
@@ -138,6 +154,8 @@
 ## Comparisons (English)
 
 - [Reels vs TikTok](https://reklo.cz/en/reels-vs-tiktok/): Instagram Reels vs TikTok for a small business: who is there, how videos spread, what ads cost and whether you can post the same video to both.
+- [AI ad generator: how to choose one](https://reklo.cz/en/ai-ad-generator/): What an AI ad generator can and cannot do for a small business: four kinds of AI ads, seven things to check before you pay and which ads need a label.
+- [Boost post vs ad: which one should you use?](https://reklo.cz/en/boost-post-vs-ad/): What boosting a post on Instagram and Facebook does, when it is worth it, when it wastes money and how it differs from an ad made in Ads Manager.
 
 ## Calculators and glossary (English)
 

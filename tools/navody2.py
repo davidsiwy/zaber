@@ -5,7 +5,7 @@ from pojmy import tab, U
 
 
 def n(lang, slug, title, desc, h1, lead, body, faq, short=None, label=None, rel=(), alt=None, videos=(), kind='navod'):
-    page(slug, title, desc, h1, lead, body + ('\n<!--videa-->' if videos else ''), faq, videos=list(videos), kind=kind, label=label or h1, updated=U, published=U, lang=lang, alt=alt, short=short, rel=list(rel))
+    page(slug, title, desc, h1, lead, body + ('\n<!--videa-->' if videos and '<!--videa-->' not in body else ''), faq, videos=list(videos), kind=kind, label=label or h1, updated=U, published=U, lang=lang, alt=alt, short=short, rel=list(rel))
 
 
 # ------------------------------------------------------------------ Text k reklamě
@@ -94,7 +94,7 @@ n('cs', 'titulky-do-videa', 'Titulky do videa: jak je přidat zdarma a kam je d�
   'Titulky do videa: jak je přidat a jak mají vypadat',
   'Velká část lidí pouští videa v telefonu bez zvuku. Když někdo mluví a titulky chybí, přejedou ho. Přidat je dnes trvá minutu a jde to zdarma.',
   f'''<h2>Jak je přidat</h2>
-{tab(('Kde', 'Postup', 'Čeština'), [('Instagram', 'Při úpravě Reels otevřete Nálepky a vyberte Titulky', 'Ano, kontrolujte jména'), ('TikTok', 'Po natočení klepněte na Titulky v pravém sloupci', 'Ano'), ('CapCut', 'Text, potom Automatické titulky', 'Ano. Ve verzi zdarma mají automatické titulky omezení'), ('Reklo', 'Přidá je samo podle toho, co ve videu zazní', 'Ano')])}
+{tab(('Kde', 'Postup', 'Na co myslet'), [('CapCut', 'Text, potom Automatické titulky a jazyk řeči', 'Ve verzi zdarma mají automatické titulky omezení'), ('TikTok', 'Po natočení klepněte na Titulky v pravém sloupci', 'Zkontrolujte jazyk, jinak přepíše nesmysly'), ('Instagram', 'Při úpravě Reels otevřete Nálepky a vyberte Titulky', 'Nabídka jazyků je užší. Když vám češtinu nenabídne, přidejte titulky jinde'), ('Reklo', 'Přidá je samo podle toho, co ve videu zazní', 'Česky i anglicky')])}
 <h2>Jak mají vypadat</h2>
 {ul(['<b>Dvě až pět slov najednou.</b> Celá věta přes tři řádky se nedá stihnout.', '<b>Velikost kolem 60 až 75 bodů</b> ve videu 1080 × 1920. Zkouška: přečtete je na délku natažené paže?', '<b>Bílé písmo s jemným stínem</b> nebo na tmavém podkladu. Duha a poskakující slova působí dětsky.', '<b>Jeden zvýrazněný výraz</b> na větu, nejvýš.', '<b>Přesně to, co zaznělo.</b> Jen vyházejte „ehm“ a „jakoby“.'])}
 <h2>Kam je dát</h2>
@@ -103,8 +103,8 @@ n('cs', 'titulky-do-videa', 'Titulky do videa: jak je přidat zdarma a kam je d�
 {ol(['Neopravená jména, ulice a ceny.', 'Titulky opožděné o půl vteřiny. Působí to jako špatný dabing.', 'Titulky a velký nápis zároveň. Člověk nečte ani jedno.', 'Titulky v místě, kde je překryje popisek.', 'Titulky u videa, kde nikdo nemluví. Tam stačí jeden krátký nadpis.'])}
 <h2>Titulky, nebo dabing?</h2>
 <p>Když točíte pro Čechy i cizince, nechte české mluvené slovo a dejte anglické titulky. Umělý dabing je dnes použitelný, ale u malé firmy ruší to hlavní, tedy skutečný hlas skutečného člověka.</p>''',
-  [('Jak přidat titulky do videa zdarma?', 'Přímo na Instagramu nebo TikToku. Obě aplikace přepíšou řeč samy a neplatíte nic.'), ('Jak velké mají být titulky?', 'Tak, abyste je přečetli na délku natažené paže. Ve videu 1080 × 1920 je to zhruba 60 až 75 bodů.'), ('Musí mít titulky každé video?', 'Každé, ve kterém někdo mluví. Video bez řeči potřebuje jen krátký nadpis.')],
-  ['Instagram, TikTok i CapCut přepíšou řeč samy.', 'Dvě až pět slov najednou, mírně pod středem obrazu.', 'Vždy opravte jména, ceny a čísla.'], 'Titulky do videa', ('rozmery-na-instagram-facebook-a-tiktok', 'jak-natocit-reklamu-na-mobil', 'jak-natocit-reels'), 'en/how-to-add-captions-to-video', ('magu-julie', 'tasker-auto'))
+  [('Jak přidat titulky do videa zdarma?', 'Nejjednodušeji v CapCutu nebo na TikToku. Přepíšou řeč samy, jen vyberte jazyk a opravte chyby.'), ('Jak velké mají být titulky?', 'Tak, abyste je přečetli na délku natažené paže. Ve videu 1080 × 1920 je to zhruba 60 až 75 bodů.'), ('Musí mít titulky každé video?', 'Každé, ve kterém někdo mluví. Video bez řeči potřebuje jen krátký nadpis.')],
+  ['CapCut a TikTok přepíšou řeč samy, jen vyberte jazyk.', 'Dvě až pět slov najednou, mírně pod středem obrazu.', 'Vždy opravte jména, ceny a čísla.'], 'Titulky do videa', ('rozmery-na-instagram-facebook-a-tiktok', 'jak-natocit-reklamu-na-mobil', 'jak-natocit-reels'), 'en/how-to-add-captions-to-video', ('magu-julie', 'tasker-auto'))
 n('en', 'how-to-add-captions-to-video', 'How to Add Captions to a Video for Free, and Where | Reklo',
   'How to add captions to a video on Instagram, TikTok and in CapCut, how big they should be, where to place them so buttons do not cover them and what to avoid.',
   'How to add captions to a video',
