@@ -25,7 +25,7 @@ page(
      ('Je to záruka, že reklama bude prodávat?', 'Ne. Výsledek závisí i na nabídce, cílení a rozpočtu. Pravidla zvyšují šanci, že video lidi zastaví a přesvědčí.'),
      ('Platí to i pro Reels na profil?', 'Ne. Reels má lidi pobavit nebo jim pomoct a řídí se jinými pravidly, rozebíráme je v návodu, jak natočit Reels.'),
      ('Platí to i pro TikTok?', 'Data jsou z Facebooku a Instagramu. Na TikToku se podle zkušeností platformy pravidla jako přirozenost a silná první vteřina projevují ještě víc.')],
-    videos=['vouchery', 'tasker-recenze', 'magu-julie'], kind='data', label='Co prodává ve video reklamách')
+    videos=['vouchery', 'tasker-recenze', 'magu-julie'], kind='studie', label='Co prodává ve video reklamách')
 
 page(
     'kolik-stoji-reklamni-video',

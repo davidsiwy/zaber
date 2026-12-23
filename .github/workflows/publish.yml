@@ -27,6 +27,8 @@ jobs:
       # Akce je připnutá na konkrétní commit, ne na značku, kterou jde přepsat.
       # Aktualizace: git ls-remote --tags https://github.com/actions/checkout a sem dát SHA nové verze.
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262   # v4.4.0
+        with:
+          fetch-depth: 60   # kvůli seznamu změněných stránek pro vyhledávače
       - name: Postavit stránky podle dnešního data
         run: python3 tools/build.py
       - name: Zveřejnit, pokud přibylo něco nového
@@ -44,3 +46,13 @@ jobs:
           # Make sure GitHub Pages rebuilds from the new commit.
           curl -s -X POST -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" \
             "https://api.github.com/repos/$REPO/pages/builds" || true
+      - name: Říct vyhledávačům, co je nového (IndexNow, tedy Bing a Seznam)
+        env:
+          PRED: ${{ github.event.before }}
+          TED: ${{ github.sha }}
+        run: |
+          if ! git cat-file -e "$PRED^{commit}" 2>/dev/null; then PRED="$TED"; fi
+          git diff --name-only "$PRED" HEAD > /tmp/zmeny.txt
+          if ! grep -q 'index.html' /tmp/zmeny.txt; then echo "Žádná změněná stránka."; exit 0; fi
+          sleep 150   # než GitHub Pages novou verzi zveřejní
+          python3 tools/indexnow.py < /tmp/zmeny.txt

@@ -53,7 +53,7 @@ page('kdy-pridavat-prispevky-na-instagram-a-tiktok',
       ('Který den je na příspěvky nejhorší?', 'Úterý. Příspěvky mají asi o šest procent méně zhlédnutí než obvykle, v sobotu jich mají přes jedenáct procent navíc.'),
       ('Jak často mám přidávat?', 'Tolik, kolik vydržíte celý rok. Pro malou firmu jsou rozumné dva až tři příspěvky týdně. Lepší dva dobré než pět do počtu.'),
       ('Navrhne mi Reklo čas zveřejnění?', 'Ano. Ke každému příspěvku dostanete den a hodinu a v aplikaci uvidíte celý týden dopředu. Čas berte jako pohodlný rozvrh, zhlédnutí přinese obsah.')],
-     videos=[], kind='data', label='Kdy přidávat příspěvky', updated=U, published=U, alt='en/best-time-to-post-on-tiktok-and-instagram',
+     videos=[], kind='studie', dataset='den-a-hodina.csv', label='Kdy přidávat příspěvky', updated=U, published=U, alt='en/best-time-to-post-on-tiktok-and-instagram',
      short=['Mezi sedmou ráno a jedenáctou večer se hodiny liší jen o čtyři procenta.', 'Nejlepší den je sobota (+11 %), nejslabší úterý (−6 %).', 'Den i hodina dohromady vysvětlí jen 0,2 % rozdílů mezi příspěvky téhož profilu.', 'Přesný čas řešte jen u obsahu, který rychle vyprší: polední menu, volný termín, pozvánka.'],
      rel=['co-zvysuje-dosah-na-instagramu-a-tiktoku', 'jak-dlouhy-ma-byt-reel', 'jak-natocit-reels'])
 
@@ -88,7 +88,7 @@ page('best-time-to-post-on-tiktok-and-instagram',
       ('Is it better to post in the morning or in the evening?', 'It comes out almost the same. Mornings get about three percent more views than late evenings, which you cannot see on a single post.'),
       ('What is the worst day to post?', 'Tuesday. Posts get about six percent fewer views than usual, while on Saturday they get over eleven percent more.'),
       ('How often should I post?', 'As often as you can keep up for a year. For a small business, two to three posts a week is reasonable. Two good ones beat five fillers.')],
-     videos=[], kind='data', label='Best time to post', updated=U, published=U, lang='en', alt='kdy-pridavat-prispevky-na-instagram-a-tiktok',
+     videos=[], kind='studie', dataset='den-a-hodina.csv', label='Best time to post', updated=U, published=U, lang='en', alt='kdy-pridavat-prispevky-na-instagram-a-tiktok',
      short=['Between 7 AM and 11 PM, the hours are just four percent of views apart.', 'Saturday is the best day (+11%), Tuesday the weakest (−6%).', 'Day and hour together explain just 0.2% of the differences between posts of one profile.', 'Care about the exact time only for content that expires: a lunch menu, an open slot, an invitation.'],
      rel=['what-gets-more-views-on-tiktok-and-instagram', 'how-long-should-a-reel-be', 'how-to-make-reels-for-business'])
 
@@ -131,7 +131,7 @@ page('co-zvysuje-dosah-na-instagramu-a-tiktoku',
       ('Mám psát do popisku výzvu ke komentování?', 'U organického příspěvku raději ne. Výzvy typu „napište do komentářů“ nebo „označte kamaráda“ jdou ruku v ruce s menším počtem zhlédnutí, zhruba o šest procent. Lepší je odpovědět na komentář, který už přišel.'),
       ('Proč soutěže snižují dosah?', 'Soutěž zajímá hlavně lidi, kteří chtějí výhru, ne ty, které zajímá váš obor. Zhlédnutí mají takové příspěvky o sedminu méně, i když se skoro dvakrát častěji sdílejí.'),
       ('Platí to i pro reklamy?', 'Ne. V placené reklamě výzva a nabídka být mají. Tam za zobrazení platíte a potřebujete, aby člověk něco udělal. Pravidla pro reklamy máme zvlášť.')],
-     videos=[], kind='data', label='Co zvyšuje dosah', updated=U, published=U, alt='en/what-gets-more-views-on-tiktok-and-instagram',
+     videos=[], kind='studie', dataset='co-zvysuje-dosah.csv', label='Co zvyšuje dosah', updated=U, published=U, alt='en/what-gets-more-views-on-tiktok-and-instagram',
      short=['Hodina, délka, hashtagy a délka popisku dohromady vysvětlí méně než půl procenta rozdílů.', 'Pokračování má o 17 % víc zhlédnutí, odpověď na komentář o 13 %, něco vtipného o 12 %, cena v popisku o 10 %.', 'Soutěž i sleva ubírají sedminu, „sledujte nás“ a „odkaz v profilu“ desetinu.', 'Hashtag #fyp ani otázka v popisku nic podstatného nezmění.'],
      rel=['kdy-pridavat-prispevky-na-instagram-a-tiktok', 'jak-natocit-reels', 'jak-dlouhy-ma-byt-reel'])
 
@@ -161,7 +161,7 @@ page('what-gets-more-views-on-tiktok-and-instagram',
       ('Should I ask people to comment?', 'Better not in an organic post. Lines like "comment below" or "tag a friend" go hand in hand with about six percent fewer views. Answer a comment you already have instead.'),
       ('Why do giveaways lower reach?', 'A giveaway interests people who want the prize, not people who care about what you do. Such posts get about a seventh fewer views, even though they are shared almost twice as often.'),
       ('Is it the same for ads?', 'No. A paid ad should have an offer and a call to action. There you pay for the views and need people to do something. We keep separate rules for ads.')],
-     videos=[], kind='data', label='What gets more views', updated=U, published=U, lang='en', alt='co-zvysuje-dosah-na-instagramu-a-tiktoku',
+     videos=[], kind='studie', dataset='co-zvysuje-dosah.csv', label='What gets more views', updated=U, published=U, lang='en', alt='co-zvysuje-dosah-na-instagramu-a-tiktoku',
      short=['Hour, length, hashtags and caption length together explain less than half a percent of the differences.', 'A sequel brings 17% more views, a reply to a comment 13%, something funny 12%, a price in the caption 10%.', 'A giveaway and a discount each cost a seventh of views, "follow us" and "link in bio" a tenth.', 'Neither #fyp nor a question in the caption changes anything worth noticing.'],
      rel=['best-time-to-post-on-tiktok-and-instagram', 'how-to-make-reels-for-business', 'how-long-should-a-reel-be'])
 
@@ -201,7 +201,7 @@ page('jak-dlouhy-ma-byt-reel',
       ('Jsou kratší videa lepší?', 'Ne automaticky. Od deseti vteřin do dvou minut se zhlédnutí podle délky skoro neliší. Kratší video je lepší jen tehdy, když v něm nic nechybí.'),
       ('Kolik vteřin mám na zaujetí?', 'Zhruba první dvě. V nich musí být vidět něco, u čeho se člověk zastaví, a slyšet zvuk.'),
       ('Pozná Reklo správnou délku samo?', 'Ano. Délku volí podle toho, co se v záběrech děje: hluchá místa vystřihne a skončí hned po výsledku.')],
-     videos=[], kind='delka', label='Jak dlouhý má být Reel', updated=U, published=U, alt='en/how-long-should-a-reel-be',
+     videos=[], kind='studie', dataset='delka-videa.csv', label='Jak dlouhý má být Reel', updated=U, published=U, alt='en/how-long-should-a-reel-be',
      short=['Mezi deseti vteřinami a dvěma minutami délka zhlédnutí skoro nemění.', 'Líp vycházejí videa do 10 vteřin (+8 až 21 %) a nad 3 minuty (+14 až 26 %).', 'Reels delší než 3 minuty Instagram nedoporučuje lidem, kteří vás nesledují.', 'Délku určuje obsah: skončete hned po výsledku.'],
      rel=['co-zvysuje-dosah-na-instagramu-a-tiktoku', 'jak-dlouhe-ma-byt-reklamni-video', 'jak-natocit-reels'])
 
@@ -233,6 +233,6 @@ page('how-long-should-a-reel-be',
       ('Are shorter videos better?', 'Not automatically. Between ten seconds and two minutes, views hardly change with length. Shorter is better only when nothing is missing.'),
       ('How many seconds do I have to catch attention?', 'About two. They need something people stop for and sound.'),
       ('Does Reklo choose the length?', 'Yes. It goes by what happens in the footage, cuts the dead spots and ends right after the result.')],
-     videos=[], kind='delka', label='How long should a Reel be', updated=U, published=U, lang='en', alt='jak-dlouhy-ma-byt-reel',
+     videos=[], kind='studie', dataset='delka-videa.csv', label='How long should a Reel be', updated=U, published=U, lang='en', alt='jak-dlouhy-ma-byt-reel',
      short=['Between ten seconds and two minutes, length hardly changes views.', 'Videos under 10 seconds (+8 to 21%) and over 3 minutes (+14 to 26%) come out ahead.', 'Instagram does not recommend Reels over 3 minutes to people who do not follow you.', 'Let the content set the length: stop right after the result.'],
      rel=['what-gets-more-views-on-tiktok-and-instagram', 'how-long-should-a-video-ad-be', 'how-to-make-reels-for-business'])

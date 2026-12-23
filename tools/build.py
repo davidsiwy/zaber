@@ -9,6 +9,7 @@ _vse = {p['slug'].split('/')[-1] for p in pages.REGISTRY}
 for p in pages.REGISTRY:
     ch = [r for r in p['rel'] if r.split('/')[-1] not in _vse]
     if ch: print('chybí rel:', p['slug'], ch)
+import csv_data; csv_data.run()  # výsledky studií ke stažení
 import pravni; pravni.run()  # podmínky, ochrana údajů, mazání dat, 404
 import csp  # bezpečnostní politika do všech stránek, viz tools/csp.py
 print('CSP:', len(csp.run()), 'stránek upraveno')

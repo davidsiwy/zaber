@@ -64,7 +64,7 @@ page('co-funguje-mistnim-firmam-na-socialnich-sitich',
       ('Fungují soutěže?', 'U místních firem se to prokázat nedá, příspěvků je málo a výsledky se hodně liší. Na 4,5 milionu příspěvků všech tvůrců ale soutěže zhlédnutí ubírají, asi o sedminu.'),
       ('Má místní firma používat hashtagy jako #viral?', 'Klidně, ale nic od nich nečekejte. Příspěvky s nimi mají asi o šest procent víc zhlédnutí. Důležitější je napsat město a obor.'),
       ('Platí to i v Česku?', 'Data jsou hlavně z USA, kde je publikum větší. Absolutní čísla proto nesrovnávejte. Poměry mezi typy příspěvků ale stojí na tom, co lidi zajímá, a to se mezi zeměmi tolik neliší. Ověřte si je na vlastním profilu za měsíc.')],
-     videos=[], kind='data', label='Co funguje místním firmám', updated=U, published=U, alt='en/what-works-for-local-businesses-on-social-media',
+     videos=[], kind='studie', dataset='co-funguje-mistnim-firmam.csv', label='Co funguje místním firmám', updated=U, published=U, alt='en/what-works-for-local-businesses-on-social-media',
      short=['Zvuk práce bez hudby přidává u místních firem v průměru polovinu zhlédnutí, odpověď na komentář čtvrtinu.', 'Tipy, varování před chybou a vtip přidávají kolem desetiny.', '„Sledujte nás“ a „označte kamaráda“ ubírají šestinu.', 'Sleva, otázka v popisku, proměna před a po ani představení týmu zhlédnutí průkazně nemění.'],
      rel=['co-zvysuje-dosah-na-instagramu-a-tiktoku', 'napady-na-prispevky-na-instagram', 'jak-natocit-reels'])
 
@@ -97,6 +97,6 @@ page('what-works-for-local-businesses-on-social-media',
       ('Do giveaways work for local businesses?', 'It cannot be proven for local businesses, because there are few such posts and the results vary a lot. Across 4.5 million posts by all creators, giveaways lose about a seventh of views.'),
       ('Should a local business use hashtags like #viral?', 'You can, but expect little. Posts with them get about six percent more views. Naming your city and your trade matters more.'),
       ('Does it apply outside the US?', 'The data comes mostly from the US, where audiences are larger, so do not compare the raw numbers. The ratios between types of posts depend on what interests people, and that differs less between countries. Check them on your own profile after a month.')],
-     videos=[], kind='data', label='What works for local businesses', updated=U, published=U, lang='en', alt='co-funguje-mistnim-firmam-na-socialnich-sitich',
+     videos=[], kind='studie', dataset='co-funguje-mistnim-firmam.csv', label='What works for local businesses', updated=U, published=U, lang='en', alt='co-funguje-mistnim-firmam-na-socialnich-sitich',
      short=['For local businesses, the sound of the work without music adds half again as many views on average, a reply to a comment a quarter.', 'Tips, warnings about mistakes and jokes add around a tenth.', '"Follow us" and "tag a friend" cost a sixth.', 'A discount, a question in the caption, before and after or introducing the team make no clear difference.'],
      rel=['what-gets-more-views-on-tiktok-and-instagram', 'instagram-post-ideas-for-business', 'how-to-make-reels-for-business'])

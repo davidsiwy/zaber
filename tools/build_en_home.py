@@ -159,6 +159,7 @@ s = s.replace('<img src="/media/g-vecirek.jpg"', '<img src="/media/en-vista-coup
 
 left = [x for x in re.findall(r'>([^<>]+)<', re.sub(r'(?is)<(script|style)\b.*?</\1>', '', s)) if re.search(r'[ěščřžýáíéůúňťď]', x)]
 print('untranslated nodes:', missing[:20], left[:10])
+s = s.replace('/media/og/uvod.jpg', '/media/og/en.jpg').replace('href="/feed.xml"', 'href="/en/feed.xml"')
 open(os.path.join(ROOT, 'en', 'index.html'), 'w', encoding='utf-8').write(s)
 import csp  # bezpečnostní politika, viz tools/csp.py
 csp.run()

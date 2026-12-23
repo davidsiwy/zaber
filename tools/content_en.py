@@ -355,7 +355,7 @@ page('what-sells-in-video-ads',
      [('Do these rules apply to every industry?', 'We kept only what repeated across three businesses in different industries, so we treat them as general rules. It still pays to test several versions in your field.'),
       ('Does it hold for Reels on my profile?', 'No. A Reel is there to entertain or help and follows other rules, see our guide on making Reels.'),
       ('Is it a guarantee?', 'No. Results also depend on your offer, targeting and budget. The rules raise the chance that a video stops people and convinces them.')],
-     videos=['vouchery', 'tasker-recenze', 'magu-julie'], kind='data', label='What sells in video ads', alt='co-prodava-ve-video-reklamach', **E)
+     videos=['vouchery', 'tasker-recenze', 'magu-julie'], kind='studie', label='What sells in video ads', alt='co-prodava-ve-video-reklamach', **E)
 
 page('how-much-does-a-video-ad-cost',
      'How Much Does a Video Ad Cost? Agency, Freelancer, DIY | Reklo',

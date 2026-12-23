@@ -61,7 +61,7 @@ page('kdy-zacit-s-vanocnimi-a-valentynskymi-prispevky',
       ('Kdy začít s valentýnskými příspěvky?', 'Hned po Vánocích. Šest až osm týdnů předem mají o více než polovinu víc zhlédnutí než běžné příspěvky, v samotný den o pětinu méně.'),
       ('Kdy spustit vánoční reklamu?', 'V polovině listopadu, kdy lidé začínají dárky vybírat. První videa si vyzkoušejte už v říjnu, zobrazení bývají levnější.'),
       ('Má smysl přát ke svátku v ten den?', 'Zákazníkům ano, je to slušnost. Nové lidi ale takový příspěvek nepřivede. Dejte ho do příběhů.')],
-     videos=[], kind='data', label='Kdy začít se svátky', updated=U, published=U, alt='en/when-to-start-posting-christmas-content',
+     videos=[], kind='studie', dataset='svatky.csv', label='Kdy začít se svátky', updated=U, published=U, alt='en/when-to-start-posting-christmas-content',
      short=['Vánoční příspěvky přidávejte od začátku října do poloviny listopadu, mají o 45 až 62 % víc zhlédnutí.', 'Valentýnské vycházejí nejlíp šest až osm týdnů předem.', 'V posledním týdnu a v samotný den mají příspěvky k Vánocům, Halloweenu i Valentýnu méně zhlédnutí než obvykle.', 'Reklamu načasujte na dobu, kdy lidé nakupují.'],
      rel=['marketingovy-kalendar-2027', 'kdy-pridavat-prispevky-na-instagram-a-tiktok', 'co-funguje-mistnim-firmam-na-socialnich-sitich'])
 
@@ -100,6 +100,6 @@ page('when-to-start-posting-christmas-content',
       ("When should I start posting for Valentine's Day?", 'Right after Christmas. Six to eight weeks ahead, posts get over half again as many views as usual. On the day itself they get a fifth fewer.'),
       ('When should I start holiday ads?', 'In mid-November, when people start choosing gifts. Test your first videos in October, when impressions tend to be cheaper.'),
       ('Should I post a greeting on the day?', 'For your customers, yes, it is good manners. It will not bring new people, so put it in stories.')],
-     videos=[], kind='data', label='When to start for holidays', updated=U, published=U, lang='en', alt='kdy-zacit-s-vanocnimi-a-valentynskymi-prispevky',
+     videos=[], kind='studie', dataset='svatky.csv', label='When to start for holidays', updated=U, published=U, lang='en', alt='kdy-zacit-s-vanocnimi-a-valentynskymi-prispevky',
      short=['Post Christmas content from early October to mid-November, when it gets 45 to 62% more views.', "Valentine's posts do best six to eight weeks ahead.", "In the last week and on the day, posts about Christmas, Halloween and Valentine's Day get fewer views than usual.", 'Time your ads for when people buy.'],
      rel=['social-media-calendar-2027', 'best-time-to-post-on-tiktok-and-instagram', 'what-works-for-local-businesses-on-social-media'])

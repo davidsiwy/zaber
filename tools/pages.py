@@ -167,6 +167,7 @@ def head(lang, title, desc, url, updated, lds, og, kind='article'):
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#000000">
 <link rel="preload" href="/fonts/instrument-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="alternate" type="application/rss+xml" title="Reklo" href="/{'en/' if lang == 'en' else ''}feed.xml">
 <link rel="icon" href="/media/icon.svg?v=3" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/media/icon.png?v=3">
 <script src="/t.js?v=4" defer></script>
@@ -234,9 +235,10 @@ def tables(x):
     return re.sub(r'<table>.*?</table>', one, x, flags=re.S)
 
 
-def page(slug, title, desc, h1, lead, body, faq, videos=(), cta='trial', kind='navod', label=None, updated=None, lang='cs', alt=None, publish=None, short=None, rel=(), published=None, js=None):
+def page(slug, title, desc, h1, lead, body, faq, videos=(), cta='trial', kind='navod', label=None, updated=None, lang='cs', alt=None, publish=None, short=None, rel=(), published=None, js=None, dataset=None):
     """publish='YYYY-MM-DD': the page stays out of the site until that day (the daily GitHub job builds it then).
-    short: tři až pět vět „Stručně" nad textem. rel: adresy stránek, které s touhle souvisí nejvíc."""
+    short: tři až pět vět „Stručně" nad textem. rel: adresy stránek, které s touhle souvisí nejvíc.
+    dataset: soubor CSV s výsledky studie, přidá odkaz ke stažení a popis dat pro vyhledávače."""
     if publish and publish > NOW:
         return None
     published = published or publish or '2026-12-08'
@@ -251,6 +253,9 @@ def page(slug, title, desc, h1, lead, body, faq, videos=(), cta='trial', kind='n
         body = body.replace('<!--videa-->', vids_html)
         vids_html = ''
     body += vids_html
+    if dataset:
+        from csv_data import soubor
+        body += soubor(dataset, lang)
     # každý nadpis má svou adresu, z nich se skládá obsah stránky
     toc, seen = [], set()
     def anchor(m):
@@ -277,6 +282,7 @@ def page(slug, title, desc, h1, lead, body, faq, videos=(), cta='trial', kind='n
     if short_html and k and body.find('<h2') < 5 and k.start() < 200:   # kalkulačka je hned první věc na stránce, shrnutí až pod ní
         body = body[:k.end()] + short_html + body[k.end():]; short_html = ''
     if k: vids_ld = vids_ld + [{"@context": "https://schema.org", "@type": "WebApplication", "name": h1, "url": url, "inLanguage": lang, "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CZK" if lang == 'cs' else "USD"}}]
+    if dataset: vids_ld = vids_ld + [{"@context": "https://schema.org", "@type": "Dataset", "name": h1, "description": desc, "url": url, "inLanguage": lang, "dateModified": updated, "isAccessibleForFree": True, "creator": {"@type": "Organization", "name": "Reklo", "url": SITE + '/'}, "variableMeasured": "Rozdíl ve zhlédnutí v procentech" if lang == 'cs' else "Difference in views in percent", "distribution": {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": f"{SITE}/media/ke-stazeni/{dataset}"}}]
     items = toc + ([('dotazy' if lang == 'cs' else 'faq', t['faq'])] if faq else [])
     side = f'<aside class="side"><nav class="toc" aria-label="{x["toc"]}"><p>{x["toc"]}</p><ul>{"".join(f"<li><a href={chr(34)}#{i}{chr(34)}>{esc(html.unescape(n))}</a></li>" for i, n in items)}</ul></nav><div class="mini"><p>{x["mini"]}</p><a class="btn btn-s" href="{t["home"]}#start">{x["miniB"]}</a></div></aside>'
     main = f"""<main>
@@ -322,24 +328,26 @@ def link(slug, text):
 
 
 HUB = {
-    'cs': dict(groups=[('obordata', 'obory-data', 'Co funguje ve vašem oboru', 'Skutečné příspěvky firem ze stejného oboru, videa k natočení, popisky a běžná čísla.'),
+    'cs': dict(groups=[('studie', 'studie', 'Naše studie', 'Co jsme změřili na milionech skutečných příspěvků, i s postupem a daty ke stažení.'),
+                       ('obordata', 'obory-data', 'Co funguje ve vašem oboru', 'Skutečné příspěvky firem ze stejného oboru, videa k natočení, popisky a běžná čísla. Pod jménem oboru je to, co tam zhlédnutí přidává nejvíc.'),
                        ('obor', 'obory', 'Reklama podle oboru', 'Co natočit, na co reklamu pustit a kolik verzí mít, pro každý obor zvlášť.'),
                        ('navod', 'navody', 'Jak na to', 'Reklama, Reels, natáčení a střih krok za krokem.'),
                        ('seznam', 'seznamy', 'K okamžitému použití', 'Popisky, hashtagy, nápady a kalendář. Zkopírujete a máte hotovo.'),
                        ('delka', 'formaty', 'Formáty a délky', 'Rozměry, délky a co kam patří.'),
-                       ('data', 'ceny', 'Data a ceny', 'Kolik co stojí a co jsme naměřili ve vlastních kampaních.'),
+                       ('data', 'ceny', 'Ceny', 'Kolik co stojí a co jsme naměřili ve vlastních kampaních.'),
                        ('porovnani', 'porovnani', 'Porovnání', 'Co se vám vyplatí, když vybíráte.'),
                        ('slovnik', 'slovnik', 'Kalkulačky a slovník', 'Pojmy z reklamy jednou větou, s výpočtem a s hodnotami na porovnání.')],
                title='Návody: reklamní videa a reklama na sociálních sítích | Reklo', h1='Návody na reklamní videa a sociální sítě',
                desc='Jak natočit a sestříhat reklamní video, které prodává, a kolik stojí reklama na Facebooku a Instagramu. Z kampaní za přes 300 milionů korun.',
                lead='Co natočit, jak to sestříhat a kolik to stojí. Všechno vychází z kampaní Vista Resortu, Taskeru a e-shopu Magu, do kterých šlo přes 300 milionů korun, a z tisíců videí, která jsme proměřili.',
                find='Hledejte v návodech, třeba kadeřnictví nebo cena', none='Nic takového tu zatím není. Zkuste kratší slovo.'),
-    'en': dict(groups=[('obordata', 'obory-data', 'What works in your industry', 'Real posts by businesses like yours, videos to film, captions and normal numbers.'),
+    'en': dict(groups=[('studie', 'studie', 'Our studies', 'What we measured on millions of real posts, with the method and the data to download.'),
+                       ('obordata', 'obory-data', 'What works in your industry', 'Real posts by businesses like yours, videos to film, captions and normal numbers. Below each name is what adds the most views there.'),
                        ('obor', 'obory', 'Ads by industry', 'What to film, what to promote and how many versions you need, for each business.'),
                        ('navod', 'navody', 'How to', 'Ads, Reels, filming and editing step by step.'),
                        ('seznam', 'seznamy', 'Ready to use', 'Captions, hashtags, ideas and a calendar. Copy and you are done.'),
                        ('delka', 'formaty', 'Formats and lengths', 'Sizes, lengths and what goes where.'),
-                       ('data', 'ceny', 'Data and costs', 'What things cost and what we measured in our own campaigns.'),
+                       ('data', 'ceny', 'Costs', 'What things cost and what we measured in our own campaigns.'),
                        ('porovnani', 'porovnani', 'Comparisons', 'What pays off when you are choosing.'),
                        ('slovnik', 'slovnik', 'Calculators and glossary', 'Advertising terms in one sentence, with a calculator and benchmarks.')],
                title='Guides: video ads and social media advertising | Reklo', h1='Guides to video ads and social media',
@@ -348,6 +356,17 @@ HUB = {
                find='Search the guides, for example salon or cost', none='Nothing like that yet. Try a shorter word.'),
 }
 HOME_UPDATED = '2026-12-23'          # poslední změna textu úvodní stránky, jde do mapy stránek
+
+
+def kratke(p, lang):
+    """Jméno a jedna věc na malou kartu v rozcestníku."""
+    i = 0 if lang == 'cs' else 1
+    if p['kind'] == 'obordata':
+        from obor_sablona import OBORY; from obory_nazvy import OB; from temata import N; from kusy import data, pct
+        g = next(k for k, v in OBORY.items() if v[i] == p['slug'].split('/')[-1]); r = [x for x in data('temata')['obory'][g] if x[1] and x[2] > 0]
+        return OB[g][i], f'{N[r[0][0]][i]} {pct(r[0][2], lang)}' if r else ''
+    a, _, b = p['h1'].partition(': ')
+    return p['label'], (b[:1].upper() + b[1:]) if b else ''
 
 
 def related(p, pages_l, by):
@@ -394,21 +413,23 @@ def finish():
         for g, anchor, name, sub in h['groups']:
             if not by[g]: continue
             jump += f'<a href="#{anchor}">{name}</a>'
-            cards = ''.join(f'<li><a href="/{x["slug"]}/"><b>{esc(x["label"])}</b><span>{esc(x["desc"])}</span></a></li>' for x in by[g])
-            secs += f'<section id="{anchor}"><h2>{name}</h2><p class="sub">{sub}</p><ul class="hub">{cards}</ul></section>'
+            mini = g in ('obordata', 'slovnik')  # dlouhé skupiny jako malé karty: jméno a jedna věc
+            cards = ''.join(f'<li data-s="{esc(x["label"] + " " + x["desc"])}"><a href="/{x["slug"]}/"><b>{esc(kratke(x, lang)[0])}</b><span>{esc(kratke(x, lang)[1])}</span></a></li>' if mini else
+                            f'<li><a href="/{x["slug"]}/"><b>{esc(x["label"])}</b><span>{esc(x["desc"])}</span></a></li>' for x in by[g])
+            secs += f'<section id="{anchor}"><h2>{name}</h2><p class="sub">{sub}</p><ul class="hub{" husty" if mini else ""}">{cards}</ul></section>'
         hub_url = f"{SITE}/{t['hub']}/"
         hub_ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": h['h1'], "description": h['desc'], "url": hub_url, "inLanguage": lang,
                   "mainEntity": {"@type": "ItemList", "numberOfItems": len(pages_l), "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": x['h1'], "url": f"{SITE}/{x['slug']}/"} for i, x in enumerate(pages_l)]}}
         crumb_ld = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Reklo", "item": SITE + t['home']}, {"@type": "ListItem", "position": 2, "name": t['hubName'], "item": hub_url}]}
         last = max(p['updated'] for p in pages_l)
-        doc = head(lang, h['title'], h['desc'], hub_url, last, [hub_ld, crumb_ld], '/media/og.png?v=2', 'website')
+        doc = head(lang, h['title'], h['desc'], hub_url, last, [hub_ld, crumb_ld], og_image(t['hub']), 'website')
         doc = doc.replace('<!--hreflang-->', f'<link rel="alternate" hreflang="cs" href="{SITE}/navody/">\n<link rel="alternate" hreflang="en" href="{SITE}/en/guides/">\n<link rel="alternate" hreflang="x-default" href="{SITE}/en/guides/">')
         body = (f'<main>\n<div class="hero"><div class="in"><nav class="crumbs" aria-label="{t["crumbs"]}"><a href="{t["home"]}">Reklo</a> <span aria-hidden="true">/</span> <span>{t["hubName"]}</span></nav><h1>{esc(h["h1"])}</h1><p class="lead">{esc(h["lead"])}</p>'
                 f'<label class="find" hidden><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><circle cx="8" cy="8" r="5.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 12l3.6 3.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><input type="search" placeholder="{h["find"]}" aria-label="{h["find"]}" autocomplete="off"></label>'
                 f'<nav class="jump" aria-label="{t["hubName"]}">{jump}</nav></div></div>\n<div class="lt"><div class="in hubs">{secs}<p class="none" hidden>{h["none"]}</p></div></div>\n</main>\n')
         find = """<script>(function(){var d=document,b=d.querySelector('.find'),i=b.querySelector('input'),s=[].slice.call(d.querySelectorAll('.hubs section')),n=d.querySelector('.none'),
 c=function(x){return x.toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'')};b.hidden=false;
-i.addEventListener('input',function(){var w=c(i.value).split(/\\s+/).filter(Boolean),any=false;s.forEach(function(e){var on=0;[].forEach.call(e.querySelectorAll('li'),function(l){var t=l.t||(l.t=c(l.textContent)),y=w.every(function(k){return t.indexOf(k)>-1});l.hidden=!y;if(y)on++});e.hidden=!on;if(on)any=true});n.hidden=any})})()</script>"""
+i.addEventListener('input',function(){var w=c(i.value).split(/\\s+/).filter(Boolean),any=false;s.forEach(function(e){var on=0;[].forEach.call(e.querySelectorAll('li'),function(l){var t=l.t||(l.t=c((l.dataset.s||'')+' '+l.textContent)),y=w.every(function(k){return t.indexOf(k)>-1});l.hidden=!y;if(y)on++});e.hidden=!on;if(on)any=true});n.hidden=any})})()</script>"""
         os.makedirs(os.path.join(ROOT, t['hub']), exist_ok=True)
         open(os.path.join(ROOT, t['hub'], 'index.html'), 'w', encoding='utf-8').write(doc + top(lang, 'hub') + (nbsp(body) if lang == 'cs' else curly(body)) + pata.html(lang, 'in', t['switch'][0], t['home'] + '#start') + '\n' + find + '\n</body>\n</html>\n')
         urls.append((t['hub'] + '/', last, []))
@@ -421,8 +442,18 @@ i.addEventListener('input',function(){var w=c(i.value).split(/\\s+/).filter(Bool
             v += f'<video:video><video:thumbnail_loc>{SITE}/media/{jpg}</video:thumbnail_loc><video:title>{esc(name)}</video:title><video:description>{esc(desc)}</video:description><video:content_loc>{SITE}/media/{mp4}</video:content_loc></video:video>'
         sm += f'<url><loc>{SITE}/{u}</loc><lastmod>{d}</lastmod>{v}</url>\n'
     open(os.path.join(ROOT, 'sitemap.xml'), 'w', encoding='utf-8').write(sm + '</urlset>\n')
-    llms()
+    llms(); rss()
     return [SITE + '/' + u for u, *_ in urls]
+
+
+def rss():
+    """feed.xml a en/feed.xml: posledních třicet stránek, ať je vyhledávače a čtečky najdou hned."""
+    for lang, cesta in (('cs', 'feed.xml'), ('en', 'en/feed.xml')):
+        h, t = HUB[lang], L[lang]; x = sorted([p for p in REGISTRY if p['lang'] == lang], key=lambda p: p['updated'], reverse=True)[:30]
+        den = lambda d: _dt.datetime.strptime(d, '%Y-%m-%d').strftime('%a, %d %b %Y 06:00:00 GMT')
+        o = f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Reklo</title><link>{SITE}/{t["hub"]}/</link><description>{esc(h["desc"])}</description><language>{lang}</language><atom:link href="{SITE}/{cesta}" rel="self" type="application/rss+xml"/>\n'
+        o += ''.join(f'<item><title>{esc(p["h1"])}</title><link>{SITE}/{p["slug"]}/</link><guid>{SITE}/{p["slug"]}/</guid><pubDate>{den(p["updated"])}</pubDate><description>{esc(p["desc"])}</description></item>\n' for p in x)
+        open(os.path.join(ROOT, cesta), 'w', encoding='utf-8').write(o + '</channel></rss>\n')
 
 
 def llms():
