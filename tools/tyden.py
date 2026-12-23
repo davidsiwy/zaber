@@ -51,10 +51,13 @@ def reel(d, src, poster, cap, cta, sponsored, on):
     return (f'<div class="scr rl{" on" if on else ""}" data-s="{d}"><video data-day-src="media/{src}.mp4" {"" if on else "data-"}poster="media/app/{poster}.jpg" muted loop playsinline preload="none"></video><p class="rl-i">{HEART}{TALK}{SEND}{SAVE}</p>'
             f'<div class="rl-c"><p><i></i><b>vistaresort</b>{f"<small>{sponsored}</small>" if cta else ""}</p>{f"<p>{cap}</p>" if cap else ""}{f"<span>{cta}</span>" if cta else ""}</div></div>')
 
+def nazev(say):   # „Pondělí 19:30: reel Osm minut od centra“ → čtečka obrazovky po „Po 19:30 Reel“ přečte i název kusu
+    return f'<span class="sr">: {re.sub(r"^(reel|karusel|carousel) ", "", say.split(": ", 1)[1], flags=re.I)}</span>'
+
 def day(l):
     d = D[l]; m = d['menu']
     tile = lambda k, v, p, s, kind, t: f'<li data-k="{k}"><span>' + (f'<video data-src="media/{v}.mp4" poster="media/app/{p}.jpg" muted loop playsinline preload="none"></video>' if v else im(p)) + f'<b>{s}</b><em>{kind}</em></span>{t}</li>'
-    btn = lambda c, a, t, kind, k, p, lab, say: f'<li><button type="button" data-d="{c}"{f" data-k={chr(34)}{k}{chr(34)}" if k else ""} data-l="{lab}" aria-label="{say}"><i>{a}</i>' + (im(p) if p else f'<span class="wk-i">{ico("cam")}</span>') + f'<b>{t}</b><em>{kind}</em></button></li>'
+    btn = lambda c, a, t, kind, k, p, lab, say: f'<li><button type="button" data-d="{c}"{f" data-k={chr(34)}{k}{chr(34)}" if k else ""} data-l="{lab}"><i>{a}</i> ' + (im(p) if p else f'<span class="wk-i">{ico("cam")}</span>') + f' <b>{t}</b> <em>{kind}</em>{nazev(say) if p else ""}</button></li>'
     todo = lambda c: f'<div class="scr todo" data-s="{c}"><p class="todo-h">{d["todo"][0]}</p><p class="todo-n">{d["todo"][1]}</p><ol>' + ''.join(f'<li><b>{a}</b><span>{b}</span></li>' for a, b in d['todo'][2]) + '</ol></div>'
     scr = [reel(x[1], x[2], x[3], x[4], x[5], d['sponsored'], i == 0) if x[0] == 'reel' else todo(x[1]) if x[0] == 'todo' else ig(x[1], x[2], x[3]) for i, x in enumerate(d['phone'])]
     nl, first = '\n', d['days'][0]
@@ -81,7 +84,7 @@ def day(l):
           <ol class="wk">
 {nl.join('            ' + btn(*x) for x in d['days'])}
           </ol>
-          <button class="wk-ad" type="button" data-d="ad" data-k="ad" data-l="{d['ad'][2]}" aria-label="{d['ad'][0]} {d['ad'][1]}"><b>{d['ad'][0]}</b><em>{d['ad'][1]}</em></button>
+          <button class="wk-ad" type="button" data-d="ad" data-k="ad" data-l="{d['ad'][2]}"><b>{d['ad'][0]}</b> <em>{d['ad'][1]}</em></button>
         </div>
       </div>
 

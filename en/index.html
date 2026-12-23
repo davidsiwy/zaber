@@ -36,7 +36,7 @@
 :root{
   --black:#000;--panel:#101312;--line:#232726;--mute:#a3a9a6;
   --paper:#f3f5f3;--ink-mute:#555b58;--rule:#dfe3e0;
-  --rec:#e0352b;--focus:#CFE0F0;--copper:#137A60;--copper-text:#3FB592;--copper-ink:#0B5C47;
+  --rec:#d42f25;--focus:#CFE0F0;--copper:#137A60;--copper-text:#3FB592;--copper-ink:#0B5C47;
   --dm:radial-gradient(110% 150% at 14% 0%,#fff 16%,rgba(255,255,255,0) 62%),linear-gradient(112deg,#F4F9FF 0%,#D6E4F2 34%,#F1EAFF 58%,#DAF1EA 82%,#fff 100%);
   --cu:radial-gradient(120% 170% at 92% -24%,rgba(127,214,187,.46),rgba(127,214,187,0) 56%),linear-gradient(135deg,#0A4134 0%,#0F5E4A 55%,#126A54 100%);
   --wrap:1180px;--pad:clamp(20px,4vw,40px);--sec:clamp(64px,8vw,112px);
@@ -1285,15 +1285,15 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});})();
           </div>
           <p class="app-h2">This week</p>
           <ol class="wk">
-            <li><button type="button" data-d="po" data-k="reel" data-l="Monday 7 PM, reel" aria-label="Monday 7 PM: reel Forest Spa in Prague"><i>Mon</i><img src="/media/app/en-t-forest.jpg" alt="" width="320" height="400"><b>7:00 PM</b><em>Reel</em></button></li>
-            <li><button type="button" data-d="ut" data-l="Tuesday, what to film" aria-label="Tuesday: what to film next"><i>Tue</i><span class="wk-i"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2.4" y="5.2" width="10.2" height="9.6" rx="2.2"/><path d="m12.6 9 5-2.6v7.2l-5-2.6z"/></svg></span><b>Film</b><em>5 clips</em></button></li>
-            <li><button type="button" data-d="st" data-k="car" data-l="Wednesday 6:30 PM, carousel" aria-label="Wednesday 6:30 PM: carousel The Table Can Wait"><i>Wed</i><img src="/media/app/en-t-table.jpg" alt="" width="320" height="400"><b>6:30 PM</b><em>Carousel</em></button></li>
-            <li><button type="button" data-d="ct" data-k="car" data-l="Thursday 6:30 PM, carousel" aria-label="Thursday 6:30 PM: carousel Four hours, three rounds"><i>Thu</i><img src="/media/app/en-t-rounds.jpg" alt="" width="320" height="400"><b>6:30 PM</b><em>Carousel</em></button></li>
-            <li><button type="button" data-d="pa" data-k="reel" data-l="Friday 7 PM, reel" aria-label="Friday 7 PM: reel Before Dark"><i>Fri</i><img src="/media/app/t-setmi.jpg" alt="" width="320" height="400"><b>7:00 PM</b><em>Reel</em></button></li>
-            <li><button type="button" data-d="so" data-k="car" data-l="Saturday 6:30 PM, carousel" aria-label="Saturday 6:30 PM: carousel Four Quiet Hours in Prague"><i>Sat</i><img src="/media/app/en-t-quiet.jpg" alt="" width="320" height="400"><b>6:30 PM</b><em>Carousel</em></button></li>
-            <li><button type="button" data-d="ne" data-k="car" data-l="Sunday 7 PM, carousel" aria-label="Sunday 7 PM: carousel For a Friend with Everything"><i>Sun</i><img src="/media/app/en-t-friend.jpg" alt="" width="320" height="400"><b>7:00 PM</b><em>Carousel</em></button></li>
+            <li><button type="button" data-d="po" data-k="reel" data-l="Monday 7 PM, reel"><i>Mon</i> <img src="/media/app/en-t-forest.jpg" alt="" width="320" height="400"> <b>7:00 PM</b> <em>Reel</em><span class="sr">: Forest Spa in Prague</span></button></li>
+            <li><button type="button" data-d="ut" data-l="Tuesday, what to film"><i>Tue</i> <span class="wk-i"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2.4" y="5.2" width="10.2" height="9.6" rx="2.2"/><path d="m12.6 9 5-2.6v7.2l-5-2.6z"/></svg></span> <b>Film</b> <em>5 clips</em></button></li>
+            <li><button type="button" data-d="st" data-k="car" data-l="Wednesday 6:30 PM, carousel"><i>Wed</i> <img src="/media/app/en-t-table.jpg" alt="" width="320" height="400"> <b>6:30 PM</b> <em>Carousel</em><span class="sr">: The Table Can Wait</span></button></li>
+            <li><button type="button" data-d="ct" data-k="car" data-l="Thursday 6:30 PM, carousel"><i>Thu</i> <img src="/media/app/en-t-rounds.jpg" alt="" width="320" height="400"> <b>6:30 PM</b> <em>Carousel</em><span class="sr">: Four hours, three rounds</span></button></li>
+            <li><button type="button" data-d="pa" data-k="reel" data-l="Friday 7 PM, reel"><i>Fri</i> <img src="/media/app/t-setmi.jpg" alt="" width="320" height="400"> <b>7:00 PM</b> <em>Reel</em><span class="sr">: Before Dark</span></button></li>
+            <li><button type="button" data-d="so" data-k="car" data-l="Saturday 6:30 PM, carousel"><i>Sat</i> <img src="/media/app/en-t-quiet.jpg" alt="" width="320" height="400"> <b>6:30 PM</b> <em>Carousel</em><span class="sr">: Four Quiet Hours in Prague</span></button></li>
+            <li><button type="button" data-d="ne" data-k="car" data-l="Sunday 7 PM, carousel"><i>Sun</i> <img src="/media/app/en-t-friend.jpg" alt="" width="320" height="400"> <b>7:00 PM</b> <em>Carousel</em><span class="sr">: For a Friend with Everything</span></button></li>
           </ol>
-          <button class="wk-ad" type="button" data-d="ad" data-k="ad" data-l="All week, ad" aria-label="This Is Still Prague ad for the whole week"><b>This Is Still Prague</b><em>ad for the whole week</em></button>
+          <button class="wk-ad" type="button" data-d="ad" data-k="ad" data-l="All week, ad"><b>This Is Still Prague</b> <em>ad for the whole week</em></button>
         </div>
       </div>
 
@@ -1456,7 +1456,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});})();
     <div class="stage" data-stage>
       <figure class="st-raw">
         <div class="frame">
-          <video src="/media/raw.mp4" poster="/media/raw.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Raw, unedited footage"></video>
+          <video data-src="/media/raw.mp4" data-poster="/media/raw.jpg" muted loop playsinline preload="none" aria-label="Raw, unedited footage"></video>
           <div class="hud" aria-hidden="true">
             <span class="hud-rec"><i></i><b data-tc>00:00</b></span>
             <span class="hud-focus"></span>
@@ -1484,7 +1484,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});})();
       <figure class="st-fin">
         <div class="vf">
           <div class="frame">
-            <video src="/media/en-vista-value.mp4" poster="/media/en-vista-value.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Finished gift voucher ad for Vista Resort"></video>
+            <video data-src="/media/en-vista-value.mp4" data-poster="/media/en-vista-value.jpg" muted loop playsinline preload="none" aria-label="Finished gift voucher ad for Vista Resort"></video>
             <button class="snd" type="button" aria-pressed="false">
               <svg class="on" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 6h2.5L8 3v10L4.5 10H2z" fill="currentColor"/><path d="M11 5.5l4 5M15 5.5l-4 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
               <svg class="off" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 6h2.5L8 3v10L4.5 10H2z" fill="currentColor"/><path d="M10.5 5.5a3.5 3.5 0 010 5M12.5 3.5a6.3 6.3 0 010 9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>

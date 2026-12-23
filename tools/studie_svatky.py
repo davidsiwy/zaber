@@ -16,7 +16,7 @@ def mrizka(ks, l):
         if not v: return f'<td class="no"><span>{"málo dat" if cs else "too little data"}</span></td>'
         p, ci, _ = v; a = min(1, abs(p) / 60) if abs(p) > ci else 0
         col = f'rgba(19,122,96,{.16 + .7 * a:.2f})' if p > 0 else f'rgba(214,120,72,{.16 + 1.3 * min(.5, abs(p) / 40):.2f})'
-        return f'<td{f" class=w" if p > 40 and a else ""} style="background:{col if a else "#f1f3f1"}">{pct(p, l)}</td>'
+        return f'<td style="background:{col if a else "#f1f3f1"}">{pct(p, l)}</td>'   # tmavé písmo má i na nejtmavší zelené kontrast přes 4,5
     hd = ''.join(f'<th scope="col">{x}</th>' for x in SL[i])
     # na mobilu se tabulka otočí: řádek = týden, sloupec = svátek
     r1 = ''.join(f'<tr><th scope="row">{JM[k][i]}</th>{"".join(cell(v) for v in S[k])}</tr>' for k in ks)

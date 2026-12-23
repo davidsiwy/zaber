@@ -36,7 +36,7 @@
 :root{
   --black:#000;--panel:#101312;--line:#232726;--mute:#a3a9a6;
   --paper:#f3f5f3;--ink-mute:#555b58;--rule:#dfe3e0;
-  --rec:#e0352b;--focus:#CFE0F0;--copper:#137A60;--copper-text:#3FB592;--copper-ink:#0B5C47;
+  --rec:#d42f25;--focus:#CFE0F0;--copper:#137A60;--copper-text:#3FB592;--copper-ink:#0B5C47;
   --dm:radial-gradient(110% 150% at 14% 0%,#fff 16%,rgba(255,255,255,0) 62%),linear-gradient(112deg,#F4F9FF 0%,#D6E4F2 34%,#F1EAFF 58%,#DAF1EA 82%,#fff 100%);
   --cu:radial-gradient(120% 170% at 92% -24%,rgba(127,214,187,.46),rgba(127,214,187,0) 56%),linear-gradient(135deg,#0A4134 0%,#0F5E4A 55%,#126A54 100%);
   --wrap:1180px;--pad:clamp(20px,4vw,40px);--sec:clamp(64px,8vw,112px);
@@ -1285,15 +1285,15 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});})();
           </div>
           <p class="app-h2">Tento týden</p>
           <ol class="wk">
-            <li><button type="button" data-d="po" data-k="reel" data-l="Pondělí 19:30, reel" aria-label="Pondělí 19:30: reel Osm minut od centra"><i>Po</i><img src="media/app/t-osm.jpg" alt="" width="320" height="400"><b>19:30</b><em>Reel</em></button></li>
-            <li><button type="button" data-d="ut" data-l="Úterý, co natočit" aria-label="Úterý: co natočit příště"><i>Út</i><span class="wk-i"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2.4" y="5.2" width="10.2" height="9.6" rx="2.2"/><path d="m12.6 9 5-2.6v7.2l-5-2.6z"/></svg></span><b>Natočit</b><em>5 záběrů</em></button></li>
-            <li><button type="button" data-d="st" data-k="car" data-l="Středa 20:30, karusel" aria-label="Středa 20:30: karusel Babička hlídá pět hodin"><i>St</i><img src="media/app/t-babicka.jpg" alt="" width="320" height="400"><b>20:30</b><em>Karusel</em></button></li>
-            <li><button type="button" data-d="ct" data-k="car" data-l="Čtvrtek 18:30, karusel" aria-label="Čtvrtek 18:30: karusel Stůl počká"><i>Čt</i><img src="media/app/t-stul.jpg" alt="" width="320" height="400"><b>18:30</b><em>Karusel</em></button></li>
-            <li><button type="button" data-d="pa" data-k="reel" data-l="Pátek 19:00, reel" aria-label="Pátek 19:00: reel Než se setmí"><i>Pá</i><img src="media/app/t-setmi.jpg" alt="" width="320" height="400"><b>19:00</b><em>Reel</em></button></li>
-            <li><button type="button" data-d="so" data-k="car" data-l="Sobota 19:00, karusel" aria-label="Sobota 19:00: karusel Rozpis na čtyři hodiny"><i>So</i><img src="media/app/t-rozpis.jpg" alt="" width="320" height="400"><b>19:00</b><em>Karusel</em></button></li>
-            <li><button type="button" data-d="ne" data-k="car" data-l="Neděle 19:00, karusel" aria-label="Neděle 19:00: karusel Místo kytky les"><i>Ne</i><img src="media/app/t-kytka.jpg" alt="" width="320" height="400"><b>19:00</b><em>Karusel</em></button></li>
+            <li><button type="button" data-d="po" data-k="reel" data-l="Pondělí 19:30, reel"><i>Po</i> <img src="media/app/t-osm.jpg" alt="" width="320" height="400"> <b>19:30</b> <em>Reel</em><span class="sr">: Osm minut od centra</span></button></li>
+            <li><button type="button" data-d="ut" data-l="Úterý, co natočit"><i>Út</i> <span class="wk-i"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2.4" y="5.2" width="10.2" height="9.6" rx="2.2"/><path d="m12.6 9 5-2.6v7.2l-5-2.6z"/></svg></span> <b>Natočit</b> <em>5 záběrů</em></button></li>
+            <li><button type="button" data-d="st" data-k="car" data-l="Středa 20:30, karusel"><i>St</i> <img src="media/app/t-babicka.jpg" alt="" width="320" height="400"> <b>20:30</b> <em>Karusel</em><span class="sr">: Babička hlídá pět hodin</span></button></li>
+            <li><button type="button" data-d="ct" data-k="car" data-l="Čtvrtek 18:30, karusel"><i>Čt</i> <img src="media/app/t-stul.jpg" alt="" width="320" height="400"> <b>18:30</b> <em>Karusel</em><span class="sr">: Stůl počká</span></button></li>
+            <li><button type="button" data-d="pa" data-k="reel" data-l="Pátek 19:00, reel"><i>Pá</i> <img src="media/app/t-setmi.jpg" alt="" width="320" height="400"> <b>19:00</b> <em>Reel</em><span class="sr">: Než se setmí</span></button></li>
+            <li><button type="button" data-d="so" data-k="car" data-l="Sobota 19:00, karusel"><i>So</i> <img src="media/app/t-rozpis.jpg" alt="" width="320" height="400"> <b>19:00</b> <em>Karusel</em><span class="sr">: Rozpis na čtyři hodiny</span></button></li>
+            <li><button type="button" data-d="ne" data-k="car" data-l="Neděle 19:00, karusel"><i>Ne</i> <img src="media/app/t-kytka.jpg" alt="" width="320" height="400"> <b>19:00</b> <em>Karusel</em><span class="sr">: Místo kytky les</span></button></li>
           </ol>
-          <button class="wk-ad" type="button" data-d="ad" data-k="ad" data-l="Celý týden, reklama" aria-label="Reklama Není to Šumava na celý týden"><b>Reklama Není to Šumava</b><em>na celý týden</em></button>
+          <button class="wk-ad" type="button" data-d="ad" data-k="ad" data-l="Celý týden, reklama"><b>Reklama Není to Šumava</b> <em>na celý týden</em></button>
         </div>
       </div>
 
@@ -1456,7 +1456,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});})();
     <div class="stage" data-stage>
       <figure class="st-raw">
         <div class="frame">
-          <video src="media/raw.mp4" poster="media/raw.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Surové záběry z natáčení bez úprav"></video>
+          <video data-src="media/raw.mp4" data-poster="media/raw.jpg" muted loop playsinline preload="none" aria-label="Surové záběry z natáčení bez úprav"></video>
           <div class="hud" aria-hidden="true">
             <span class="hud-rec"><i></i><b data-tc>00:00</b></span>
             <span class="hud-focus"></span>
@@ -1484,7 +1484,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});})();
       <figure class="st-fin">
         <div class="vf">
           <div class="frame">
-            <video src="media/vouchery.mp4" poster="media/g-vouchery.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Hotová reklama na vánoční vouchery Vista Resortu"></video>
+            <video data-src="media/vouchery.mp4" data-poster="media/g-vouchery.jpg" muted loop playsinline preload="none" aria-label="Hotová reklama na vánoční vouchery Vista Resortu"></video>
             <button class="snd" type="button" aria-pressed="false">
               <svg class="on" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 6h2.5L8 3v10L4.5 10H2z" fill="currentColor"/><path d="M11 5.5l4 5M15 5.5l-4 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
               <svg class="off" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 6h2.5L8 3v10L4.5 10H2z" fill="currentColor"/><path d="M10.5 5.5a3.5 3.5 0 010 5M12.5 3.5a6.3 6.3 0 010 9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>

@@ -118,8 +118,8 @@ EN_ADS = [('en-vista-value', 'Buy voucher', 'Gift voucher sales', 'One voucher, 
           ('en-vista-me-time', 'Buy voucher', 'Gift voucher sales', 'Time for yourself'),
           ('en-vista-sport', 'Buy voucher', 'Gift voucher sales', 'For the athlete')]
 ARROW = '<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M5 2.5L9.5 7 5 11.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>'
-must('<video src="/media/vouchery.mp4" poster="/media/g-vouchery.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Finished Christmas voucher ad for Vista Resort">',
-     '<video src="/media/en-vista-value.mp4" poster="/media/en-vista-value.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Finished gift voucher ad for Vista Resort">')
+must('<video data-src="/media/vouchery.mp4" data-poster="/media/g-vouchery.jpg" muted loop playsinline preload="none" aria-label="Finished Christmas voucher ad for Vista Resort">',
+     '<video data-src="/media/en-vista-value.mp4" data-poster="/media/en-vista-value.jpg" muted loop playsinline preload="none" aria-label="Finished gift voucher ad for Vista Resort">')
 # The three phones in the ads card: English pieces, and Magu, where nothing is written in the picture.
 def mini(f, who): return f'<div class="mini"><video data-src="/media/{f}.mp4" data-poster="/media/{f}.jpg" muted loop playsinline preload="none"></video><p><i></i><span><b>{who}</b><small>Sponsored</small></span></p></div>'
 s, n = re.subn(r'<div class="bo-v bo-3" aria-hidden="true">.*?</div></div>(?=\s*</div>)', lambda m: '<div class="bo-v bo-3" aria-hidden="true">' + mini('g-magu-julie', 'magu.co') + mini('en-vista-me-time', 'vistaresort') + mini('en-vista-couples', 'vistaresort') + '</div>', s, count=1, flags=re.S); assert n
