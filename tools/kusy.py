@@ -49,7 +49,7 @@ def heat(lang):
     rows = ''.join(f'<tr><th scope="row"><b>{dny[d]}</b><i>{dny[d][:2]}</i></th>{"".join(cell(d, t, h[d][t]) for t in range(24))}</tr>' for d in range(7))
     cap = 'Zhlédnutí podle dne a hodiny zveřejnění proti obvyklému příspěvku téhož profilu' if lang == 'cs' else 'Views by day and hour of posting compared with the usual post of the same profile'
     leg = ('méně', 'víc než obvykle') if lang == 'cs' else ('fewer', 'more than usual')
-    return f'<div class="heat"><table><caption>{cap}</caption><thead><tr><td></td>{hd}</tr></thead><tbody>{rows}</tbody></table><p class="leg"><span>{leg[0]}</span><i></i><span>{leg[1]}</span></p></div>'
+    return f'<div class="heat"><table class="hm"><caption>{cap}</caption><thead><tr><td></td>{hd}</tr></thead><tbody>{rows}</tbody></table><p class="leg"><span>{leg[0]}</span><i></i><span>{leg[1]}</span></p></div>'
 
 
 def bars2(rows, lang, note=None, d=0):
