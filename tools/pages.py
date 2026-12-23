@@ -223,10 +223,11 @@ def tables(x):
         names = [re.sub(r'<[^>]+>', '', h) for h in re.findall(r'<t[hd][^>]*>(.*?)</t[hd]>', head.group(1), re.S)]; rows = re.findall(r'<tr[^>]*>(.*?)</tr>', t[head.end():], re.S)
         cells = [[re.sub(r'<[^>]+>', '', c) for c in re.findall(r'<t[hd][^>]*>(.*?)</t[hd]>', r, re.S)] for r in rows]; wide = sum(max((len(r[i]) for r in cells if i < len(r)), default=0) for i in range(len(names)))
         if wide <= 38 and len(names) <= 3: return t.replace('<table>', '<table class="sm">', 1)
+        kratky = [len(names[i]) <= 22 and all(len(r[i]) <= 14 for r in cells if i < len(r)) for i in range(len(names))]  # celý sloupec krátký: název a hodnota na jednom řádku
         def row(r):
-            k = iter(names); first = [True]
+            k = iter(zip(names, kratky)); first = [True]
             def cell(c):
-                n = next(k, ''); x = re.sub(r'<[^>]+>', '', c.group(2)); cl = 't' if first[0] and '<th' not in r.group(2) else 'n' if c.group(1) == 'th' and re.match(r'[\d<>≥≤]', x) else 'k' if c.group(1) == 'td' and len(x) <= 14 and len(n) <= 22 else ''
+                n, kr = next(k, ('', False)); x = re.sub(r'<[^>]+>', '', c.group(2)); cl = 't' if first[0] and '<th' not in r.group(2) else 'n' if c.group(1) == 'th' and re.match(r'[\d<>≥≤]', x) else 'k' if c.group(1) == 'td' and kr else ''
                 first[0] = False; return f'<{c.group(1)} data-h="{html.escape(n, quote=True)}"' + (f' class="{cl}"' if cl else '') + f'>{c.group(2)}</{c.group(1)}>'
             return r.group(1) + re.sub(r'<(t[hd])[^>]*>(.*?)</\1>', cell, r.group(2), flags=re.S) + '</tr>'
         return t[:head.end()].replace('<table>', '<table class="st">', 1) + re.sub(r'(<tr[^>]*>)(.*?)</tr>', row, t[head.end():], flags=re.S)
@@ -321,7 +322,8 @@ def link(slug, text):
 
 
 HUB = {
-    'cs': dict(groups=[('obor', 'obory', 'Podle oboru', 'Co natočit, na co reklamu pustit a kolik verzí mít, pro každý obor zvlášť.'),
+    'cs': dict(groups=[('obordata', 'obory-data', 'Co funguje ve vašem oboru', 'Skutečné příspěvky firem ze stejného oboru, videa k natočení, popisky a běžná čísla.'),
+                       ('obor', 'obory', 'Reklama podle oboru', 'Co natočit, na co reklamu pustit a kolik verzí mít, pro každý obor zvlášť.'),
                        ('navod', 'navody', 'Jak na to', 'Reklama, Reels, natáčení a střih krok za krokem.'),
                        ('seznam', 'seznamy', 'K okamžitému použití', 'Popisky, hashtagy, nápady a kalendář. Zkopírujete a máte hotovo.'),
                        ('delka', 'formaty', 'Formáty a délky', 'Rozměry, délky a co kam patří.'),
@@ -332,7 +334,8 @@ HUB = {
                desc='Jak natočit a sestříhat reklamní video, které prodává, a kolik stojí reklama na Facebooku a Instagramu. Z kampaní za přes 300 milionů korun.',
                lead='Co natočit, jak to sestříhat a kolik to stojí. Všechno vychází z kampaní Vista Resortu, Taskeru a e-shopu Magu, do kterých šlo přes 300 milionů korun, a z tisíců videí, která jsme proměřili.',
                find='Hledejte v návodech, třeba kadeřnictví nebo cena', none='Nic takového tu zatím není. Zkuste kratší slovo.'),
-    'en': dict(groups=[('obor', 'obory', 'By industry', 'What to film, what to promote and how many versions you need, for each business.'),
+    'en': dict(groups=[('obordata', 'obory-data', 'What works in your industry', 'Real posts by businesses like yours, videos to film, captions and normal numbers.'),
+                       ('obor', 'obory', 'Ads by industry', 'What to film, what to promote and how many versions you need, for each business.'),
                        ('navod', 'navody', 'How to', 'Ads, Reels, filming and editing step by step.'),
                        ('seznam', 'seznamy', 'Ready to use', 'Captions, hashtags, ideas and a calendar. Copy and you are done.'),
                        ('delka', 'formaty', 'Formats and lengths', 'Sizes, lengths and what goes where.'),

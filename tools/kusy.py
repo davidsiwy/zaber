@@ -66,10 +66,25 @@ def tiles(rows):
     return '<div class="big">' + ''.join(f'<div><b>{a}</b><span>{b}</span></div>' for a, b in rows) + '</div>'
 
 
+FUNKCNI = 'you|the|a|an|to|and|of|your|my|our|all|modern|in|on|for|with|is|does|by|from|at'
+VLASTNI = {'BRAIDING HAIR INCLUDED': 'BRAIDING HAIR INCLUDED … $200 any size', '🎤🎶👉Sing & tap along': 'Sing & tap along to this iconic line'}
+
+
 def quote(s, lang, n=13):
-    """Začátek popisku, nejvýš pár slov, bez hashtagů."""
-    s = re.sub(r'[#@]\S+', '', html.unescape(s)); s = re.sub(r'\s+', ' ', s).strip(' .·•-_|')
-    w = s.split(' '); s = ' '.join(w[:n]) + ('…' if len(w) > n else '')
+    """Začátek popisku, nejvýš pár slov, bez hashtagů a jmen. Když to jde, končí celou větou."""
+    s = html.unescape(s)
+    for k, v in VLASTNI.items():
+        if s.startswith(k): s = v
+    s = re.sub(r'^\s*Replying to @\S+\s*', '', s); s = re.sub(r'@\w+_\w+\s?', '', s)
+    slovo = lambda m: m.group(1) + re.sub(r'(?<=[a-z])(?=[A-Z])', ' ', m.group(2))
+    s = re.sub(r'(\b(?:' + FUNKCNI + r') )[#@]([\w.]+)', slovo, s, flags=re.I)      # hashtag nebo profil uprostřed věty je normální slovo
+    s = re.sub(r'()#(\w+)(?=\s+[a-z])', slovo, s)
+    s = re.sub(r'(?<=\S)\s*[#@].*$', '', s, flags=re.S) if not re.match(r'\s*[#@]', s) else ''
+    s = re.sub(r'(?<=\d)["”]', '″', s); s = re.sub(r'^["“”]([^"“”]+)["“”]', r'\1', s); s = re.sub(r'["“”]([^"“”]*)["“”]', r'‘\1’', s); s = re.sub(r'["“”]', '', s)
+    s = re.sub(r'\s+', ' ', s).strip(' .·•-_|'); w = s.split(' ')
+    if len(w) > n:
+        konec = [i for i in range(2, n) if re.search(r'[.!?…]+[’)]?$', w[i]) or not re.search(r'[\w&–—+=/|-]', w[i]) or re.search(r'\w[^\w\s.,!?’\'″%$&…:;()/-]+$', w[i])]
+        s = ' '.join(w[:konec[-1] + 1]).rstrip(' .') if konec else ' '.join(w[:n]).rstrip(' ,;:') + '…'
     return f'„{esc(s)}“' if lang == 'cs' else f'“{esc(s)}”'
 
 
@@ -83,6 +98,11 @@ def examples(obor, idx, lang, text=None):
         views = f'{big(p, lang)} {"zhlédnutí" if lang == "cs" else "views"}'
         out += f'<li><a href="{esc(url)}" target="_blank" rel="noopener nofollow"><b>{m}</b><span><strong>{esc(pn)}</strong>{q if len(q) > 6 else ""}<small>{views}, {dur}\u00a0s</small></span></a></li>'
     return f'<ul class="exs" lang="en">{out}</ul>'
+
+
+def sablona(src, alt, text, w, h, popis=''):
+    """Šablona ke stažení. Na výšku je obrázek malý a vedle něj popis."""
+    return f'<figure class="sab{" v" if h > w else ""}"><img src="/media/ke-stazeni/{src}" alt="{esc(alt)}" width="{w}" height="{h}" loading="lazy"><figcaption>{popis}<a class="btn" href="/media/ke-stazeni/{src}" download>{text}</a></figcaption></figure>'
 
 
 def script(title, steps, lang):

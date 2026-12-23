@@ -2,9 +2,13 @@
 import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import pages
-import content_obory, content_navody, content_data, content_en, studie, slovnik, seznamy, napady, pojmy, pojmy2, navody2, navody3, plan_cs, plan_en  # noqa: F401
+import content_obory, content_navody, content_data, content_en, studie, slovnik, seznamy, napady, pojmy, pojmy2, navody2, navody3, obory1, obory2, obory3, obory4, plan_cs, plan_en  # noqa: F401
 for u in pages.finish():
     print(u)
+_vse = {p['slug'].split('/')[-1] for p in pages.REGISTRY}
+for p in pages.REGISTRY:
+    ch = [r for r in p['rel'] if r.split('/')[-1] not in _vse]
+    if ch: print('chybí rel:', p['slug'], ch)
 import pravni; pravni.run()  # podmínky, ochrana údajů, mazání dat, 404
 import csp  # bezpečnostní politika do všech stránek, viz tools/csp.py
 print('CSP:', len(csp.run()), 'stránek upraveno')

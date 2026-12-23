@@ -4,7 +4,34 @@
 
 > Reklo turns a website address or phone footage into video ads, Reels and carousels, scores each one before launch and writes the script for the next shoot. Plans from $89 a month, the first video and carousel are free.
 
-## Podle oboru
+## Co funguje ve vašem oboru
+
+- [Restaurace na Instagramu a TikToku](https://reklo.cz/restaurace-na-instagramu/): Co opravdu funguje restauracím na Instagramu a TikToku. Rozbor 17 497 příspěvků od 868 podniků, pět videí k natočení, popisky a běžná čísla.
+- [Kavárna na Instagramu a TikToku](https://reklo.cz/kavarna-na-instagramu/): Co přidávat na Instagram kavárny. Rozbor 2 262 příspěvků od 139 kaváren: objednávky, baristé, matcha a pět videí, která natočíte za pultem.
+- [Bar na Instagramu a TikToku](https://reklo.cz/bar-na-instagramu/): Bar na Instagramu a TikToku. Rozbor 2 411 příspěvků od 137 barů: proč nefungují pozvánky na dnešní večer, co natočit místo nich a co dát do reklamy.
+- [Pekárna a cukrárna na Instagramu](https://reklo.cz/pekarna-na-instagramu/): Co přidávat na Instagram pekárny nebo cukrárny. Rozbor 2 726 příspěvků od 138 podniků: proč nefunguje „naše oblíbené“ a co natočit místo toho.
+- [Zmrzlinárna na Instagramu](https://reklo.cz/zmrzlinarna-na-instagramu/): Zmrzlinárna na Instagramu a TikToku: rozbor 2 357 příspěvků od 106 podniků. Co se rozjelo, proč nefunguje „chuť na něco sladkého“ a videa na sezónu.
+- [Řeznictví, sýrárna nebo vinotéka na Instagramu](https://reklo.cz/prodejna-potravin-na-instagramu/): Co přidávat na Instagram řeznictví, sýrárny, vinotéky nebo farmářské prodejny. Rozbor 1 766 příspěvků od 95 obchodů, videa a popisky k použití.
+- [Kadeřnictví a barbershop na Instagramu](https://reklo.cz/kadernictvi-na-instagramu/): Kadeřnictví a barbershop na Instagramu: rozbor 4 986 příspěvků od 269 salonů. Proč slovo proměna ubírá zhlédnutí a co místo toho opravdu táhne.
+- [Kosmetický salon na Instagramu](https://reklo.cz/kosmeticky-salon-na-instagramu/): Kosmetický salon na Instagramu a TikToku: rozbor 4 654 příspěvků od 243 salonů. Co řeší klientky, co je baví a pět videí, která natočíte za hodinu.
+- [Nehtové studio na Instagramu](https://reklo.cz/nehtove-studio-na-instagramu/): Nehtové studio na Instagramu: rozbor 886 příspěvků od 50 studií. Proč galerie hotových nehtů nestačí, co zabralo a pět videí z jedné směny.
+- [Masáže a wellness na Instagramu](https://reklo.cz/masaze-a-wellness-na-instagramu/): Masáže, fyzioterapie a wellness na Instagramu: rozbor 1 889 příspěvků od 81 provozů. Proč fungují návody domů a co v reklamě neslibovat.
+- [Tetovací studio na Instagramu](https://reklo.cz/tetovaci-studio-na-instagramu/): Tetovací studio na Instagramu a TikToku: rozbor 2 833 příspěvků od 130 studií. Proč fotka hotové kérky nestačí a pět videí, která natočíte za směnu.
+- [Fitness a posilovna na Instagramu](https://reklo.cz/fitness-na-instagramu/): Fitness, posilovna nebo trenér na Instagramu: rozbor 2 774 příspěvků od 174 klubů. Co přitáhne začátečníky, co je odradí, videa a popisky.
+- [Autobazar a prodej aut na Instagramu](https://reklo.cz/autobazar-na-instagramu/): Autobazar a prodejce aut na Instagramu: rozbor 8 029 příspěvků od 330 firem. Proč inzerát nestačí, co se rozjelo a pět videí, která natočíte na dvoře.
+- [Autoservis na Instagramu](https://reklo.cz/autoservis-na-instagramu/): Autoservis, lakovna a detailing na Instagramu: rozbor 6 542 příspěvků od 252 dílen. Co lidi baví, co je odradí a na co má smysl pustit reklamu.
+- [Butik a obchod s oblečením na Instagramu](https://reklo.cz/butik-na-instagramu/): Butik, boty nebo společenské šaty na Instagramu: rozbor 6 589 příspěvků od 249 obchodů. Co prodává lépe než figurína a pět videí z jednoho odpoledne.
+- [Malý obchod na Instagramu](https://reklo.cz/maly-obchod-na-instagramu/): Malý obchod na Instagramu a TikToku: rozbor 7 703 příspěvků od 345 obchodů. Proč nefunguje „nově skladem“ a co natočit s tím, co máte na pultu.
+- [Zubní ordinace na Instagramu](https://reklo.cz/zubni-ordinace-na-instagramu/): Zubní ordinace a ortodoncie na Instagramu: rozbor 1 450 příspěvků od 73 ordinací. Proč úsměvy z fotobanky nefungují a co natočit bez pacientů.
+- [Klinika a ordinace na Instagramu](https://reklo.cz/klinika-na-instagramu/): Klinika, rehabilitace nebo lékařská ordinace na Instagramu: rozbor 3 272 příspěvků od 114 pracovišť. Co pacienty zajímá a co v reklamě nesmí být.
+- [Sportovní klub na Instagramu](https://reklo.cz/sportovni-klub-na-instagramu/): Sportovní klub na Instagramu: rozbor 4 987 příspěvků od 282 klubů a sportovišť. Co přivede nové členy, proč výsledky nestačí a pět videí z tréninku.
+- [Kurzy, taneční a jazykové školy na Instagramu](https://reklo.cz/kurzy-na-instagramu/): Taneční škola, jazyky nebo řemeslný kurz na Instagramu: rozbor 1 387 příspěvků od 76 škol. Co přivede nové lidi a proč nestačí „zapište se“.
+- [Hotel a penzion na Instagramu](https://reklo.cz/hotel-na-instagramu/): Hotel, penzion nebo resort na Instagramu: rozbor 1 050 příspěvků od 71 ubytování. Proč nestačí krásný pokoj, co se rozjelo a pět videí k natočení.
+- [Zábavní podnik na Instagramu](https://reklo.cz/zabavni-podnik-na-instagramu/): Bowling, trampolíny, bruslení nebo úniková hra na Instagramu: rozbor 4 700 příspěvků od 272 podniků. Co lidi přiměje přijít a co jen přeskočí.
+- [Muzeum a galerie na Instagramu](https://reklo.cz/muzeum-na-instagramu/): Muzeum, galerie nebo science centrum na Instagramu: rozbor 2 706 příspěvků od 107 institucí. Co mají společného hity a proč nestačí pozvánka na výstavu.
+- [Farma na Instagramu a TikToku](https://reklo.cz/farma-na-instagramu/): Farma, ranč nebo sad na Instagramu a TikToku: rozbor 2 073 příspěvků od 77 farem. Co lidi baví, jak prodávat ze dvora a pět videí z jednoho dne.
+
+## Reklama podle oboru
 
 - [Reklamní videa pro restaurace a kavárny](https://reklo.cz/reklamni-videa-pro-restaurace/): Jak natočit reklamu pro restauraci nebo kavárnu, která přivede hosty. Co natočit na telefon, jak dlouhé video udělat a na co ho pustit. Ukázky skutečných reklam.
 - [Reklamní videa pro salony, kadeřnictví a wellness](https://reklo.cz/reklamni-videa-pro-salony/): Jak natočit reklamu pro kosmetický salon, kadeřnictví nebo wellness, která zaplní volné termíny. Co natočit na telefon, proměna před a po a co v reklamě nedělat.
@@ -97,7 +124,34 @@
 - [PPC reklama: co to je a kde začít](https://reklo.cz/ppc-reklama/): PPC je reklama, za kterou platíte až po kliknutí. Rozdíl mezi Googlem, Sklikem a Metou, kolik stojí klik a jak si vybrat první kampaň pro malou firmu.
 - [Influencer: kdo to je a kdy se vyplatí malé firmě](https://reklo.cz/influencer/): Kdo je influencer, kolik stojí spolupráce s mikroinfluencerem, jak poznat koupené sledující a zpráva, kterou mu můžete poslat. Pro malé firmy.
 
-## By industry (English)
+## What works in your industry (English)
+
+- [Restaurant marketing ideas for social media](https://reklo.cz/en/restaurant-marketing-ideas/): Restaurant marketing ideas for social media based on 17,497 posts by 868 restaurants: what took off, what lowers views, five videos to film and captions.
+- [Coffee shop marketing ideas for social media](https://reklo.cz/en/coffee-shop-marketing-ideas/): Coffee shop marketing ideas for social media from 2,262 posts by 139 cafes: odd orders, barista humor, matcha and five videos to film behind the counter.
+- [Bar marketing ideas for social media](https://reklo.cz/en/bar-marketing-ideas/): Bar marketing ideas from 2,411 posts by 137 bars and clubs: why invitations for tonight fall flat, what to film instead and what is worth advertising.
+- [Bakery marketing ideas for social media](https://reklo.cz/en/bakery-marketing-ideas/): Bakery marketing ideas for social media from 2,726 posts by 138 bakeries: why "our favorite" falls flat, five videos to film and what belongs in an ad.
+- [Ice cream shop marketing ideas](https://reklo.cz/en/ice-cream-shop-marketing-ideas/): Ice cream shop marketing ideas based on 2,357 posts by 106 shops: what went viral, why "craving something sweet" does not work and videos for the season.
+- [Grocery and specialty food store marketing ideas](https://reklo.cz/en/grocery-store-marketing-ideas/): Marketing ideas for butchers, delis, wine shops and local grocery stores from 1,766 posts by 95 stores: what gets views, five videos and captions.
+- [Hair salon marketing ideas for social media](https://reklo.cz/en/hair-salon-marketing-ideas/): Hair salon marketing ideas from 4,986 posts by 269 salons and barbershops: why "transformation" lowers views, what works instead and videos to film.
+- [Beauty salon marketing ideas for social media](https://reklo.cz/en/beauty-salon-marketing-ideas/): Beauty salon and spa marketing ideas from 4,654 posts by 243 salons: what clients worry about, what makes them laugh and five videos to film in an hour.
+- [Nail salon marketing ideas for social media](https://reklo.cz/en/nail-salon-marketing-ideas/): Nail salon marketing ideas from 886 posts by 50 salons: why a gallery of finished nails is not enough, what worked and five videos from one shift.
+- [Massage and spa marketing ideas](https://reklo.cz/en/massage-and-spa-marketing-ideas/): Massage therapy and spa marketing ideas from 1,889 posts by 81 businesses: why home tutorials win, five videos to film and what not to promise in an ad.
+- [Tattoo shop marketing ideas for social media](https://reklo.cz/en/tattoo-shop-marketing-ideas/): Tattoo shop marketing ideas from 2,833 posts by 130 studios: why finished pieces are not enough, what clients want to know and five videos per shift.
+- [Gym marketing ideas for social media](https://reklo.cz/en/gym-marketing-ideas/): Gym marketing ideas for social media from 2,774 posts by 174 gyms and studios: what draws beginners in, what scares them off and five videos to film.
+- [Car dealership marketing ideas for social media](https://reklo.cz/en/car-dealership-marketing-ideas/): Car dealership marketing ideas for social media from 8,029 posts by 330 dealers: why a listing is not enough, what took off and five videos to film.
+- [Auto repair shop marketing ideas](https://reklo.cz/en/auto-repair-shop-marketing-ideas/): Auto repair shop marketing ideas from 6,542 posts by 252 repair, body and detailing shops: what people watch, what puts them off and what to advertise.
+- [Boutique marketing ideas for social media](https://reklo.cz/en/boutique-marketing-ideas/): Boutique marketing ideas from 6,589 posts by 249 clothing stores: what beats a mannequin, why "new arrivals" is not enough and five videos to film.
+- [Retail store marketing ideas for social media](https://reklo.cz/en/retail-store-marketing-ideas/): Retail store marketing ideas from 7,703 posts by 345 small shops: why "now available" falls flat and what to film with the things on your counter.
+- [Dental marketing ideas for social media](https://reklo.cz/en/dental-marketing-ideas/): Dental marketing ideas from 1,450 posts by 73 dental and orthodontic offices: why smiles do not get views, what patients ask and videos without patients.
+- [Medical practice marketing ideas for social media](https://reklo.cz/en/medical-practice-marketing-ideas/): Medical practice marketing ideas from 3,272 posts by 114 clinics: what patients want to see, what to leave out of ads and videos that need no patients.
+- [Sports club marketing ideas for social media](https://reklo.cz/en/sports-club-marketing-ideas/): Sports club marketing ideas from 4,987 posts by 282 clubs and venues: what brings new members, why match results are not enough and five videos to film.
+- [Dance studio and class marketing ideas](https://reklo.cz/en/dance-studio-marketing-ideas/): Dance studio, language school and workshop marketing ideas from 1,387 posts by 76 schools: what brings new students and why "enroll now" is not enough.
+- [Hotel marketing ideas for social media](https://reklo.cz/en/hotel-marketing-ideas/): Hotel marketing ideas for social media from 1,050 posts by 71 hotels, inns and resorts: why a pretty room is not enough, what took off and what to film.
+- [Entertainment venue marketing ideas](https://reklo.cz/en/entertainment-venue-marketing-ideas/): Bowling alley, trampoline park, rink and escape room marketing ideas from 4,700 posts by 272 venues: what makes people come and what they just skip.
+- [Museum marketing ideas for social media](https://reklo.cz/en/museum-marketing-ideas/): Museum marketing ideas from 2,706 posts by 107 museums and galleries: what the hits share, why "coming soon" falls flat and five videos to film.
+- [Farm marketing ideas for social media](https://reklo.cz/en/farm-marketing-ideas/): Farm marketing ideas from 2,073 posts by 77 farms, ranches and orchards: what people love to watch, how to sell from the farm and five videos to film.
+
+## Ads by industry (English)
 
 - [Video ads for restaurants and cafes](https://reklo.cz/en/video-ads-for-restaurants/): How to make a restaurant or cafe video ad that fills tables. What to film on your phone, how long it should be and what to promote. Real ad examples.
 - [Video ads for salons and spas](https://reklo.cz/en/video-ads-for-salons/): How to make a video ad for a beauty salon, hair salon or spa that fills empty slots. What to film on your phone, before and after, and what to avoid.

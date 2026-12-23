@@ -1,12 +1,8 @@
 """Návody, třetí část: Meta Business Suite, Správce reklam, CapCut, AI video, video z fotek, Reels, agentura, scénáře, propagace příspěvku, rozměry, příklady reklam."""
-from kusy import calc, copylist, bars2
+from kusy import calc, copylist, bars2, sablona
 from pages import ul, ol
 from pojmy import tab
 from navody2 import n
-
-
-def sablona(src, alt, text, w, h):
-    return f'<figure class="sab"><img src="/media/ke-stazeni/{src}" alt="{alt}" width="{w}" height="{h}" loading="lazy"><figcaption><a class="btn" href="/media/ke-stazeni/{src}" download>{text}</a></figcaption></figure>'
 
 
 # ------------------------------------------------------------------ Meta Business Suite
@@ -129,7 +125,7 @@ n('cs', 'instagram-reels', 'Instagram Reels: co to je, jak je přidat a nastavit
 <h2>Proč Reels nemají zhlédnutí</h2>
 {ul(['<b>Nic se v nich neděje.</b> Sestřih hezkých záběrů lidé přejedou, protože není na co čekat.', '<b>Začínají pozdě.</b> První dvě vteřiny jsou logo nebo nádech.', '<b>Mají vodoznak z TikToku.</b> Taková videa Instagram doporučuje méně.', '<b>Chtějí něco od lidí.</b> „Sledujte nás“ a „odkaz v biu“ jdou ruku v ruce s menším počtem zhlédnutí.'])}
 <h2>Kolik zhlédnutí je normálních</h2>
-<p>U místních firem na TikToku, kde máme data, má běžný příspěvek typicky několik set až pár tisíc zhlédnutí a jeden z mnoha vyskočí nad ostatní. Neporovnávejte se s cizími účty, ale se svým průměrem. Povedené video je takové, které má dvakrát víc než vaše obvyklé.</p>
+<p>Přesná čísla z Instagramu nikdo nezveřejňuje. Na TikToku jsme prošli miliony příspěvků firem, většinou z USA, a obvyklý příspěvek aktivního profilu tam má podle oboru zhruba tři až dvanáct tisíc zhlédnutí. V Česku čekejte výrazně méně. Neporovnávejte se s cizími účty, ale se svým průměrem. Povedené video je takové, které má dvakrát víc než vaše obvyklé.</p>
 <p>Co natočit, najdete v <a href="/napady-na-reels/">nápadech na Reels</a>, jak natočit v návodu <a href="/jak-natocit-reels/">jak natočit Reels pro firmu</a>.</p>''',
   [('Co znamená Reels?', 'Krátké video na Instagramu a Facebooku, které se přehrává na celou obrazovku telefonu a další se pustí přejetím prstu.'), ('Jak dlouhé můžou být Reels?', 'Až 20 minut. Lidem, kteří vás nesledují, je ale Instagram ukazuje hlavně do tří minut.'), ('Jaký je rozdíl mezi Reels a Stories?', 'Stories vidí jen sledující a po dni zmizí. Reels zůstávají v profilu a ukazují se i cizím lidem.'), ('Dají se Reels naplánovat?', 'Ano, přímo při zveřejnění v Dalších možnostech, nebo v <a href="/meta-business-suite/">Meta Business Suite</a>.')],
   ['Reels vidí hlavně lidé, kteří vás neznají.', 'Rozměr 1080 × 1920, nejvýš 5 hashtagů, doporučují se do 3 minut.', 'Firemní účet nemá všechnu hudbu, vlastní zvuk ale funguje stejně dobře.'], 'Instagram Reels', ('jak-natocit-reels', 'napady-na-reels', 'algoritmus-instagramu'))

@@ -1,6 +1,6 @@
 """Nápady na příspěvky a Reels, kalendář na rok 2027 a rozměry."""
 from pages import page, ul, ol
-from kusy import esc
+from kusy import esc, sablona
 
 U = '2026-12-23'
 
@@ -168,7 +168,7 @@ page('rozmery-na-instagram-facebook-a-tiktok', 'Rozměry na Instagram, Facebook 
 <h2>Kam nedávat text</h2>
 <p>Přes video na výšku leží jméno profilu, popisek a tlačítka. Ve formátu 1080 × 1920 proto nechte bez textu:</p>
 <div class="tw"><table><thead><tr><th></th><th>Nahoře</th><th>Dole</th><th>Po stranách</th></tr></thead><tbody><tr><th>Stories</th><td>270 pixelů</td><td>380 pixelů</td><td>65 pixelů</td></tr><tr><th>Reels a reklama v Reels</th><td>270 pixelů</td><td>670 pixelů</td><td>65 pixelů</td></tr></tbody></table></div>
-<p>Zbude pás uprostřed, vysoký asi jako čtverec. Titulky patří do jeho spodní části, ne na úplný okraj videa. Kdo je dá dolů, tomu je zakryje vlastní popisek.</p>
+<p>Zbude pás uprostřed, vysoký asi jako čtverec. Titulky patří do jeho spodní části, ne na úplný okraj videa. Kdo je dá dolů, tomu je zakryje vlastní popisek.</p>''' + sablona('sablona-reels-a-stories.png', 'Šablona pro Reels a Stories 1080 × 1920 pixelů s vyznačeným místem pro text a titulky', 'Stáhnout šablonu', 1080, 1920, '<b>Šablona pro Reels a Stories</b><p>Položte ji v Canvě nebo CapCutu jako horní vrstvu a text dejte do světlého obdélníku. Před stažením videa ji zase vypněte.</p>') + '''
 <h2>Nejčastější chyby</h2>
 <ul><li><b>Video na šířku s černými pruhy.</b> Natočte ho na výšku, nebo ho ořízněte na jednu osobu.</li><li><b>Fotka stažená z WhatsAppu.</b> Je zmenšená. Nahrávejte originál z telefonu.</li><li><b>Různé poměry v karuselu.</b> Všechny se oříznou podle prvního obrázku.</li></ul>
 <p>Reklo dělá reklamy rovnou v 9:16 i 4:5 a karusely ve 4:5, takže nic neořezáváte.</p>''',
@@ -196,7 +196,7 @@ page('social-media-image-sizes', 'Instagram Reel and Post Size 2027, Plus Facebo
 <h2>Safe zones: where not to put text</h2>
 <p>The profile name, caption and buttons sit on top of a vertical video. In a 1080 × 1920 frame, keep these areas free of text:</p>
 <div class="tw"><table><thead><tr><th></th><th>Top</th><th>Bottom</th><th>Sides</th></tr></thead><tbody><tr><th>Stories</th><td>270 pixels</td><td>380 pixels</td><td>65 pixels</td></tr><tr><th>Reels and Reels ads</th><td>270 pixels</td><td>670 pixels</td><td>65 pixels</td></tr></tbody></table></div>
-<p>What remains is a band in the middle, about as tall as a square. Subtitles belong in its lower part, not at the very edge of the video, or your own caption will cover them.</p>
+<p>What remains is a band in the middle, about as tall as a square. Subtitles belong in its lower part, not at the very edge of the video, or your own caption will cover them.</p>''' + sablona('reels-and-stories-template.png', 'Reels and Stories template, 1080 by 1920 pixels, with the area for text and captions marked', 'Download the template', 1080, 1920, '<b>Template for Reels and Stories</b><p>Place it as the top layer in Canva or CapCut and keep your text inside the light rectangle. Hide it before you export the video.</p>') + '''
 <h2>Common mistakes</h2>
 <ul><li><b>A horizontal video with black bars.</b> Film vertically or crop to one person.</li><li><b>A photo saved from WhatsApp.</b> It is shrunk. Upload the original from the phone.</li><li><b>Mixed ratios in a carousel.</b> All slides get cropped to match the first one.</li></ul>
 <p>Reklo makes ads in both 9:16 and 4:5 and carousels in 4:5, so there is nothing to crop.</p>''',
