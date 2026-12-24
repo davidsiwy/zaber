@@ -67,7 +67,7 @@ def tiles(rows):
 
 
 FUNKCNI = 'you|the|a|an|to|and|of|your|my|our|all|modern|in|on|for|with|is|does|by|from|at'
-VLASTNI = {'Spanish Mediterranean Home': 'Spanish Mediterranean Home at its finest✨', 'Little Bro Tried': 'Little Bro Tried To Pull A Fast One 🤦‍♂️🤣', 'How to Counter Wrestling': 'How to Counter Wrestling with Brazilian Jiu-Jitsu 🥋🔥', 'BRAIDING HAIR INCLUDED': 'BRAIDING HAIR INCLUDED … $200 any size', '🎤🎶👉Sing & tap along': 'Sing & tap along to this iconic line'}
+VLASTNI = {'Joseph Elias said': 'Put it high, watch it fly! Put it low, it won’t go','Spanish Mediterranean Home': 'Spanish Mediterranean Home at its finest✨', 'Little Bro Tried': 'Little Bro Tried To Pull A Fast One 🤦‍♂️🤣', 'How to Counter Wrestling': 'How to Counter Wrestling with Brazilian Jiu-Jitsu 🥋🔥', 'BRAIDING HAIR INCLUDED': 'BRAIDING HAIR INCLUDED … $200 any size', '🎤🎶👉Sing & tap along': 'Sing & tap along to this iconic line'}
 
 
 def quote(s, lang, n=13):
