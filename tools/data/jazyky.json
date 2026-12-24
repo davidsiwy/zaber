@@ -408,5 +408,83 @@
     "Il primo video e il primo carosello"
    ]
   ]
+ },
+ "sk": {
+  "web": false,
+  "jmeno": "Slovenčina",
+  "locale": "sk_SK",
+  "tisic": " ",
+  "desetin": ",",
+  "procento": " %",
+  "K": " tis.",
+  "M": " mil.",
+  "meta": "Reklo, aktualizované {d}. {m} {y}, {n} min čítania",
+  "mesice": [
+   "januára",
+   "februára",
+   "marca",
+   "apríla",
+   "mája",
+   "júna",
+   "júla",
+   "augusta",
+   "septembra",
+   "októbra",
+   "novembra",
+   "decembra"
+  ],
+  "dny": [
+   "Pondelok",
+   "Utorok",
+   "Streda",
+   "Štvrtok",
+   "Piatok",
+   "Sobota",
+   "Nedeľa"
+  ],
+  "bunka": "{d}, {h}:00: {p}",
+  "pravni": {
+   "privacy.html": "ochrana-osobnych-udajov.html",
+   "terms.html": "obchodne-podmienky.html",
+   "delete-data": "zmazanie-udajov/"
+  },
+  "zakony": [
+   [
+    "en/terms.html",
+    "obchodne-podmienky.html",
+    "obchodne-podmienky",
+    "Obchodné podmienky | Reklo",
+    ""
+   ],
+   [
+    "en/privacy.html",
+    "ochrana-osobnych-udajov.html",
+    "ochrana-osobnych-udajov",
+    "Ochrana osobných údajov | Reklo",
+    ""
+   ],
+   [
+    "en/delete-data/index.html",
+    "zmazanie-udajov/index.html",
+    "zmazanie-udajov",
+    "Ako zmazať svoje údaje | Reklo",
+    "Ako odpojiť Instagram a zmazať zábery alebo celý účet v Rekle."
+   ]
+  ],
+  "uvod": [
+   [
+    "<span class=\"w\">Reklamy</span>",
+    "<span class=\"w\">Reklamy,</span>"
+   ],
+   [
+    "placeholder=\"+420\"",
+    "placeholder=\"+421\""
+   ],
+   [
+    "<span>len</span><span>na</span><span>nie</span><span>seba?</span>",
+    "<span>len</span><span>nie</span><span>na</span><span>seba?</span>"
+   ]
+  ],
+  "css": "@media(max-width:380px){.top .btn-s,.nav .btn-s{padding:0 11px;font-size:.8125rem}.top-in{padding-left:13px;gap:8px}}"
  }
 }
