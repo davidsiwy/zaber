@@ -61,12 +61,12 @@ class Jazyk:
 
     def jednotka(s, raw, exs=False):
         """Kus textu i s vloženými značkami."""
-        if not re.search(r'\w', re.sub(r'<[^>]+>', '', raw)): return s.odkazy(raw)
+        if not re.search(r'\w', re.sub(r'<[^>]+>', '', raw)): return s.inl(raw)
         a = len(raw) - len(raw.lstrip()); b = len(raw.rstrip()); pre, core, post = raw[:a], raw[a:b], raw[b:]
         while True:
             m = re.match(r'(<(b|a|em)\b[^>]*>)(.*)(</\2>)$', core, re.S)
             if not m or re.search(rf'<{m.group(2)}\b', m.group(3)): break
-            pre += s.odkazy(m.group(1)); core = m.group(3); post = m.group(4) + post
+            pre += s.inl(m.group(1)); core = m.group(3); post = m.group(4) + post
         m = re.match(r'(<b>)([^<]+)(</b>)(\S.*)$', core, re.S)
         if m and re.match(r'[^\W\d]|<', m.group(4)): return pre + '<b>' + s.jednotka(m.group(2), exs) + '</b>' + s.jednotka(m.group(4), exs) + post
         if len(re.findall(r'<a\b', core)) > 1 and re.fullmatch(r'(?:\s*<a\b[^>]*>(?:(?!</a>).)*</a>\s*)+', core, re.S): return pre + ''.join(s.jednotka(x, exs) for x in re.findall(r'\s*<a\b[^>]*>(?:(?!</a>).)*</a>\s*', core, re.S)) + post
@@ -78,9 +78,9 @@ class Jazyk:
         if exs:
             t = s.text(key) if re.fullmatch(r'[\d.,KM]+ views, \d+\s?s', key) else key
         else: t = s.text(key)
-        if t is None: s.chybi.setdefault(key, s.page); return pre + s.odkazy(core) + post
+        if t is None: s.chybi.setdefault(key, s.page); return pre + s.inl(core) + post
         t = re.sub(r'&(?!#?\w+;)', '&amp;', t).replace('‹', '&lt;').replace('›', '&gt;')
-        t = re.sub(r'<a(\d+)>', lambda m: s.odkazy(tagy[int(m.group(1)) - 1]), t); t = re.sub(r'</a\d+>', '</a>', t)
+        t = re.sub(r'<a(\d+)>', lambda m: s.inl(tagy[int(m.group(1)) - 1]), t); t = re.sub(r'</a\d+>', '</a>', t)
         return pre + t + post
 
     # --- adresy ---
@@ -100,6 +100,10 @@ class Jazyk:
             if v is None: return m.group(1) + '"#"' + ' data-pryc=""'
             v = v.replace('?lang=en', f'?lang={s.l}'); return f'{m.group(1)}"{v}"'
         return re.sub(r'(\bhref=)"([^"]*)"', f, tag)
+
+    def inl(s, raw):
+        """Odkazy uvnitř textu: adresa i popisky pro čtečky."""
+        return re.sub(r'<a\b[^>]*>', lambda m: s.znacka(m.group(0)), raw)
 
     def znacka(s, tag):
         tag = s.odkazy(tag)

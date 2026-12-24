@@ -1,0 +1,78 @@
+[
+[
+"LQ='&lang=en'",
+"LQ='&lang=fr'"
+],
+[
+"'Enter a website address, for example www.yourcompany.com.'",
+"'Saisissez l’adresse d’un site, par exemple www.votre-entreprise.fr.'"
+],
+[
+"'We cannot read social networks. Enter your website, or choose your own clips below.'",
+"'Nous ne pouvons pas lire les réseaux sociaux. Saisissez votre site ou choisissez vos vidéos ci-dessous.'"
+],
+[
+"'Preparing your clips…'",
+"'Préparation de vos vidéos…'"
+],
+[
+"fin.muted?'Turn sound on':'Turn sound off'",
+"fin.muted?'Activer le son':'Couper le son'"
+],
+[
+"q[4].toLocaleString('en-US')+' tokens a month, up to '+q[2]+' ads and '+q[3]+' posts'",
+"q[4].toLocaleString('fr-FR')+' tokens par mois, jusqu’à '+q[2]+' publicités et '+q[3]+' posts'"
+],
+[
+"function kc(n){return '$'+String(n).replace(/\\B(?=(\\d{3})+(?!\\d))/g,',')}",
+"function kc(n){return String(n).replace(/\\B(?=(\\d{3})+(?!\\d))/g,'\\u00a0')+'\\u00a0$'}"
+],
+[
+"'Organic only'",
+"'Posts seulement'"
+],
+[
+"'$13,000 or more'",
+"'13\\u00a0000 $ ou plus'"
+],
+[
+"kc(q[1])+' a month'",
+"kc(q[1])+' par mois'"
+],
+[
+"q[2]+' ad videos'",
+"q[2]+' publicités vidéo'"
+],
+[
+"q[3]+' organic posts'",
+"q[3]+' posts classiques'"
+],
+[
+"'One video or post for $'+(q[1]/(q[2]+q[3])).toFixed(2)",
+"'Une vidéo ou un post pour '+(q[1]/(q[2]+q[3])).toFixed(2).replace('.',',')+'\\u00a0$'"
+],
+[
+"b.textContent='Get '+q[0]",
+"b.textContent='Choisir '+q[0]"
+],
+[
+"'Please add your name.'",
+"'Indiquez votre nom.'"
+],
+[
+"'Please add a phone number we can call.'",
+"'Indiquez un numéro où vous appeler.'"
+],
+[
+"b.textContent='Sending…'",
+"b.textContent='Envoi…'"
+],
+[
+"b.textContent='Sent';m.textContent='Got it. We will call you within one business day.'",
+"b.textContent='Envoyé';m.textContent='C’est noté. Nous vous appelons sous un jour ouvré.'"
+],
+[
+"b.textContent='Book a call';m.textContent='That did not go through. Please try again in a moment.'",
+"b.textContent='Être rappelé';m.textContent='L’envoi n’a pas abouti. Réessayez dans un instant.'"
+]
+]

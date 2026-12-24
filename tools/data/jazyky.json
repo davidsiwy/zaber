@@ -86,9 +86,13 @@
    [
     "placeholder=\"+420\"",
     "placeholder=\"+49\""
+   ],
+   [
+    "<span>nur</span><span>für</span><span>nicht</span><span>für sich?</span>",
+    "<span>nur</span><span>nicht</span><span>für</span><span>sich?</span>"
    ]
   ],
-  "css": "@media(max-width:1340px){.nav-links a[href='#hovor']{display:none}}@media(max-width:1200px){.nav-links a[href='#dotazy']{display:none}}@media(max-width:1010px){.nav-links a[href='#ukazky']{display:none}}@media(max-width:980px){.top nav a[href$='#dotazy']{display:none}}@media(max-width:390px){.top .btn-s,.nav .btn-s{padding:0 11px;font-size:.8125rem}.top-in{padding-left:13px;gap:8px}}"
+  "css": "@media(min-width:1341px){.nav-links a{padding-left:12px;padding-right:12px}}@media(max-width:1340px){.nav-links a[href='#hovor']{display:none}}@media(max-width:1200px){.nav-links a[href='#dotazy']{display:none}}@media(max-width:1010px){.nav-links a[href='#ukazky']{display:none}}@media(max-width:980px){.top nav a[href$='#dotazy']{display:none}}@media(max-width:390px){.top .btn-s,.nav .btn-s{padding:0 11px;font-size:.8125rem}.top-in{padding-left:13px;gap:8px}}"
  },
  "pl": {
   "web": false,
@@ -164,6 +168,10 @@
    [
     "<span class=\"nb\">Twój pierwszy film i karuzela</span>",
     "Twój pierwszy film i karuzela"
+   ],
+   [
+    "<span>oprócz</span><span>na</span><span>sie</span><span>bie?</span>",
+    "<span>tylko</span><span>nie</span><span>dla</span><span>siebie?</span>"
    ]
   ],
   "css": ".obj q{quotes:'„' '”'}@media(max-width:1160px){.nav-links a[href='#hovor']{display:none}}@media(max-width:920px){.top nav a[href$='#dotazy']{display:none}}@media(max-width:390px){.top .btn-s,.nav .btn-s{padding:0 11px;font-size:.8125rem}.top-in{padding-left:15px;gap:9px}}"
@@ -238,8 +246,90 @@
    [
     "<span class=\"nb\">Tu primer vídeo y carrusel</span>",
     "Tu primer vídeo y carrusel"
+   ],
+   [
+    "<span>menos</span><span>para</span><span>para</span><span>sí mismo?</span>",
+    "<span>menos</span><span>para</span><span>sí</span><span>mismo?</span>"
    ]
   ],
   "css": ".obj q{quotes:'«' '»'}"
+ },
+ "fr": {
+  "web": false,
+  "jmeno": "Français",
+  "locale": "fr_FR",
+  "tisic": " ",
+  "desetin": ",",
+  "procento": " %",
+  "K": " k",
+  "M": " M",
+  "meta": "Reklo, mis à jour le {d} {m} {y}, {n} min de lecture",
+  "mesice": [
+   "janvier",
+   "février",
+   "mars",
+   "avril",
+   "mai",
+   "juin",
+   "juillet",
+   "août",
+   "septembre",
+   "octobre",
+   "novembre",
+   "décembre"
+  ],
+  "dny": [
+   "Lundi",
+   "Mardi",
+   "Mercredi",
+   "Jeudi",
+   "Vendredi",
+   "Samedi",
+   "Dimanche"
+  ],
+  "bunka": "{d}, {h} h : {p}",
+  "pravni": {
+   "privacy.html": "politique-de-confidentialite.html",
+   "terms.html": "conditions.html",
+   "delete-data": "suppression-des-donnees/"
+  },
+  "zakony": [
+   [
+    "en/terms.html",
+    "conditions.html",
+    "conditions",
+    "Conditions générales d'utilisation | Reklo",
+    ""
+   ],
+   [
+    "en/privacy.html",
+    "politique-de-confidentialite.html",
+    "confidentialite",
+    "Politique de confidentialité | Reklo",
+    ""
+   ],
+   [
+    "en/delete-data/index.html",
+    "suppression-des-donnees/index.html",
+    "suppression-des-donnees",
+    "Comment supprimer vos données | Reklo",
+    "Comment déconnecter Instagram, supprimer vos vidéos ou tout votre compte Reklo."
+   ]
+  ],
+  "uvod": [
+   [
+    "placeholder=\"+420\"",
+    "placeholder=\"+33\""
+   ],
+   [
+    "<span>mais</span><span>pour</span><span>jamais</span><span>lui ?</span>",
+    "<span>mais</span><span>jamais</span><span>pour</span><span>lui ?</span>"
+   ],
+   [
+    "<span class=\"nb\">Votre première vidéo et votre premier carrousel</span>",
+    "Votre première vidéo et votre premier carrousel"
+   ]
+  ],
+  "css": ".obj q{quotes:'« ' ' »'}@media(max-width:1200px){.nav-links a[href='#hovor']{display:none}}@media(max-width:1010px){.nav-links a[href='#dotazy']{display:none}}@media(max-width:920px){.top nav a[href$='#dotazy']{display:none}}@media(max-width:930px){.nav-links a[href='#ukazky']{display:none}}"
  }
 }
