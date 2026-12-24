@@ -42,6 +42,7 @@ page('kdy-zacit-s-vanocnimi-a-valentynskymi-prispevky',
 <p>Halloweenu se daří od poloviny srpna do začátku října. U Valentýna je nejlepší doba šest až osm týdnů předem, tedy hned po Vánocích, a slušná do poloviny ledna. V samotný den valentýnské příspěvky ztrácejí víc než pětinu.</p>
 <h2>Velikonoce a Den matek jsou jiné</h2>
 <p>U Velikonoc začínat brzy nepomáhá. Jediný den, kdy vyšly výrazně nad průměr, byla sama velikonoční neděle. U Dne matek na načasování nezáleží vůbec, dokud je příspěvek venku včas. Den poté je oběma svátkům konec: zhlédnutí spadnou o pětinu.</p>
+<p>Co k nim natočit, najdete v nápadech na <a href="/velikonoce-na-instagramu/">Velikonoce</a> a na <a href="/den-matek-na-instagramu/">Den matek</a>.</p>
 <p>Novoroční příspěvky ztrácejí od 1. ledna asi sedminu. U Black Friday se nám nepodařilo najít dobu, kdy by příspěvky vycházely nad průměrem, v posledním týdnu jsou naopak o sedminu pod ním.</p>
 <h2>Kdy začít v roce 2027</h2>
 <div class="tw"><table><thead><tr><th>Svátek</th><th>Datum</th><th>Běžné příspěvky</th><th>Reklama a prodej</th></tr></thead><tbody>
@@ -81,6 +82,7 @@ page('when-to-start-posting-christmas-content',
 <p>Halloween does well from mid-August to early October. For Valentine's Day the best time is six to eight weeks ahead, right after Christmas, and it stays decent until mid-January. On the day itself, Valentine's posts lose more than a fifth.</p>
 <h2>Easter and Mother's Day are different</h2>
 <p>Starting early does not help at Easter. The only day clearly above average was Easter Sunday itself. For Mother's Day the timing does not matter at all, as long as the post is out in time. The day after, both are over: views drop by about a fifth.</p>
+<p>For ideas on what to film, see <a href="/en/easter-marketing-ideas/">Easter</a> and <a href="/en/mothers-day-marketing-ideas/">Mother's Day</a>.</p>
 <p>New Year posts lose about a seventh from January 1 on. For Black Friday we found no time when posts did better than average, and in the last week they are a seventh below it.</p>
 <h2>When to start in 2027</h2>
 <div class="tw"><table><thead><tr><th>Holiday</th><th>Date</th><th>Ordinary posts</th><th>Ads and sales</th></tr></thead><tbody>

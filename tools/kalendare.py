@@ -169,7 +169,8 @@ def tabulky(zeme, slug, ks, americky=False):
 
 KDY = '''<h2>When to start preparing</h2>
 <ul><li><b>Six weeks before:</b> decide on the offer and film. {priklad}</li><li><b>Three weeks before:</b> launch the first ad and let it run for a few days.</li><li><b>Two weeks before:</b> add more videos and budget.</li><li><b>The last three days:</b> just a reminder of when orders close.</li></ul>
-<p>Ordinary posts can go out much earlier. Christmas content does best in October, as our <a href="/en/when-to-start-posting-christmas-content/">study of holiday posts</a> shows.</p>'''
+<p>Ordinary posts can go out much earlier. Christmas content does best in October, as our <a href="/en/when-to-start-posting-christmas-content/">study of holiday posts</a> shows.</p>
+<p>We have ideas on what to film for <a href="/en/valentines-day-marketing-ideas/">Valentine's Day</a>, <a href="/en/easter-marketing-ideas/">Easter</a>, <a href="/en/mothers-day-marketing-ideas/">Mother's Day</a> and <a href="/en/christmas-marketing-ideas/">Christmas</a>.</p>'''
 UKS, CAS, AUS, USS = 'marketing-calendar-2027-uk', 'marketing-calendar-2027-canada', 'marketing-calendar-2027-australia', 'social-media-calendar-2027'
 BFQ = ('When is Black Friday 2027?', 'Friday 26 November.')
 

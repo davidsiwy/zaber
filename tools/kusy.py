@@ -53,11 +53,11 @@ def heat(lang):
 
 
 def bars2(rows, lang, note=None, d=0):
-    """Sloupce doleva a doprava od nuly. rows: (popisek, procenta, malý text)."""
+    """Sloupce doleva a doprava od nuly. rows: (popisek, procenta, malý text[, odchylka]). Rozdíl menší než odchylka je šedý."""
     m = max(abs(r[1]) for r in rows) or 1
     out = ''
     for r in rows:
-        w = abs(r[1]) / m * 100; k = 'nu' if abs(r[1]) < .5 and d == 0 else 'up' if r[1] >= 0 else 'dn'
+        w = abs(r[1]) / m * 100; k = 'nu' if (abs(r[1]) < .5 and d == 0) or (len(r) > 3 and abs(r[1]) <= r[3]) else 'up' if r[1] >= 0 else 'dn'
         out += f'<li class="{k}"><span>{r[0]}{f"<small>{r[2]}</small>" if len(r) > 2 and r[2] else ""}</span><i><u style="width:{w:.0f}%"></u></i><b>{pct(r[1], lang, d)}</b></li>'
     return f'<ul class="b2">{out}</ul>' + (f'<p class="src">{note}</p>' if note else '')
 
