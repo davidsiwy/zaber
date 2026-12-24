@@ -92,7 +92,17 @@
     "<span>nur</span><span>nicht</span><span>für</span><span>sich?</span>"
    ]
   ],
-  "css": "@media(min-width:1341px){.nav-links a{padding-left:12px;padding-right:12px}}@media(max-width:1340px){.nav-links a[href='#hovor']{display:none}}@media(max-width:1200px){.nav-links a[href='#dotazy']{display:none}}@media(max-width:1010px){.nav-links a[href='#ukazky']{display:none}}@media(max-width:980px){.top nav a[href$='#dotazy']{display:none}}@media(max-width:390px){.top .btn-s,.nav .btn-s{padding:0 11px;font-size:.8125rem}.top-in{padding-left:13px;gap:8px}}"
+  "css": "@media(min-width:1341px){.nav-links a{padding-left:12px;padding-right:12px}}@media(max-width:1340px){.nav-links a[href='#hovor']{display:none}}@media(max-width:1200px){.nav-links a[href='#dotazy']{display:none}}@media(max-width:1010px){.nav-links a[href='#ukazky']{display:none}}@media(max-width:980px){.top nav a[href$='#dotazy']{display:none}}@media(max-width:390px){.top .btn-s,.nav .btn-s{padding:0 11px;font-size:.8125rem}.top-in{padding-left:13px;gap:8px}}",
+  "mena": {
+   "zapnuto": false,
+   "kod": "EUR",
+   "slova": [
+    [
+     "in US-Dollar",
+     "in Euro"
+    ]
+   ]
+  }
  },
  "pl": {
   "web": false,
@@ -174,7 +184,21 @@
     "<span>tylko</span><span>nie</span><span>dla</span><span>siebie?</span>"
    ]
   ],
-  "css": ".obj q{quotes:'„' '”'}@media(max-width:1160px){.nav-links a[href='#hovor']{display:none}}@media(max-width:920px){.top nav a[href$='#dotazy']{display:none}}@media(max-width:390px){.top .btn-s,.nav .btn-s{padding:0 11px;font-size:.8125rem}.top-in{padding-left:15px;gap:9px}}"
+  "css": ".obj q{quotes:'„' '”'}@media(max-width:1160px){.nav-links a[href='#hovor']{display:none}}@media(max-width:920px){.top nav a[href$='#dotazy']{display:none}}@media(max-width:390px){.top .btn-s,.nav .btn-s{padding:0 11px;font-size:.8125rem}.top-in{padding-left:15px;gap:9px}}",
+  "mena": {
+   "zapnuto": false,
+   "kod": "PLN",
+   "slova": [
+    [
+     "w dolarach amerykańskich",
+     "w złotych"
+    ],
+    [
+     "w dolarach",
+     "w złotych"
+    ]
+   ]
+  }
  },
  "es": {
   "web": false,
@@ -252,7 +276,21 @@
     "<span>menos</span><span>para</span><span>sí</span><span>mismo?</span>"
    ]
   ],
-  "css": ".obj q{quotes:'«' '»'}"
+  "css": ".obj q{quotes:'«' '»'}",
+  "mena": {
+   "zapnuto": false,
+   "kod": "EUR",
+   "slova": [
+    [
+     "en dólares estadounidenses",
+     "en euros"
+    ],
+    [
+     "en dólares",
+     "en euros"
+    ]
+   ]
+  }
  },
  "fr": {
   "web": false,
@@ -330,7 +368,21 @@
     "Votre première vidéo et votre premier carrousel"
    ]
   ],
-  "css": ".obj q{quotes:'« ' ' »'}@media(max-width:1200px){.nav-links a[href='#hovor']{display:none}}@media(max-width:1010px){.nav-links a[href='#dotazy']{display:none}}@media(max-width:920px){.top nav a[href$='#dotazy']{display:none}}@media(max-width:930px){.nav-links a[href='#ukazky']{display:none}}"
+  "css": ".obj q{quotes:'« ' ' »'}@media(max-width:1200px){.nav-links a[href='#hovor']{display:none}}@media(max-width:1010px){.nav-links a[href='#dotazy']{display:none}}@media(max-width:920px){.top nav a[href$='#dotazy']{display:none}}@media(max-width:930px){.nav-links a[href='#ukazky']{display:none}}",
+  "mena": {
+   "zapnuto": false,
+   "kod": "EUR",
+   "slova": [
+    [
+     "en dollars américains",
+     "en euros"
+    ],
+    [
+     "en dollars",
+     "en euros"
+    ]
+   ]
+  }
  },
  "it": {
   "web": false,
@@ -407,7 +459,21 @@
     "<span class=\"nb\">Il primo video e il primo carosello</span>",
     "Il primo video e il primo carosello"
    ]
-  ]
+  ],
+  "mena": {
+   "zapnuto": false,
+   "kod": "EUR",
+   "slova": [
+    [
+     "in dollari statunitensi",
+     "in euro"
+    ],
+    [
+     "in dollari",
+     "in euro"
+    ]
+   ]
+  }
  },
  "sk": {
   "web": false,
@@ -485,6 +551,16 @@
     "<span>len</span><span>nie</span><span>na</span><span>seba?</span>"
    ]
   ],
-  "css": "@media(max-width:380px){.top .btn-s,.nav .btn-s{padding:0 11px;font-size:.8125rem}.top-in{padding-left:13px;gap:8px}}"
+  "css": "@media(max-width:380px){.top .btn-s,.nav .btn-s{padding:0 11px;font-size:.8125rem}.top-in{padding-left:13px;gap:8px}}",
+  "mena": {
+   "zapnuto": false,
+   "kod": "EUR",
+   "slova": [
+    [
+     "v amerických dolároch",
+     "v eurách"
+    ]
+   ]
+  }
  }
 }

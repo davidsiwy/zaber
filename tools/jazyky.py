@@ -21,6 +21,9 @@ NUM = re.compile(r'(?<![\w$#])[+−-]?\d[\d,]*(?:\.\d+)?(?:[KM](?!\w))?(?:%)?')
 LET = re.compile(r'[^\W\d_]{2,}')
 ATTR = ('alt', 'aria-label', 'placeholder', 'title', 'data-h', 'data-t', 'data-l')
 STEJNE = {'Reklo', 'Instagram', 'TikTok', 'Facebook', 'info@reklo.cz', 'Reels', 'Reel', 'CPM', 'CPC', 'CTR', 'ROAS', 'UGC', 'KPI', 'Čeština', 'English', 'Deutsch', 'Polski', 'Español', 'Français', 'Italiano', 'Slovenčina', 'Magu', 'Tasker', 'Vista Resort'}  # v každém jazyce stejně
+# Ceny Rekla v jiné měně. Zapíná se v data/jazyky.json u jazyka ("mena": {"zapnuto": true, …}), na zkoušku MENA=1 v prostředí. Stejná čísla má server (functions/index.js) a appka (src/lib/plans.ts).
+CENY = {'EUR': {'89': '79', '159': '145', '289': '269', '579': '539', '45': '39', '110': '99', '310': '279'}, 'PLN': {'89': '339', '159': '619', '289': '1149', '579': '2290', '45': '169', '110': '419', '310': '1190'}}
+CENA_EN = re.compile(r'\$(?:89|159|289|579|45|110|310)(?![\d.])'); ZNAK = {'EUR': '€', 'PLN': 'zł'}
 EN_DNY = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
 
 
@@ -29,8 +32,18 @@ class Jazyk:
         s.l, s.c = l, JAZYKY[l]; d = os.path.join(L10N, l)
         s.stranky = json.loads(rd(os.path.join(d, 'stranky.json'))); p = os.path.join(d, 'texty.json')
         s.t = json.loads(rd(p)) if os.path.exists(p) else {}
+        m = s.c.get('mena') or {}; s.kod = m.get('kod') if m.get('zapnuto') or os.environ.get('MENA') else None
+        if s.kod:
+            for tx in [s.t] + [v for v in s.t.values() if isinstance(v, dict)]:
+                for k, v in tx.items():
+                    if isinstance(v, str) and CENA_EN.search(k): tx[k] = re.sub(r'(?<![\d.,])(89|159|289|579|45|110|310)([\s\xa0]?)\$', lambda x: CENY[s.kod][x.group(1)] + x.group(2) + ZNAK[s.kod], v)
+                    if isinstance(v, str) and re.search('US dollars|USD', k): tx[k] = s.slova(tx[k])
         s.plain = {re.sub(r'<[^>]+>', '', k): re.sub(r'<[^>]+>', '', v) for k, v in s.t.items() if not k.startswith('@')}
         s.chybi, s.page = {}, ''; p = os.path.join(d, 'skript.json'); s.skript = json.loads(rd(p)) if os.path.exists(p) else []
+
+    def slova(s, t):
+        for a, b in (s.c['mena']['slova'] if s.kod else ()): t = re.sub(re.escape(a).replace('\\ ', r'[\s\xa0]'), b, t)
+        return t
 
     # --- čísla ---
     def cislo(s, x):
@@ -137,6 +150,7 @@ class Jazyk:
         flush(); return ''.join(out)
 
     def ld(s, x, klic=''):
+        if isinstance(x, dict) and s.kod and x.get('priceCurrency') == 'USD': x = {**x, 'priceCurrency': s.kod, **{k: CENY[s.kod].get(x[k], x[k]) for k in ('price', 'lowPrice', 'highPrice') if k in x}}
         if isinstance(x, dict): return {k: (s.l if k == 'inLanguage' else s.ld(v, k)) for k, v in x.items()}
         if isinstance(x, list): return [s.ld(v, klic) for v in x]
         if not isinstance(x, str): return x
@@ -180,6 +194,12 @@ class Jazyk:
         if not en:
             for x, y in s.skript: b = b.replace(x, y)
             for x, y in s.c.get('uvod', []): b = b.replace(x, y, 1)
+            if s.kod:   # souhrn objednávky a kalkulačka ve skriptu stránky; posuvník útraty je v tisících korun
+                z = ZNAK[s.kod]; za, strop = {'EUR': (40, '12'), 'PLN': (170, '50')}[s.kod]
+                b, n = re.subn(r"(\['(?:Mini|Start|Growth|Scale)',)(\d+)", lambda x: x.group(1) + CENY[s.kod][x.group(2)], b); assert n == 4, n
+                b, n = re.subn(r"(\\u00a0)\$'", lambda x: x.group(1) + z + "'", b); assert n == 2, n
+                b, n = re.subn(r"'13(\\u00a0|\D)000(\\u00a0|\s)\$", lambda x: f"'{strop}{x.group(1)}000{x.group(2)}{z}", b); assert n == 1, n
+                assert 'v*44' in b; b = b.replace('v*44', f'v*{za}')
         wr(os.path.join(ROOT, s.l, kam, 'index.html') if kam else os.path.join(ROOT, s.l, 'index.html'), h + '</head>' + b)
 
     # --- podmínky, ochrana údajů, impressum ---
@@ -189,7 +209,7 @@ class Jazyk:
             h = re.sub(r'<meta http-equiv="Content-Security-Policy"[^>]*>\n?', '', h).replace('<html lang="en"', f'<html lang="{s.l}"')
             h = re.sub(r'<title>.*?</title>', f'<title>{html.escape(titulek, quote=False)}</title>', h, flags=re.S); h = re.sub(r'<meta name="description"[^>]*>\n?', '', h)
             if popis: h = h.replace('</title>', f'</title>\n<meta name="description" content="{html.escape(popis, quote=True)}">')
-            t = rd(os.path.join(L10N, s.l, 'pravni', soubor + '.html')).strip(); m = re.match(r'(<h1>.*?</h1>\s*(?:<p class="(?:meta|lead)">.*?</p>)?)\s*(.*)$', t, re.S)
+            t = s.slova(rd(os.path.join(L10N, s.l, 'pravni', soubor + '.html'))).strip(); m = re.match(r'(<h1>.*?</h1>\s*(?:<p class="(?:meta|lead)">.*?</p>)?)\s*(.*)$', t, re.S)
             main = f'<main class="law"><div class="hero"><div class="in">{m.group(1)}</div></div><div class="lt"><div class="in body solo"><article class="txt">\n{m.group(2)}\n</article></div></div></main>'
             if s.c.get('css'): h = h.rstrip('\n') + f'\n<style>{s.c["css"]}</style>\n'
             i, k = b.index('<main'), b.index('</main>') + 7; b = s.telo(b[:i]) + main + s.telo(b[k:])
