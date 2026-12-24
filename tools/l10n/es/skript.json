@@ -1,0 +1,78 @@
+[
+[
+"LQ='&lang=en'",
+"LQ='&lang=es'"
+],
+[
+"'Enter a website address, for example www.yourcompany.com.'",
+"'Escribe la dirección de una web, por ejemplo www.tuempresa.es.'"
+],
+[
+"'We cannot read social networks. Enter your website, or choose your own clips below.'",
+"'No podemos leer redes sociales. Escribe tu web o elige tus propios vídeos aquí abajo.'"
+],
+[
+"'Preparing your clips…'",
+"'Preparando tus vídeos…'"
+],
+[
+"fin.muted?'Turn sound on':'Turn sound off'",
+"fin.muted?'Activar sonido':'Quitar sonido'"
+],
+[
+"q[4].toLocaleString('en-US')+' tokens a month, up to '+q[2]+' ads and '+q[3]+' posts'",
+"q[4].toLocaleString('es-ES')+' tokens al mes, hasta '+q[2]+' anuncios y '+q[3]+' publicaciones'"
+],
+[
+"function kc(n){return '$'+String(n).replace(/\\B(?=(\\d{3})+(?!\\d))/g,',')}",
+"function kc(n){return String(n).replace(/\\B(?=(\\d{3})+(?!\\d))/g,'.')+'\\u00a0$'}"
+],
+[
+"'Organic only'",
+"'Solo publicaciones'"
+],
+[
+"'$13,000 or more'",
+"'13.000 $ o más'"
+],
+[
+"kc(q[1])+' a month'",
+"kc(q[1])+' al mes'"
+],
+[
+"q[2]+' ad videos'",
+"q[2]+' anuncios en vídeo'"
+],
+[
+"q[3]+' organic posts'",
+"q[3]+' publicaciones normales'"
+],
+[
+"'One video or post for $'+(q[1]/(q[2]+q[3])).toFixed(2)",
+"'Un vídeo o publicación por '+(q[1]/(q[2]+q[3])).toFixed(2).replace('.',',')+'\\u00a0$'"
+],
+[
+"b.textContent='Get '+q[0]",
+"b.textContent='Contratar '+q[0]"
+],
+[
+"'Please add your name.'",
+"'Escribe tu nombre.'"
+],
+[
+"'Please add a phone number we can call.'",
+"'Escribe un teléfono al que podamos llamarte.'"
+],
+[
+"b.textContent='Sending…'",
+"b.textContent='Enviando…'"
+],
+[
+"b.textContent='Sent';m.textContent='Got it. We will call you within one business day.'",
+"b.textContent='Enviado';m.textContent='Recibido. Te llamamos en un día laborable.'"
+],
+[
+"b.textContent='Book a call';m.textContent='That did not go through. Please try again in a moment.'",
+"b.textContent='Pedir llamada';m.textContent='No se ha podido enviar. Inténtalo de nuevo en un momento.'"
+]
+]

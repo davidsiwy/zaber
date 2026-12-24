@@ -167,5 +167,79 @@
    ]
   ],
   "css": ".obj q{quotes:'„' '”'}@media(max-width:1160px){.nav-links a[href='#hovor']{display:none}}@media(max-width:920px){.top nav a[href$='#dotazy']{display:none}}@media(max-width:390px){.top .btn-s,.nav .btn-s{padding:0 11px;font-size:.8125rem}.top-in{padding-left:15px;gap:9px}}"
+ },
+ "es": {
+  "web": false,
+  "jmeno": "Español",
+  "locale": "es_ES",
+  "tisic": ".",
+  "desetin": ",",
+  "procento": " %",
+  "K": " mil",
+  "M": " M",
+  "meta": "Reklo, actualizado el {d} de {m} de {y}, {n} min de lectura",
+  "mesice": [
+   "enero",
+   "febrero",
+   "marzo",
+   "abril",
+   "mayo",
+   "junio",
+   "julio",
+   "agosto",
+   "septiembre",
+   "octubre",
+   "noviembre",
+   "diciembre"
+  ],
+  "dny": [
+   "Lunes",
+   "Martes",
+   "Miércoles",
+   "Jueves",
+   "Viernes",
+   "Sábado",
+   "Domingo"
+  ],
+  "bunka": "{d}, {h} h: {p}",
+  "pravni": {
+   "privacy.html": "politica-de-privacidad.html",
+   "terms.html": "terminos.html",
+   "delete-data": "eliminar-datos/"
+  },
+  "zakony": [
+   [
+    "en/terms.html",
+    "terminos.html",
+    "terminos",
+    "Términos del servicio | Reklo",
+    ""
+   ],
+   [
+    "en/privacy.html",
+    "politica-de-privacidad.html",
+    "privacidad",
+    "Política de privacidad | Reklo",
+    ""
+   ],
+   [
+    "en/delete-data/index.html",
+    "eliminar-datos/index.html",
+    "eliminar-datos",
+    "Cómo eliminar tus datos | Reklo",
+    "Cómo desconectar Instagram y borrar tus grabaciones o toda tu cuenta de Reklo."
+   ]
+  ],
+  "uvod": [
+   [
+    "placeholder=\"+420\"",
+    "placeholder=\"+34\""
+   ],
+   [
+    "<span class=\"nb\">Tu primer vídeo y carrusel</span>",
+    "Tu primer vídeo y carrusel"
+   ]
+  ],
+  "css": ".obj q{quotes:'«' '»'}"
  }
 }
