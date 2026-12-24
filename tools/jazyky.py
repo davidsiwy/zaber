@@ -49,7 +49,8 @@ class Jazyk:
     def cislo(s, x):
         c = s.c; m = re.fullmatch(r'([+−-]?)(\d[\d,]*)(\.\d+)?([KM])?(%)?', x)
         if not m: return x
-        z, a, d, k, p = m.groups(); a = a.replace(',', c['tisic']); d = (c['desetin'] + d[1:]) if d else ''
+        z, a, d, k, p = m.groups(); a = a.replace(',', '' if s.l == 'pl' and len(a) == 5 else c['tisic'])   # polsky se čtyřmístná čísla píšou bez mezery
+        d = (c['desetin'] + d[1:]) if d else ''
         return f'{"−" if z == "-" else z}{a}{d}' + (c[k] if k else '') + (c['procento'] if p else '')
 
     def cisla(s, x): return NUM.sub(lambda m: s.cislo(m.group(0)), x)
@@ -89,7 +90,7 @@ class Jazyk:
         def konec(m): n[0] += 1; return f'</a{n[0]}>'
         key = re.sub(r'</a>', konec, key); key = re.sub(r'\s+', ' ', html.unescape(key.replace('&lt;', '‹').replace('&gt;', '›')))
         if exs:
-            t = s.text(key) if re.fullmatch(r'[\d.,KM]+ views, \d+\s?s', key) else key
+            t = s.text(key) if re.fullmatch(r'[\d.,KM]+ views, \d+\s?s', key) else re.sub(r'(?:(?<=>)|^)[\d.,]+×(?=<|$)', lambda m: s.cisla(m.group(0)), key)
         else: t = s.text(key)
         if t is None: s.chybi.setdefault(key, s.page); return pre + s.inl(core) + post
         t = re.sub(r'&(?!#?\w+;)', '&amp;', t).replace('‹', '&lt;').replace('›', '&gt;')
@@ -183,6 +184,11 @@ class Jazyk:
         def den(m):
             t = s.c['meta']; d = f'{int(m.group(2))}'; return m.group(0) if not t else t.replace('{d}', d).replace('{m}', s.c['mesice'][EN_M.index(m.group(1))]).replace('{y}', m.group(3)).replace('{n}', m.group(4)).join(['<p class="meta">', '</p>'])
         b = re.sub(r'<p class="meta">Reklo, updated (\w+) (\d+), (\d{4}), (\d+) min read</p>', lambda m: '<!--m-->' + den(m) + '<!--/m-->', b)
+        kal = os.path.join(L10N, s.l, 'kalendar.json')   # kalendář svátků má každá země vlastní: tools/l10n/<jazyk>/kalendar.json, 12 měsíců, řádek = kdy, co, k čemu
+        if en.startswith('social-media-calendar') and os.path.exists(kal):
+            hl = [html.escape(s.text(k), quote=True) for k in ('When', 'What', 'How to use it')]; mes = iter(json.loads(rd(kal)))
+            bunky = lambda r: f'<tr><td data-h="{hl[0]}" class="k">{html.escape(r[0], quote=False)}</td><th data-h="{hl[1]}">{html.escape(r[1], quote=False)}</th><td data-h="{hl[2]}">{html.escape(r[2], quote=False)}</td></tr>'
+            b = re.sub(r'<tbody>.*?</tbody>', lambda m: '<!--m--><tbody>' + ''.join(bunky(r) for r in next(mes)) + '</tbody><!--/m-->', b, flags=re.S)
         kusy = re.split(r'<!--m-->(.*?)<!--/m-->', b); b = ''.join(k if i % 2 else s.telo(k) for i, k in enumerate(kusy))
         # Odkazy na stránky, které v tomhle jazyce nejsou: položka seznamu zmizí celá, v textu zůstane jen text.
         b = re.sub(r'<li[^>]*>\s*<a [^>]*data-pryc=""[^>]*>(?:(?!</li>).)*</li>', '', b, flags=re.S); b = re.sub(r'<a [^>]*data-pryc=""[^>]*>(.*?)</a>', r'\1', b, flags=re.S)
