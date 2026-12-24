@@ -163,8 +163,8 @@ class Jazyk:
         h = re.sub(r'(<link rel="canonical" href=")[^"]*(")', rf'\g<1>{url}\2', h); h = re.sub(r'(<meta property="og:url" content=")[^"]*(")', rf'\g<1>{url}\2', h)
         h = re.sub(r'(?:<link rel="alternate" hreflang="[^"]*" href="[^"]*">\n?)+', '<!--hreflang-->\n', h); h = h.replace('href="/en/feed.xml"', f'href="/{s.l}/feed.xml"')
         h = re.sub(r'<meta http-equiv="Content-Security-Policy"[^>]*>\n?', '', h)
-        og = f'/media/og/{s.l}-{(kam or "uvod").replace("/", "-")}.jpg'
-        if os.path.exists(os.path.join(ROOT, og[1:])): h = re.sub(r'(<meta property="og:image" content=")[^"]*(")', rf'\g<1>{SITE}{og}\2', h)
+        og = f'/media/og/{s.l}-{kam.replace("/", "-")}.jpg' if kam else f'/media/og/{s.l}.jpg'; m = re.search(r'/media/og/[\w.-]+\.jpg', h)   # obrázek pro sdílení dělá tools/og.mjs
+        if m and os.path.exists(os.path.join(ROOT, og[1:])): h = h.replace(m.group(0), og)
         h = re.sub(r'(<script type="application/ld\+json">)(.*?)(</script>)', lambda m: m.group(1) + json.dumps(s.ld(json.loads(m.group(2))), ensure_ascii=False) + m.group(3), h, flags=re.S)
         def den(m):
             t = s.c['meta']; d = f'{int(m.group(2))}'; return m.group(0) if not t else t.replace('{d}', d).replace('{m}', s.c['mesice'][EN_M.index(m.group(1))]).replace('{y}', m.group(3)).replace('{n}', m.group(4)).join(['<p class="meta">', '</p>'])

@@ -1,0 +1,54 @@
+name: Postavit web
+
+# Tenhle soubor sem dává tools/anglicky_web.py z repozitáře davidsiwy/zaber (vzor tools/data/web-en.yml).
+on:
+  schedule:
+    - cron: '47 5 * * *'   # každý den půl hodiny po českém webu, ať se objeví nové naplánované články
+  workflow_dispatch:
+
+# Výchozí stav: job nemá žádná práva. Co potřebuje, má vypsané u sebe.
+permissions: {}
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write   # commit nových stránek
+      pages: write      # vyžádání nového sestavení GitHub Pages
+    steps:
+      # Akce je připnutá na konkrétní commit, ne na značku, kterou jde přepsat.
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262   # v4.4.0, tenhle web
+        with:
+          path: web-en
+          fetch-depth: 2
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262   # v4.4.0, texty a skripty (veřejný repozitář)
+        with:
+          repository: davidsiwy/zaber
+          path: web
+          persist-credentials: false
+      - name: Postavit stránky podle dnešního data
+        run: |
+          EN_WEB=../web-en bash web/tools/vse.sh
+          python3 web/tools/kontrola.py web-en   # s chybou se nic nezveřejní
+      - name: Zveřejnit, pokud přibylo něco nového
+        working-directory: web-en
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          git config user.name "Reklo publisher"
+          git config user.email "info@reklo.cz"
+          git add -A
+          if git diff --cached --quiet; then echo "Dnes nic nového."; exit 0; fi
+          git commit -m "Nové stránky $(date +%Y-%m-%d)"
+          git push origin HEAD:main
+          curl -s -X POST -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/$REPO/pages/builds" || true
+          git diff --name-only HEAD~1 HEAD > /tmp/zmeny.txt
+          sleep 150   # než GitHub Pages novou verzi zveřejní
+          python3 ../web/tools/indexnow.py . < /tmp/zmeny.txt

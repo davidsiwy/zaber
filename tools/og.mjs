@@ -1,12 +1,18 @@
 // Obrázky pro sdílení: 1200 × 630, jeden na stránku. Spouští se ručně po změně nadpisů nebo grafů:
-//   python3 -m http.server 8090 (v kořeni webu) a pak: PW=cesta/k/playwright-core node tools/og.mjs [část adresy]
+//   python3 -m http.server 8090 (v kořeni webu) a pak: PW=cesta/k/playwright-core node tools/og.mjs [výraz pro adresu, třeba '^de(/|$)']
+// Další jazyky: nejdřív web postavit s JAZYKY=de,pl,…, ať jsou jejich stránky na disku i v mapě stránek.
 import fs from 'node:fs'; import path from 'node:path'; import crypto from 'node:crypto'; import { fileURLToPath } from 'node:url';
-const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..'), BASE = process.env.BASE || 'http://127.0.0.1:8090', only = process.argv[2];
+const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..'), BASE = process.env.BASE || 'http://127.0.0.1:8090', only = process.argv[2] && new RegExp(process.argv[2]);
 const { chromium } = await import(process.env.PW || 'playwright-core');
 const HASH = path.join(ROOT, 'tools/data/og.json'), known = fs.existsSync(HASH) ? JSON.parse(fs.readFileSync(HASH, 'utf8')) : {};
 const sm = fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8'); const slugs = [...sm.matchAll(/<loc>https:\/\/reklo\.cz\/([^<]*)<\/loc>/g)].map(m => m[1].replace(/\/$/, ''));
 const SV = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/data/svatky.json'), 'utf8')).radky.vanoce;
-const HOME = { '': ['Reklamy, které prodávají. A posty na celý měsíc.', 'Stačí adresa webu. První video a karusel zdarma.'], en: ['Ads that sell. And posts for the whole month.', 'Your website is enough. First video and carousel free.'] };
+const J = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/data/jazyky.json'), 'utf8')), JS = Object.fromEntries(Object.keys(J).map(l => [l, JSON.parse(fs.readFileSync(path.join(ROOT, `tools/l10n/${l}/stranky.json`), 'utf8'))]));
+const jazyk = u => { const l = u.split('/')[0]; return l === 'en' || l in J ? l : 'cs'; };
+const HOME = { '': ['Reklamy, které prodávají. A posty na celý měsíc.', 'Stačí adresa webu. První video a karusel zdarma.'], en: ['Ads that sell. And posts for the whole month.', 'Your website is enough. First video and carousel free.'],
+  de: ['Anzeigen, die verkaufen. Und Posts für den ganzen Monat.', 'Ihre Website genügt. Erstes Video und Karussell kostenlos.'], pl: ['Reklamy, które sprzedają. I\u00a0posty na cały miesiąc.', 'Wystarczy adres strony. Pierwszy film i karuzela za darmo.'],
+  es: ['Anuncios que venden. Y publicaciones para todo el mes.', 'Basta con tu web. Primer vídeo y carrusel gratis.'], fr: ['Des publicités qui vendent. Et des posts pour tout le mois.', 'Votre site suffit. Première vidéo et premier carrousel gratuits.'],
+  it: ['Inserzioni che vendono. E post per tutto il mese.', 'Basta il tuo sito. Primo video e primo carosello gratis.'], sk: ['Reklamy, ktoré predávajú. A\u00a0príspevky na celý mesiac.', 'Stačí adresa webu. Prvé video a karusel zadarmo.'] };
 const CSS = `*{animation:none!important;transition:none!important}html,body{margin:0;background:#000}body>*:not(.og):not(svg){display:none!important}
 .og{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 440px;gap:56px;align-items:center;box-sizing:border-box;width:1200px;height:630px;padding:118px 64px 54px;background:#000;color:#fff}
 .og .lg{position:absolute;left:62px;top:50px;height:40px;width:auto;fill:#fff}.og h1{margin:0;max-width:none;font-weight:500;letter-spacing:-.035em;line-height:1.04;text-wrap:balance;color:#fff}.og .s{margin:24px 0 0;color:#b9c1bd;font-size:28px;line-height:1.35}
@@ -18,14 +24,16 @@ const cx = await br.newContext({ viewport: { width: 1200, height: 630 } }); awai
 const p = await cx.newPage(); await p.goto(BASE + '/navody/'); await p.addStyleTag({ content: CSS });
 fs.mkdirSync(path.join(ROOT, 'media/og'), { recursive: true }); let made = 0, same = 0;
 for (const slug of slugs) {
-  if (only && !slug.includes(only)) continue;
-  const d = await p.evaluate(async ([u, home, sv, en]) => {
+  if (only && !only.test(slug)) continue; const l = jazyk(slug), en = l !== 'cs', jiny = l in J;
+  const d = await p.evaluate(async ([u, home, sv, vzor]) => {
     const x = new DOMParser().parseFromString(await (await fetch(u)).text(), 'text/html');
     const rows = [...x.querySelectorAll('.b2')].slice(0, 1).flatMap(b => [...b.children]).map(l => ({ t: l.querySelector('span').childNodes[0].textContent.trim(), v: l.querySelector('b').textContent.trim(), dn: l.className === 'dn', nu: l.className === 'nu' })).filter(r => !r.nu && !/všechny obory|all industries/.test(r.s || ''));
-    let hv = x.querySelector('.hv'); if (!hv) hv = new DOMParser().parseFromString(await (await fetch(en ? '/en/restaurant-marketing-ideas/' : '/restaurace-na-instagramu/')).text(), 'text/html').querySelector('.hv');
-    return { h: home ? home[0] : x.querySelector('h1').textContent.trim(), s: home ? home[1] : '', rows, hv: hv.outerHTML };
-  }, [BASE + '/' + (slug ? slug + '/' : ''), HOME[slug], SV, slug.startsWith('en')]);
-  const en = slug.startsWith('en');
+    let hv = x.querySelector('.hv'); if (!hv) hv = new DOMParser().parseFromString(await (await fetch(vzor)).text(), 'text/html').querySelector('.hv');
+    const tydny = [...x.querySelectorAll('.sv table.pc thead th')].map(t => t.textContent.trim());
+    return { h: home ? home[0] : x.querySelector('h1').textContent.trim(), s: home ? home[1] : '', rows, hv: hv.outerHTML, tydny };
+  }, [BASE + '/' + (slug ? slug + '/' : ''), HOME[slug], SV, jiny ? `/${l}/${JS[l]['video-ads-for-home-services']}/` : en ? '/en/restaurant-marketing-ideas/' : '/restaurace-na-instagramu/']);
+  const tydny = d.tydny; delete d.tydny;
+  if (jiny && slug === `${l}/${JS[l]['when-to-start-posting-christmas-content']}`) d.rows = [0, 1, 6, 7].map(i => ({ t: tydny[i], v: (SV[i][0] > 0 ? '+' : '−') + Math.abs(SV[i][0]) + J[l].procento, dn: SV[i][0] < 0 }));
   if (/vanocnimi-a-valentynskymi|posting-christmas/.test(slug)) d.rows = [[en ? '8 to 12 weeks before Christmas' : '8 až 12 týdnů před Vánoci', 0], [en ? '6 to 8 weeks' : '6 až 8 týdnů', 1], [en ? 'the last week' : 'poslední týden', 6], [en ? 'on the day' : 'v ten den', 7]].map(([t, i]) => ({ t, v: (SV[i][0] > 0 ? '+' : '−') + Math.abs(SV[i][0]) + (en ? '%' : '\u00a0%'), dn: SV[i][0] < 0 }));
   if (d.rows.length > 4) { const a = d.rows.filter(r => !r.dn), b = d.rows.filter(r => r.dn); d.rows = [...a.slice(0, Math.max(2, 4 - b.length)), ...b.slice(-2)]; }
   if (d.rows.length < 3) d.rows = [];
