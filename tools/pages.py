@@ -173,7 +173,7 @@ def head(lang, title, desc, url, updated, lds, og, kind='article'):
 <link rel="alternate" type="application/rss+xml" title="Reklo" href="/{'en/' if lang == 'en' else ''}feed.xml">
 <link rel="icon" href="/media/icon.svg?v=3" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/media/icon.png?v=3">
-<script src="/t.js?v=5" defer></script>
+<script src="/t.js?v=6" defer></script>
 <style>{CSS}</style>
 {''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in lds)}
 </head>

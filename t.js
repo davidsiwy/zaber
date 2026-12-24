@@ -1,3 +1,29 @@
+/* Odkud člověk přišel a ze které stránky jde do aplikace: připíše se to do odkazu, až když na něj klikne, a uloží se k jeho účtu, když si ho založí.
+   Na jeho zařízení se nic neukládá, jen když povolí měření: pak se zdroj drží i na dalších stránkách stejné návštěvy. */
+(function () {
+  var APP = 'https://app.reklo.cz', q = new URLSearchParams(location.search), ref = '', KEY = 'rk_odkud', o = {};
+  var KDO = [[/^gemini\.google\./, 'gemini', 'ai'], [/(^|\.)google\./, 'google', 'organic'], [/(^|\.)seznam\.cz$/, 'seznam', 'organic'], [/(^|\.)bing\.com$/, 'bing', 'organic'], [/(^|\.)duckduckgo\.com$/, 'duckduckgo', 'organic'],
+    [/(^|\.)yahoo\./, 'yahoo', 'organic'], [/(^|\.)ecosia\.org$/, 'ecosia', 'organic'], [/(^|\.)(chatgpt|openai)\.com$/, 'chatgpt', 'ai'], [/(^|\.)perplexity\.ai$/, 'perplexity', 'ai'], [/(^|\.)claude\.ai$/, 'claude', 'ai'], [/^copilot\./, 'copilot', 'ai']];
+  try { ref = document.referrer ? new URL(document.referrer).hostname.replace(/^www\./, '') : ''; } catch (e) {}
+  if (ref === location.hostname.replace(/^www\./, '') || /(^|\.)(reklo\.cz|getreklo\.com)$/.test(ref)) ref = '';
+  var k = ref && KDO.filter(function (x) { return x[0].test(ref); })[0], tag = q.get('utm_source');
+  o = { utm_source: tag || (k ? k[1] : ref), utm_medium: q.get('utm_medium') || (tag || !ref ? '' : k ? k[2] : 'referral'), utm_campaign: q.get('utm_campaign') || '', ref: q.get('ref') || '' };
+  window.rkDrz = function () { try { if (o.utm_source || o.ref) sessionStorage.setItem(KEY, JSON.stringify(o)); else o = JSON.parse(sessionStorage.getItem(KEY) || 'null') || o; } catch (e) {} };
+  // Bez kampaně z odkazu je kampaní stránka, ze které člověk do aplikace šel.
+  window.rkOdkud = function () {
+    var x = { utm_source: o.utm_source, utm_medium: o.utm_medium, utm_campaign: o.utm_campaign || location.pathname.replace(/index\.html$/, '').replace(/^\/|\/$/g, '') || 'uvod', ref: o.ref };
+    return Object.keys(x).filter(function (n) { return x[n]; }).map(function (n) { return [n, String(x[n]).slice(0, 80)]; });
+  };
+  window.rkDotaz = function () { return rkOdkud().map(function (a) { return a[0] + '=' + encodeURIComponent(a[1]); }).join('&'); };
+  function odkaz(e) { var a = e.target.closest && e.target.closest('a[href^="' + APP + '"]'); if (a && !/[?&]utm_/.test(a.search)) a.search += (a.search ? '&' : '?') + rkDotaz(); }
+  document.addEventListener('click', odkaz, true); document.addEventListener('auxclick', odkaz, true);
+  document.addEventListener('submit', function (e) {
+    var f = e.target; if (String(f.action).indexOf(APP) !== 0) return;
+    // Návody mají ve formuláři napsaný zdroj „navod“ a svou adresu: skutečný zdroj ho nahradí, když ho známe.
+    rkOdkud().forEach(function (a) { var i = f.querySelector('input[name="' + a[0] + '"]'); if (!i) { i = document.createElement('input'); i.type = 'hidden'; i.name = a[0]; f.appendChild(i); } i.value = a[1]; });
+  }, true);
+})();
+
 /* Měření webu Reklo: GA4 a Meta Pixel, spustí se až po souhlasu s cookies. */
 (function () {
   var GA_ID = 'G-WHVMFFFCEC';
@@ -13,6 +39,7 @@
 
   function load() {
     if (on) return; on = true;
+    rkDrz();
     if (GA_ID) {
       var s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID; document.head.appendChild(s);
       window.dataLayer = window.dataLayer || [];
