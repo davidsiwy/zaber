@@ -9,6 +9,7 @@ _vse = {p['slug'].split('/')[-1] for p in pages.REGISTRY}
 for p in pages.REGISTRY:
     ch = [r for r in p['rel'] if r.split('/')[-1] not in _vse]
     if ch: print('chybí rel:', p['slug'], ch)
+import pata; pata.obnov()  # odkaz na nejbližší svátek v patičce úvodních stránek
 import csv_data; csv_data.run()  # výsledky studií ke stažení
 import pravni; pravni.run()  # podmínky, ochrana údajů, mazání dat, 404
 import anglicky_web  # angličtina a další jazyky mají vlastní doménu: na GitHubu zůstávají v en/ jen přesměrování, celý web staví tools/vse.sh

@@ -1,8 +1,17 @@
 """Patička webu po sloupcích, stejná na úvodní stránce i u návodů. Odkazy vede tady, na jednom místě.
-Úvodní stránka: python3 tools/pata.py vymění kus mezi <!--pata--> a <!--/pata--> v index.html, anglickou si bere build_en_home.py."""
-import os, re
+Úvodní stránka: python3 tools/pata.py vymění kus mezi <!--pata--> a <!--/pata--> v index.html, anglickou si bere build_en_home.py.
+Odkaz na nejbližší svátek se mění podle data sám, i při denním sestavení na GitHubu (obnov)."""
+import datetime, os, re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 APP = 'https://app.reklo.cz'
+NOW = os.environ.get('REKLO_DATE') or datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=1))).date().isoformat()  # jako v pages.py
+# Do kterého dne se na co odkazuje. Stránky jsou psané na rok 2027, po posledním dni odkaz prostě zmizí.
+SEZONA = [('2027-02-14', ('/valentyn-na-instagramu/', 'Nápady na Valentýna'), ('/en/valentines-day-marketing-ideas/', 'Valentine’s Day ideas')),
+          ('2027-03-28', ('/velikonoce-na-instagramu/', 'Nápady na Velikonoce'), ('/en/easter-marketing-ideas/', 'Easter ideas')),
+          ('2027-05-09', ('/den-matek-na-instagramu/', 'Nápady na Den matek'), ('/en/mothers-day-marketing-ideas/', 'Mother’s Day ideas')),
+          ('2027-08-31', ('/marketingovy-kalendar-2027/', 'Marketingový kalendář 2027'), ('/en/social-media-calendar-2027/', 'Marketing calendar 2027')),
+          ('2027-12-24', ('/vanocni-reklama-na-facebooku/', 'Vánoční reklama'), ('/en/christmas-marketing-ideas/', 'Christmas ideas'))]
+sezona = lambda lang: next(([cs if lang == 'cs' else en] for do, cs, en in SEZONA if NOW <= do), [])
 LOGO = '<svg viewBox="0 0 3218 750" aria-hidden="true"><use href="#zlogo"/></svg>'
 S = {
     'cs': dict(home='/', label='Patička', slogan='Reklamy, které prodávají.', cta='Vytvořit zdarma', top='Reklo, zpět nahoru',
@@ -26,7 +35,7 @@ def html(lang, wrap='wrap', switch=None, start='#start'):
     def a(href, name):
         if name in ('English', 'Čeština'): return f'<a href="{switch or href}" hreflang="{other}" lang="{other}">{name}</a>'
         return f'<a href="{href}">{name}</a>'
-    cols = ''.join(f'<div><p class="foot-h">{h}</p><ul>' + ''.join(f'<li>{a(u, n)}</li>' for u, n in ls) + '</ul></div>' for h, ls in t['cols'])
+    cols = ''.join(f'<div><p class="foot-h">{h}</p><ul>' + ''.join(f'<li>{a(u, n)}</li>' for u, n in (ls[:-1] + sezona(lang) + ls[-1:] if i == 2 else ls)) + '</ul></div>' for i, (h, ls) in enumerate(t['cols']))
     return (f'<footer class="foot"><div class="{wrap} foot-in"><div class="foot-b"><a class="logo" href="{"#top" if start == "#start" else t["home"]}" aria-label="{t["top"] if start == "#start" else "Reklo"}">{LOGO}</a>'
             f'<p>{t["slogan"]}</p><a class="btn btn-s" href="{start}">{t["cta"]}</a></div><nav class="foot-cols" aria-label="{t["label"]}">{cols}</nav><p class="foot-co">{t["co"]}</p></div></footer>')
 
@@ -37,6 +46,15 @@ def apply(s, lang, wrap=lambda b: b):
     return s
 
 
+def obnov():
+    for f, l in (('index.html', 'cs'), ('en/index.html', 'en')):
+        p = os.path.join(ROOT, f)
+        if not os.path.exists(p): continue
+        s = open(p, encoding='utf-8').read()
+        if '<!--pata-->' not in s: continue  # po přestěhování angličtiny je tam jen přesměrování
+        n = apply(s, l)
+        if n != s: open(p, 'w', encoding='utf-8').write(n)
+
+
 if __name__ == '__main__':
-    p = os.path.join(ROOT, 'index.html'); s = open(p, encoding='utf-8').read()
-    open(p, 'w', encoding='utf-8').write(apply(s, 'cs')); print('patička hotová')
+    obnov(); print('patička hotová')
