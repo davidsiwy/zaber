@@ -21,6 +21,7 @@
     var f = e.target; if (String(f.action).indexOf(APP) !== 0) return;
     // Návody mají ve formuláři napsaný zdroj „navod“ a svou adresu: skutečný zdroj ho nahradí, když ho známe.
     rkOdkud().forEach(function (a) { var i = f.querySelector('input[name="' + a[0] + '"]'); if (!i) { i = document.createElement('input'); i.type = 'hidden'; i.name = a[0]; f.appendChild(i); } i.value = a[1]; });
+    if (window.rkTrack) rkTrack('Lead', { content_name: 'video zdarma' });  // stejná událost jako z úvodní stránky, odejde jen se souhlasem
   }, true);
 })();
 
