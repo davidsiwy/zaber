@@ -195,7 +195,7 @@ page('jak-dlouhy-ma-byt-reel',
 </tbody></table></div>
 <p class="src">Limity podle nápovědy sítí a přehledu Buffer, stav prosinec 2026.</p>
 <h2>Reklama je jiná</h2>
-<p>V placené reklamě máme čísla přímo z nákupů: nejlíp vycházela videa mezi 12 a 25 vteřinami. Rozepsané je to v článku <a href="/jak-dlouhe-ma-byt-reklamni-video/">jak dlouhé má být reklamní video</a>.</p>
+<p>V placené reklamě máme čísla přímo z nákupů: nejlíp vycházela videa mezi 12 a 25 vteřinami. Rozepsané je to v článku o tom, <a href="/jak-dlouhe-ma-byt-reklamni-video/">jak dlouhé má být reklamní video</a>.</p>
 {zdroj(True, '4 468 730 příspěvků od 172 512 profilů')}''',
      [('Jak dlouhý může být Reel na Instagramu?', 'Až 20 minut. Lidem, kteří vás nesledují, ale Instagram doporučuje jen Reels do tří minut.'),
       ('Jsou kratší videa lepší?', 'Ne automaticky. Od deseti vteřin do dvou minut se zhlédnutí podle délky skoro neliší. Kratší video je lepší jen tehdy, když v něm nic nechybí.'),
@@ -227,7 +227,7 @@ page('how-long-should-a-reel-be',
 </tbody></table></div>
 <p class="src">Limits from the platforms' help pages and Buffer, as of December 2026.</p>
 <h2>Ads are different</h2>
-<p>For paid ads we have numbers straight from purchases: videos between 12 and 25 seconds did best. The details are in <a href="/en/how-long-should-a-video-ad-be/">how long should a video ad be</a>.</p>
+<p>For paid ads we have numbers straight from purchases: videos between 12 and 25 seconds did best. The details are in our article on <a href="/en/how-long-should-a-video-ad-be/">how long a video ad should be</a>.</p>
 {zdroj(False, '4,468,730 posts from 172,512 profiles')}''',
      [('How long can an Instagram Reel be?', 'Up to 20 minutes. But Instagram recommends only Reels of up to three minutes to people who do not follow you.'),
       ('Are shorter videos better?', 'Not automatically. Between ten seconds and two minutes, views hardly change with length. Shorter is better only when nothing is missing.'),

@@ -50,7 +50,7 @@ page('popisky-na-instagram',
 <h2>Jak napsat vlastní popisek</h2>
 {ol(['<b>Neopisujte fotku.</b> Západ slunce je vidět. Napište, co vidět není: že jste na něj čekali dvě hodiny.', '<b>Jedna věta stačí.</b> Na 4,5 milionu příspěvků jsme ověřili, že délka popisku zhlédnutí skoro nemění. Texty nad 220 znaků vycházely o pár procent hůř.', '<b>Konkrétní slovo místo velkého.</b> „Devět set metrů převýšení“ je víc než „úžasný výlet“.', '<b>Přečtěte ho nahlas.</b> Když byste to kamarádovi neřekli, nepište to.'])}
 <h2>Co do popisku nepsat</h2>
-<p>Pokud vám jde o dosah, vynechte „označte kamaráda“, „odkaz v profilu“, „sledujte nás“ a soutěže. Příspěvky s nimi mají u stejných profilů o 6 až 15 procent méně zhlédnutí. Podrobně to rozebíráme ve studii <a href="/co-zvysuje-dosah-na-instagramu-a-tiktoku/">co opravdu zvyšuje dosah</a>.</p>''',
+<p>Pokud vám jde o dosah, vynechte „označte kamaráda“, „odkaz v profilu“, „sledujte nás“ a soutěže. Příspěvky s nimi mají u stejných profilů o 6 až 15 procent méně zhlédnutí. Podrobně to rozebíráme ve studii o tom, <a href="/co-zvysuje-dosah-na-instagramu-a-tiktoku/">co opravdu zvyšuje dosah</a>.</p>''',
      [('Jak dlouhý může být popisek na Instagramu?', 'Až 2 200 znaků. V náhledu se ale ukáže jen zhruba prvních 125, proto to důležité napište na začátek.'),
       ('Kolik hashtagů dát pod příspěvek?', 'Nejvýš pět, víc jich Instagram od prosince 2025 nepustí. Vyberte obor, místo a to, co na fotce je.'),
       ('Můžu si popisky odsud zkopírovat?', 'Ano, jsou k volnému použití. Klepněte na Kopírovat a vložte je pod fotku.'),

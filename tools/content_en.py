@@ -76,7 +76,7 @@ page('video-ads-for-ecommerce',
 <p>At least three angles: the problem it solves, the joy of the product and a seasonal occasion such as Christmas. Run them side by side and after a few days keep the ones with the lowest cost per purchase.</p>
 <!--videa-->
 <h2>Watch out for</h2>
-{ul(['<b>Measure purchases, not views.</b> Without the Meta Pixel or Conversions API you do not know which ad sells. More in ' + link('how-to-make-a-facebook-ad', 'how to make a Facebook ad') + '.', '<b>The price after the problem.</b> A discount in the first second did not work in our data.', '<b>Too much text.</b> Product descriptions belong on your site, not over the video.'])}''',
+{ul(['<b>Measure purchases, not views.</b> Without the Meta Pixel or Conversions API you do not know which ad sells. More in our guide on ' + link('how-to-make-a-facebook-ad', 'how to make a Facebook ad') + '.', '<b>The price after the problem.</b> A discount in the first second did not work in our data.', '<b>Too much text.</b> Product descriptions belong on your site, not over the video.'])}''',
      [('How much does a product video cost?', 'An editor or agency charges from hundreds to thousands of dollars. ' + PLANS),
       ('Do I need an influencer?', 'Not necessarily. In our data an ordinary person speaking naturally worked best, including the owner or a colleague.'),
       ('Does it work for TikTok?', 'Yes. Reklo prepares 9:16 for Reels, Stories and TikTok and 4:5 for the Facebook and Instagram feed.')],
@@ -323,7 +323,7 @@ page('free-ad-score',
 <h2>How we score ads</h2>
 {RULES}
 <h2>How we score Reels and TikToks</h2>
-<p>What sells in an ad hurts a Reel. That is why it has its own scale. We tested it blind on 240 random videos where we know how long people really watched: of the quarter with the lowest score 7% of videos held people, of the quarter with the highest score 80%. How we measured it is in the guide {link('how-to-make-reels-for-business', 'how to make Reels')}.</p>
+<p>What sells in an ad hurts a Reel. That is why it has its own scale. We tested it blind on 240 random videos where we know how long people really watched: of the quarter with the lowest score 7% of videos held people, of the quarter with the highest score 80%. How we measured it is in our guide on {link('how-to-make-reels-for-business', 'how to make Reels')}.</p>
 {REEL_RULES}
 <h2>How we score brand Reels</h2>
 <p>Sometimes it is not about views but about the impression. Mark such a video as a brand Reel. We look at the first picture, light and colour, rhythm, restraint, whether there is a person, a place and a small event in it, and whether you can tell whose it is.</p>

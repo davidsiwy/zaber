@@ -54,7 +54,7 @@ page(
 </tbody></table>
 <p>Ceny jsou konečné, STRACTLY s.r.o. není plátce DPH. Bez závazku a první video je zdarma, bez karty.</p>
 <h2>Co video nezahrnuje</h2>
-<p>Cena videa a cena reklamy jsou dvě různé věci. Rozpočet na zobrazování reklamy platíte přímo Metě nebo TikToku. Kolik dát do reklamy, rozebíráme v článku {link('kolik-stoji-reklama-na-facebooku', 'kolik stojí reklama na Facebooku')}.</p>
+<p>Cena videa a cena reklamy jsou dvě různé věci. Rozpočet na zobrazování reklamy platíte přímo Metě nebo TikToku. Kolik dát do reklamy, rozebíráme v článku o tom, {link('kolik-stoji-reklama-na-facebooku', 'kolik stojí reklama na Facebooku')}.</p>
 <!--videa-->''',
     [('Kolik stojí střih reklamního videa?', 'U střihače na volné noze obvykle od 1 500 Kč za krátké video. V Reklu je střih součástí plánu od 1 990 Kč měsíčně.'),
      ('Je levné video horší?', 'Ne nutně. V našich datech prodávala videa z telefonu s mluvícím člověkem lépe než drahá produkce, která působila jako reklama.'),
@@ -83,7 +83,7 @@ page(
 <!--videa-->
 <h2>Skryté náklady</h2>
 {ul(['<b>Videa.</b> Agentura nebo střihač, viz ' + link('kolik-stoji-reklamni-video', 'kolik stojí reklamní video') + '.', '<b>Čas na správu.</b> Hodina týdně na kontrolu výsledků stačí.', '<b>Agentura na správu reklam</b>, pokud ji nechcete dělat sami.'])}
-<p>Jak reklamu nastavit, popisujeme krok za krokem v návodu {link('jak-udelat-reklamu-na-facebooku', 'jak udělat reklamu na Facebooku')}.</p>''',
+<p>Jak reklamu nastavit, popisujeme krok za krokem v návodu, {link('jak-udelat-reklamu-na-facebooku', 'jak udělat reklamu na Facebooku')}.</p>''',
     [('Jaký je minimální rozpočet na reklamu na Facebooku?', 'Meta má jen nízký minimální denní rozpočet. Prakticky má smysl začít s pár stovkami korun denně, aby bylo z čeho vyhodnocovat.'),
      ('Je reklama na Instagramu dražší než na Facebooku?', 'Obě běží ze stejného Správce reklam a Meta peníze rozděluje tam, kde je výsledek levnější. Nemusíte je řešit zvlášť.'),
      ('Platí se DPH z reklamy na Facebooku?', 'Meta fakturuje z Irska bez české DPH. Plátci DPH ji přiznávají sami v režimu přenesení daňové povinnosti a neplátci se kvůli tomu stávají identifikovanou osobou.'),
@@ -112,7 +112,7 @@ page(
 {ul(['Nemáte nikoho, kdo by měl na sítě pár hodin týdně.', 'Potřebujete strategii a velké kampaně, ne jen pravidelný obsah.', 'Rozpočet na reklamu je tak velký, že se vyplatí specialista na správu kampaní.'])}
 <h2>Kdy to zvládnete sami</h2>
 {ul(['Máte co ukázat: provoz, výrobu, práci na zakázce.', 'Někdo z firmy má jednou týdně deset minut na natáčení telefonem.', 'Chcete mít jistotu, že videa jsou postavená na tom, co prodává, ne na vkusu.'])}
-<p>Jak na to, popisujeme v návodech {link('jak-natocit-reels', 'jak natočit Reels')} a {link('jak-udelat-reklamu-na-facebooku', 'jak udělat reklamu na Facebooku')}.</p>
+<p>Jak na to, popisujeme v návodech, {link('jak-natocit-reels', 'jak natočit Reels')} a {link('jak-udelat-reklamu-na-facebooku', 'jak udělat reklamu na Facebooku')}.</p>
 <!--videa-->''',
     [('Kolik stojí správa sociálních sítí?', 'U agentury obvykle desítky tisíc korun měsíčně, u freelancera jednotky až nižší desítky tisíc. Natáčení a rozpočet na reklamu bývají zvlášť.'),
      ('Je v ceně správy i reklama?', 'Většinou ne. Rozpočet na reklamu se platí zvlášť Metě a správa kampaní bývá za příplatek.'),

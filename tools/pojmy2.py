@@ -81,7 +81,7 @@ p('cs', 'algoritmus-instagramu', 'Algoritmus Instagramu 2027: podle čeho řadí
 <h2>Co jsme ověřili na datech</h2>
 <p>Porovnali jsme 4,5 milionu příspěvků ze 172 tisíc profilů na TikToku, který funguje podobně. Každý příspěvek jsme srovnali s ostatními od téhož autora:</p>
 {bars2([('pokračování', 17.2), ('odpověď na komentář', 13), ('něco vtipného', 11.5), ('cena v popisku', 10), ('návod', 6.8), ('hashtag #viral', 6.2), ('nejlepší proti nejhorší denní hodině', 4), ('výzva „sledujte nás“', -10.6), ('soutěž', -14.6)], 'cs', 'Rozdíl v počtu zhlédnutí proti obvyklému příspěvku stejného profilu.', 0)}
-<p>Hodina zveřejnění, délka a hashtagy dohromady nevysvětlí ani půl procenta rozdílů. Rozhoduje, o čem video je a jestli má člověk důvod se dívat dál. Celé výsledky jsou ve studii <a href="/co-zvysuje-dosah-na-instagramu-a-tiktoku/">co opravdu zvyšuje dosah</a>.</p>
+<p>Hodina zveřejnění, délka a hashtagy dohromady nevysvětlí ani půl procenta rozdílů. Rozhoduje, o čem video je a jestli má člověk důvod se dívat dál. Celé výsledky jsou ve studii o tom, <a href="/co-zvysuje-dosah-na-instagramu-a-tiktoku/">co opravdu zvyšuje dosah</a>.</p>
 <h2>Pověry, na které se můžete vykašlat</h2>
 {ul(['<b>„Po zveřejnění musíte hodinu reagovat.“</b> Odpovídat je slušnost, trik to není.', '<b>„Firemní účet má menší dosah.“</b> Instagram to opakovaně popřel.', '<b>„Musíte přidávat denně.“</b> Lepší je jeden příspěvek, který lidé dokoukají, než sedm, které přejedou.', '<b>„Úprava popisku dosah zabije.“</b> Nic takového Instagram neuvádí.'])}
 <h2>Co z toho plyne pro vás</h2>
@@ -101,7 +101,7 @@ p('en', 'instagram-algorithm', 'Instagram Algorithm 2027: How It Ranks Posts and
 <h2>What we checked against data</h2>
 <p>We compared 4.5 million posts from 172,000 profiles on TikTok, which works in a similar way. Each post was measured against the other posts of the same author:</p>
 {bars2([('part two', 17.2), ('reply to a comment', 13), ('something funny', 11.5), ('a price in the caption', 10), ('how-to', 6.8), ('hashtag #viral', 6.2), ('best vs worst daytime hour', 4), ('"follow us"', -10.6), ('giveaway', -14.6)], 'en', 'Difference in views compared with the usual post of the same profile.', 0)}
-<p>The hour, the length and the hashtags together explain less than half a percent of the differences. What decides is the subject and whether people have a reason to keep watching. The full results are in the study <a href="/en/what-gets-more-views-on-tiktok-and-instagram/">what actually gets more views</a>.</p>
+<p>The hour, the length and the hashtags together explain less than half a percent of the differences. What decides is the subject and whether people have a reason to keep watching. The full results are in our study on <a href="/en/what-gets-more-views-on-tiktok-and-instagram/">what actually gets more views</a>.</p>
 <h2>Myths you can forget</h2>
 {ul(['<b>"You must reply for an hour after posting."</b> Replying is polite, not a trick.', '<b>"Business accounts get less reach."</b> Instagram has denied this repeatedly.', '<b>"You have to post daily."</b> One post that people finish beats seven they scroll past.', '<b>"Editing the caption kills reach."</b> Instagram says nothing of the kind.'])}
 <h2>What this means for you</h2>
@@ -160,7 +160,7 @@ p('cs', 'copywriting', 'Copywriting: co to je, příklady a kolik stojí | Reklo
 <h2>Kdy si najmout copywritera</h2>
 <p>Vyplatí se u textů, které vydrží roky: hlavní stránka webu, popis služby, e-maily po objednávce. Agentury účtují za hodinu copywritera podle přehledu MediaGuru za rok 2026 v průměru kolem 2 500 Kč, lidé na volné noze výrazně méně. U popisků na Instagram, kterých potřebujete desítky měsíčně, to nedává smysl.</p>
 <h2>Texty k reklamě</h2>
-<p>Jak přesně postavit první řádek, délku a výzvu, najdete v návodu <a href="/jak-napsat-text-k-reklame-na-facebooku/">jak napsat text k reklamě na Facebooku</a>. Reklo ke každému videu napíše text samo a vychází z toho, co opravdu máte na webu, takže nevymýšlí, co neplatí.</p>''',
+<p>Jak přesně postavit první řádek, délku a výzvu, najdete v návodu, <a href="/jak-napsat-text-k-reklame-na-facebooku/">jak napsat text k reklamě na Facebooku</a>. Reklo ke každému videu napíše text samo a vychází z toho, co opravdu máte na webu, takže nevymýšlí, co neplatí.</p>''',
   [('Jaký je rozdíl mezi copywritingem a copyrightem?', 'Copywriting je psaní textů. Copyright je autorské právo. Kromě podobného slova nemají nic společného.'), ('Kolik bere copywriter?', 'Agentury účtují v průměru kolem 2 500 Kč za hodinu, lidé na volné noze méně. Často se platí za stránku textu nebo za hotový celek.'), ('Může psát texty umělá inteligence?', 'Může, když jí dáte fakta. Bez nich napíše přesně ty věty z levého sloupce tabulky.')],
   ['Copywriting je psaní textů, po kterých člověk něco udělá.', 'Pište to, co může říct jen vaše firma: číslo, jméno, čas, místo.', 'Škrtněte první větu a přečtěte zbytek nahlas.'], 'Copywriting', ('jak-napsat-text-k-reklame-na-facebooku', 'storytelling', 'popisky-na-instagram'))
 
@@ -177,7 +177,7 @@ p('cs', 'storytelling', 'Storytelling: co to je a příklady pro malé firmy | R
 <h2>Kde takové příběhy vzít</h2>
 {ul(['Na co se zákazníci ptají a co vás na tom překvapilo.', 'Zakázka, která skoro nedopadla.', 'Věc, kterou děláte jinak než ostatní, a proč jste s tím začali.', 'První den, první zákazník, největší chyba.'])}
 <h2>Příběh ve dvaceti vteřinách</h2>
-<p>Video nemá čas na úvod. Začněte uprostřed: „Měla jedenáct dní do svatby a šaty o dvě čísla menší.“ Pak ukažte práci a výsledek nechte na poslední tři vteřiny. Jak to natočit, je v návodu <a href="/jak-natocit-reels/">jak natočit Reels pro firmu</a>.</p>
+<p>Video nemá čas na úvod. Začněte uprostřed: „Měla jedenáct dní do svatby a šaty o dvě čísla menší.“ Pak ukažte práci a výsledek nechte na poslední tři vteřiny. Postup je v návodu, <a href="/jak-natocit-reels/">jak natočit Reels pro firmu</a>.</p>
 <h2>Čemu se vyhnout</h2>
 {ul(['<b>Vymyšleným zákazníkům.</b> Pozná se to a je to klamavé.', '<b>Příběhu o zakladateli, který měl sen.</b> Ten má každý.', '<b>Ponaučení na konci.</b> Když ho musíte vysvětlit, příběh nefungoval.'])}''',
   [('Co znamená storytelling?', 'Vyprávění příběhů. V marketingu to znamená ukázat firmu na tom, co se stalo, místo na tom, co o sobě tvrdí.'), ('Hodí se storytelling do reklamy?', 'Ano, hlavně u služeb a dražších věcí. U akce na dvoje boty stačí ukázat boty a cenu.'), ('Musí být příběh pravdivý?', 'Ano. Detaily, které by zákazníka prozradily, změňte, ale co se nestalo, nepište.')],

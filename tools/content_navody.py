@@ -30,7 +30,7 @@ page(
 <p>Meta potřebuje po spuštění čas, než se naučí, komu reklamu ukazovat. Během prvních dnů reklamy neupravujte. Měňte je až podle výsledků za několik dní.</p>
 <h2>Nejčastější chyby</h2>
 {ul(['Jedno video, které běží celý měsíc.', 'Cíl Interakce nebo Povědomí, když chcete prodávat.', 'Úzké publikum poskládané z deseti zájmů.', 'Video vodorovně, které se v telefonu zmenší na proužek.', 'Logo a hlasitá hudba v první vteřině.', 'Změny reklamy každý den, takže se algoritmus nestihne nic naučit.'])}
-<p>Kolik to celé stojí, rozepisujeme v článku {link('kolik-stoji-reklama-na-facebooku', 'kolik stojí reklama na Facebooku')}. Pokud nechcete stříhat sami, Reklo z vašich záběrů udělá několik verzí reklamy naráz a každou ohodnotí podle dat z našich kampaní.</p>''',
+<p>Kolik to celé stojí, rozepisujeme v článku o tom, {link('kolik-stoji-reklama-na-facebooku', 'kolik stojí reklama na Facebooku')}. Pokud nechcete stříhat sami, Reklo z vašich záběrů udělá několik verzí reklamy naráz a každou ohodnotí podle dat z našich kampaní.</p>''',
     [('Kolik stojí reklama na Facebooku?', 'Rozpočet si určujete sami, začít jde s pár stovkami korun denně. Cena za zákazníka se liší podle oboru a hlavně podle kvality videa.'),
      ('Je lepší propagovat příspěvek, nebo použít Správce reklam?', 'Na prodeje a poptávky Správce reklam. Propagace příspěvku je jednodušší, ale neumí porovnat víc verzí a cílit na nákupy.'),
      ('Jak dlouho trvá, než reklama začne fungovat?', 'Počítejte s několika dny, než se Meta naučí, komu reklamu ukazovat. Do té doby reklamy neupravujte.'),
@@ -55,9 +55,9 @@ page(
 {RULES}
 <!--videa-->
 <h2>Kolik dát do reklamy na Instagramu</h2>
-<p>Rozpočet určujete sami a začít jde s pár stovkami korun denně. Důležitější než výše rozpočtu je mít víc verzí videa, aby bylo s čím porovnávat. Podrobně to rozebíráme v článku {link('kolik-stoji-reklama-na-facebooku', 'kolik stojí reklama na Facebooku a Instagramu')}.</p>
+<p>Rozpočet určujete sami a začít jde s pár stovkami korun denně. Důležitější než výše rozpočtu je mít víc verzí videa, aby bylo s čím porovnávat. Podrobně to rozebíráme v článku o tom, {link('kolik-stoji-reklama-na-facebooku', 'kolik stojí reklama na Facebooku a Instagramu')}.</p>
 <h2>Organický obsah a reklama</h2>
-<p>Reklama funguje lépe, když profil žije. Člověk, který na reklamu klikne, se často podívá na profil, a když tam najde poslední příspěvek z loňska, odejde. Pár Reelsů týdně stačí. Jak je natáčet, popisujeme v návodu {link('jak-natocit-reels', 'jak natočit Reels pro firmu')}.</p>''',
+<p>Reklama funguje lépe, když profil žije. Člověk, který na reklamu klikne, se často podívá na profil, a když tam najde poslední příspěvek z loňska, odejde. Pár Reelsů týdně stačí. Jak je natáčet, popisujeme v návodu, {link('jak-natocit-reels', 'jak natočit Reels pro firmu')}.</p>''',
     [('Kolik stojí reklama na Instagramu?', 'Rozpočet si určujete sami, začít jde s pár stovkami korun denně. Cena za zákazníka záleží hlavně na kvalitě videa.'),
      ('Potřebuji kvůli reklamě na Instagramu i Facebook?', 'Pro propagaci přímo v aplikaci ne. Pro Správce reklam ano, protože se reklamy spravují přes Meta Business Suite.'),
      ('Jaký formát videa použít?', 'Na výšku 9:16 pro Reels a Stories a 4:5 pro feed.'),
@@ -122,7 +122,7 @@ page(
 <tr><td>Nabídka</td><td>nepatří do videa ani do popisku</td><td>zhruba ve třetině</td></tr>
 <tr><td>Konec</td><td>hned po pointě</td><td>jasná výzva, co udělat</td></tr>
 </tbody></table>
-<p>Co prodává v reklamě, rozebíráme na stránce {link('co-prodava-ve-video-reklamach', 'co prodává ve video reklamách')}.</p>
+<p>Reklamě se věnujeme zvlášť, na stránce o tom, {link('co-prodava-ve-video-reklamach', 'co prodává ve video reklamách')}.</p>
 <h2>Technika</h2>
 {ul(['Točte na výšku a otřete čočku.', 'Stoupněte si čelem k oknu.', 'Mluvte blízko telefonu, zvuk je důležitější než obraz.', 'Každý záběr pět až deset vteřin a pár vteřin navíc před a po.', 'Na začátek dejte krátký titulek, dvě až sedm slov.'])}
 <!--videa-->
@@ -150,7 +150,7 @@ page(
 {RULES}
 <!--videa-->
 <h2>Pro koho TikTok dává smysl</h2>
-<p>TikTok je silný u produktů, které se dají ukázat vizuálně a koupit rychle: e-shopy, jídlo, kosmetika, služby s výraznou proměnou. U místních služeb pro starší zákazníky bývá lepší začít na Facebooku a Instagramu, viz návod {link('jak-udelat-reklamu-na-facebooku', 'jak udělat reklamu na Facebooku')}.</p>''',
+<p>TikTok je silný u produktů, které se dají ukázat vizuálně a koupit rychle: e-shopy, jídlo, kosmetika, služby s výraznou proměnou. U místních služeb pro starší zákazníky bývá lepší začít na Facebooku a Instagramu, viz návod, {link('jak-udelat-reklamu-na-facebooku', 'jak udělat reklamu na Facebooku')}.</p>''',
     [('Kolik stojí reklama na TikToku?', 'Rozpočet si určujete sami. TikTok ale vyžaduje vyšší minimální denní rozpočet než Meta, takže počítejte s vyšším startem.'),
      ('Jaký formát videa použít?', 'Na výšku 9:16, ideálně 12 až 25 vteřin.'),
      ('Můžu použít stejné video jako na Instagram?', 'Ano, pokud nevypadá jako reklama. Video z telefonu s člověkem, který mluví, funguje na obou.')],
@@ -199,7 +199,7 @@ page(
 <h2>Co natočit, když nevíte, co natočit</h2>
 {ul(['<b>Produkt nebo službu v akci</b>: 5 krátkých záběrů.', '<b>Lidi</b>: 3 záběry vás nebo týmu při práci.', '<b>Detaily</b>: 4 záběry zblízka.', '<b>Místo</b>: 3 záběry provozovny.', '<b>Před a po</b>: 2 dvojice, pokud vaše práce něco mění.', '<b>Zákazníka</b>: 1 až 3 krátké reakce, se souhlasem.'])}
 <!--videa-->
-<p>Až záběry máte, nahrajte je do Rekla. Sestříhá z nich reklamy podle těchto pravidel, ohodnotí je a napíše vám scénář na příští natáčení. Jak reklamu spustit, najdete v návodu {link('jak-udelat-reklamu-na-facebooku', 'jak udělat reklamu na Facebooku')}.</p>''',
+<p>Až záběry máte, nahrajte je do Rekla. Sestříhá z nich reklamy podle těchto pravidel, ohodnotí je a napíše vám scénář na příští natáčení. Jak reklamu spustit, najdete v návodu, {link('jak-udelat-reklamu-na-facebooku', 'jak udělat reklamu na Facebooku')}.</p>''',
     [('Jaký telefon potřebuji?', 'Jakýkoli z posledních let. Rozdíl dělá světlo a zvuk, ne model telefonu.'),
      ('Mám dávat hudbu?', 'Tichý podkres ano, ale ne místo mluveného slova a ne naplno v první vteřině.'),
      ('Kolik záběrů natočit?', 'Na jednu reklamu stačí čtyři až šest dobrých záběrů. Na celou sadu verzí deset až dvacet.'),
@@ -248,7 +248,7 @@ page(
 <p>Hodnocení stojí na stejných pravidlech, podle kterých Reklo stříhá reklamy. Vyčetli jsme je z kampaní Vista Resortu, Taskeru a Magu:</p>
 {RULES}
 <h2>Podle čeho hodnotíme Reels a TikTok</h2>
-<p>Co prodává v reklamě, Reelsu škodí. Proto má vlastní stupnici. Vyzkoušeli jsme ji naslepo na 240 náhodných videích, u kterých víme, jak dlouho se na ně lidé opravdu dívali: ze čtvrtiny s nejnižším skóre lidi udrželo 7 % videí, ze čtvrtiny s nejvyšším 80 %. Jak jsme to měřili, popisujeme v návodu {link('jak-natocit-reels', 'jak natočit Reels')}.</p>
+<p>Co prodává v reklamě, Reelsu škodí. Proto má vlastní stupnici. Vyzkoušeli jsme ji naslepo na 240 náhodných videích, u kterých víme, jak dlouho se na ně lidé opravdu dívali: ze čtvrtiny s nejnižším skóre lidi udrželo 7 % videí, ze čtvrtiny s nejvyšším 80 %. Jak jsme to měřili, popisujeme v návodu, {link('jak-natocit-reels', 'jak natočit Reels')}.</p>
 {REEL_RULES}
 <h2>Podle čeho hodnotíme značkový reel</h2>
 <p>Někdy nejde o zhlédnutí, ale o dojem. Takové video vyberte jako značkový reel. Díváme se na první obraz, světlo a barvy, rytmus, střídmost, na to, jestli v něm je člověk, místo a drobná událost, a jestli je poznat, čí to je.</p>
@@ -275,7 +275,7 @@ page(
 <tr><th scope="row">AI generátor s umělými lidmi</th><td>Desítky až stovky dolarů měsíčně, zdarma většinou s vodoznakem</td><td>Minuty</td><td>Kontrola, jestli produkt vypadá jako ve skutečnosti</td></tr>
 <tr class="us"><th scope="row">Reklo</th><td>Od 1 990 Kč měsíčně, první video zdarma bez vodoznaku</td><td>Minuty</td><td>Pár záběrů z telefonu nebo adresa webu</td></tr>
 </tbody></table></div>
-<p>Ceny studií a střihačů jsou z veřejných českých ceníků v prosinci 2026, u studií pro případ, že si záběry natočíte sami. S natáčením je to víc. Podrobně to rozepisujeme v článku {link('kolik-stoji-reklamni-video', 'kolik stojí reklamní video')}.</p>
+<p>Ceny studií a střihačů jsou z veřejných českých ceníků v prosinci 2026, u studií pro případ, že si záběry natočíte sami. S natáčením je to víc. Podrobně to rozepisujeme v článku o tom, {link('kolik-stoji-reklamni-video', 'kolik stojí reklamní video')}.</p>
 <h2>Kdy dává smysl agentura</h2>
 <p>Když chcete jeden tým na strategii, natáčení, kampaně i vyhodnocení a máte na to rozpočet. Dobrá agentura vám ušetří přemýšlení. Počítejte s tím, že za tuhle cenu dostanete jednotky videí měsíčně, a zeptejte se, kolik různých konceptů to je. Meta dnes počítá podobné reklamy jako jednu, takže pět obměn stejného videa vám nepomůže.</p>
 <h2>Kdy střihač</h2>
@@ -285,7 +285,7 @@ page(
 <h2>Kdy AI generátor</h2>
 <p>Když prodáváte produkt, který se nemění, potřebujete desítky verzí a nevadí vám, že ho ukazuje člověk, který neexistuje. Pro restauraci, hotel, salon nebo řemeslníka se to moc nehodí. Zákazník chce vidět vaše místo a vaše lidi, a pozná, když to nejsou oni.</p>
 <h2>Kdy Reklo</h2>
-<p>Když máte co ukázat, ale nemáte čas to stříhat ani vymýšlet. Nahrajete záběry z telefonu nebo napíšete adresu webu a dostanete reklamy, reels, karusely i příběhy z vlastního materiálu. Každý kus je jiný nápad, má skóre ještě před spuštěním a scénář, co natočit příště. Pravidla vychází z našich kampaní za přes 300 milionů korun, popsali jsme je v článku {link('co-prodava-ve-video-reklamach', 'co prodává ve video reklamách')}.</p>
+<p>Když máte co ukázat, ale nemáte čas to stříhat ani vymýšlet. Nahrajete záběry z telefonu nebo napíšete adresu webu a dostanete reklamy, reels, karusely i příběhy z vlastního materiálu. Každý kus je jiný nápad, má skóre ještě před spuštěním a scénář, co natočit příště. Pravidla vychází z našich kampaní za přes 300 milionů korun, popsali jsme je v článku o tom, {link('co-prodava-ve-video-reklamach', 'co prodává ve video reklamách')}.</p>
 <h2>Kdy Reklo není pro vás</h2>
 {ul(['Chcete natáčecí štáb, herce a film na míru.', 'Potřebujete někoho, kdo vám povede rozpočet a nastaví kampaně. My děláme videa, spouštíte je vy nebo vaše agentura.', 'Chcete video s umělou postavou, která mluví místo vás. To schválně neděláme.', 'Nemáte telefon, čím natáčet, ani web s fotkami.'])}
 <h2>Na co se zeptat, než někam zadáte kartu</h2>

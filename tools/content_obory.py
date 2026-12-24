@@ -30,7 +30,7 @@ page(
 <!--videa-->
 <h2>Kolik verzí reklamy potřebujete</h2>
 <p>Jedno video, které běží měsíc, je sázka. Facebook a Instagram odměňují reklamy, které se od sebe liší, protože každá zasáhne trochu jiné lidi. Na firemní večírky jsme ve Vista Resortu pustili tři videa ze stejného natáčení: jedno prodávalo zážitek uprostřed lesa, druhé soukromí celé restaurace jen pro tým a třetí konkrétní volné termíny v lednu. Po pár dnech bylo jasné, které nosí poptávky, a rozpočet šel tam.</p>
-<p>Pokud nemáte čas stříhat, Reklo z vašich záběrů udělá několik konceptů naráz, každý ohodnotí a k tomu napíše scénář, co natočit příště. Víc v návodu {link('jak-udelat-reklamu-na-facebooku', 'jak udělat reklamu na Facebooku')}.</p>''',
+<p>Pokud nemáte čas stříhat, Reklo z vašich záběrů udělá několik konceptů naráz, každý ohodnotí a k tomu napíše scénář, co natočit příště. Víc v návodu, {link('jak-udelat-reklamu-na-facebooku', 'jak udělat reklamu na Facebooku')}.</p>''',
     [('Kolik stojí reklamní video pro restauraci?', 'Se střihačem obvykle od 1 500 Kč za krátké video, s agenturou a natáčením desítky tisíc. ' + PLANS),
      ('Musím mít profesionální kameru?', 'Ne. Stačí telefon. Reklamy natočené telefonem v přirozeném světle v našich kampaních fungovaly lépe než vyleštěná produkce.'),
      ('Jak dlouhá má být reklama pro restauraci?', 'Mezi 12 a 25 vteřinami. Reels nebo TikTok na profil může mít i minutu, když ukazuje celý postup a někdo k němu mluví.'),
@@ -137,7 +137,7 @@ page(
 {ul(['<b>Dárkové vouchery</b> na pobyt nebo wellness. Před Vánoci nejsilnější kampaň roku.', '<b>Víkendové pobyty</b> s konkrétním programem, ne obecně „přijeďte k nám“.', '<b>Firemní akce a teambuildingy</b>. Jedna poptávka vydělá víc než desítky nocí.', '<b>Mimosezónní balíčky</b> na termíny, které potřebujete zaplnit.'])}
 <!--videa-->
 <h2>Přímé rezervace místo provize</h2>
-<p>Každá rezervace přes reklamu a vlastní web je rezervace bez provize rezervačnímu portálu. Proto se u hotelů vyplatí měřit, kolik přímých rezervací reklama přivedla, a ne kolik měla zhlédnutí. Jak měření nastavit, popisujeme v návodu {link('jak-udelat-reklamu-na-facebooku', 'jak udělat reklamu na Facebooku')}.</p>''',
+<p>Každá rezervace přes reklamu a vlastní web je rezervace bez provize rezervačnímu portálu. Proto se u hotelů vyplatí měřit, kolik přímých rezervací reklama přivedla, a ne kolik měla zhlédnutí. Jak měření nastavit, popisujeme v návodu, {link('jak-udelat-reklamu-na-facebooku', 'jak udělat reklamu na Facebooku')}.</p>''',
     [('Kolik stojí reklamní video pro hotel?', 'Natáčení s agenturou stojí desítky tisíc korun. ' + PLANS),
      ('Potřebuji dron?', 'Ne. Záběr z dronu je hezký, ale v našich datech prodávaly víc záběry zevnitř a člověk, který mluví.'),
      ('Jak dlouhá má být reklama hotelu?', '12 až 25 vteřin. Delší prohlídka hotelu patří na web nebo na YouTube, ne do reklamy.'),
