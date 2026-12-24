@@ -3,219 +3,412 @@
 [
 "vie 1 ene",
 "Año Nuevo",
-"Una cosa que este año harás de otra manera"
+"Una cosa que este año harás de otra manera",
+[
+[
+"01-01",
+"01-01"
+]
+]
 ],
 [
 "5 y 6 ene",
 "Cabalgata y Reyes",
-"Los regalos se compran hasta la tarde del 5. Las tarjetas regalo por correo electrónico salvan a los que llegan tarde"
+"Los regalos se compran hasta la tarde del 5. Las tarjetas regalo por correo electrónico salvan a los que llegan tarde",
+[
+[
+"01-05",
+"01-06"
+]
+]
 ],
 [
 "desde el 7 ene",
 "Rebajas de enero",
-"Enseña una prenda y el precio, no un cartel de descuento"
+"Enseña una prenda y el precio, no un cartel de descuento",
+[
+[
+"01-07",
+"01-07"
+]
+]
 ],
 [
 "lun 18 ene",
 "Blue Monday",
-"El supuesto día más triste del año. Humor y un pequeño capricho"
+"El supuesto día más triste del año. Humor y un pequeño capricho",
+[
+[
+"01-18",
+"01-18"
+]
+]
 ],
 [
 "todo el mes",
 "Anuncios más baratos",
-"Tras las fiestas se anuncian menos empresas. Buen momento para probar vídeos nuevos"
+"Tras las fiestas se anuncian menos empresas. Buen momento para probar vídeos nuevos",
+[]
 ]
 ],
 [
 [
 "4 a 10 feb",
 "Carnaval",
-"Disfraces, bares, maquillaje. El martes 9 es el día grande"
+"Disfraces, bares, maquillaje. El martes 9 es el día grande",
+[
+[
+"02-04",
+"02-10"
+]
+]
 ],
 [
 "dom 14 feb",
 "San Valentín",
-"Tarjetas regalo desde el 1 de febrero, mesas desde finales de enero"
+"Tarjetas regalo desde el 1 de febrero, mesas desde finales de enero",
+[
+[
+"02-14",
+"02-14"
+]
+]
 ]
 ],
 [
 [
 "lun 8 mar",
 "Día Internacional de la Mujer",
-"Mejor contar quién trabaja en tu negocio que un descuento"
+"Mejor contar quién trabaja en tu negocio que un descuento",
+[
+[
+"03-08",
+"03-08"
+]
+]
 ],
 [
 "vie 19 mar",
 "Día del Padre y San José",
-"Festivo en algunas comunidades, Fallas en Valencia. Regalos desde el 1 de marzo"
+"Festivo en algunas comunidades, Fallas en Valencia. Regalos desde el 1 de marzo",
+[
+[
+"03-19",
+"03-19"
+]
+]
 ],
 [
 "sáb 20 mar",
 "Empieza la primavera",
-"Terrazas, bicis, limpieza a fondo, revisión del coche"
+"Terrazas, bicis, limpieza a fondo, revisión del coche",
+[
+[
+"03-20",
+"03-20"
+]
+]
 ],
 [
 "21 a 28 mar",
 "Semana Santa",
-"Viernes Santo el 26 y Domingo de Resurrección el 28. Escapadas, torrijas, horarios"
+"Viernes Santo el 26 y Domingo de Resurrección el 28. Escapadas, torrijas, horarios",
+[
+[
+"03-21",
+"03-28"
+]
+]
 ]
 ],
 [
 [
 "jue 22 abr",
 "Día de la Tierra",
-"Reparar en vez de tirar"
+"Reparar en vez de tirar",
+[
+[
+"04-22",
+"04-22"
+]
+]
 ],
 [
 "vie 23 abr",
 "Sant Jordi y Día del Libro",
-"Rosas y libros. En Cataluña, uno de los días fuertes del año"
+"Rosas y libros. En Cataluña, uno de los días fuertes del año",
+[
+[
+"04-23",
+"04-23"
+]
+]
 ],
 [
 "todo el mes",
 "Terrazas y ferias",
-"Reservas, trajes, peluquería"
+"Reservas, trajes, peluquería",
+[]
 ]
 ],
 [
 [
 "sáb 1 may",
 "Día del Trabajador",
-"Cae en sábado. Avisa si abres"
+"Cae en sábado. Avisa si abres",
+[
+[
+"05-01",
+"05-01"
+]
+]
 ],
 [
 "dom 2 may",
 "Día de la Madre",
-"Una de las fechas más fuertes para tarjetas regalo y flores. Empieza el 12 de abril"
+"Una de las fechas más fuertes para tarjetas regalo y flores. Empieza el 12 de abril",
+[
+[
+"05-02",
+"05-02"
+]
+]
 ],
 [
 "todo el mes",
 "Comuniones y bodas",
-"Peinados, maquillaje, flores, fotos, banquetes"
+"Peinados, maquillaje, flores, fotos, banquetes",
+[]
 ]
 ],
 [
 [
 "todo el mes",
 "Reservas de verano",
-"Hoteles, campamentos, clases intensivas"
+"Hoteles, campamentos, clases intensivas",
+[]
 ],
 [
 "mié 23 jun",
 "Noche de San Juan",
-"Hogueras, playa, cenas"
+"Hogueras, playa, cenas",
+[
+[
+"06-23",
+"06-23"
+]
+]
 ],
 [
 "finales de mes",
 "Fin de curso",
-"La fecha cambia según la comunidad. Heladerías, planes en familia"
+"La fecha cambia según la comunidad. Heladerías, planes en familia",
+[]
 ]
 ],
 [
 [
 "desde el 1 jul",
 "Rebajas de verano",
-"Enseña una prenda y el precio"
+"Enseña una prenda y el precio",
+[
+[
+"07-01",
+"07-01"
+]
+]
 ],
 [
 "todo el mes",
 "Vacaciones",
-"Graba vídeos de sobra, en agosto lo agradecerás"
+"Graba vídeos de sobra, en agosto lo agradecerás",
+[]
 ]
 ],
 [
 [
 "dom 15 ago",
 "La Asunción",
-"Cae en domingo. En muchos pueblos son las fiestas"
+"Cae en domingo. En muchos pueblos son las fiestas",
+[
+[
+"08-15",
+"08-15"
+]
+]
 ],
 [
 "jue 26 ago",
 "Día Internacional del Perro",
-"Una foto del perro del negocio"
+"Una foto del perro del negocio",
+[
+[
+"08-26",
+"08-26"
+]
+]
 ],
 [
 "todo el mes",
 "Cerrado por vacaciones",
-"Di las fechas exactas y deja programadas las publicaciones"
+"Di las fechas exactas y deja programadas las publicaciones",
+[]
 ]
 ],
 [
 [
 "primera quincena",
 "Vuelta al cole",
-"La fecha cambia según la comunidad. Cortes de pelo, gafas, extraescolares"
+"La fecha cambia según la comunidad. Cortes de pelo, gafas, extraescolares",
+[]
 ],
 [
 "todo el mes",
 "Nuevos propósitos",
-"Gimnasios, academias, cursos"
+"Gimnasios, academias, cursos",
+[]
 ]
 ],
 [
 [
 "vie 1 oct",
 "Día Internacional del Café",
-"Cafeterías y panaderías"
+"Cafeterías y panaderías",
+[
+[
+"10-01",
+"10-01"
+]
+]
 ],
 [
 "mar 12 oct",
 "Fiesta Nacional",
-"Cae en martes: muchos harán puente desde el sábado 9"
+"Cae en martes: muchos harán puente desde el sábado 9",
+[
+[
+"10-12",
+"10-12"
+]
+]
 ],
 [
 "dom 31 oct",
 "Halloween",
-"Calabazas, niños, una carta temática"
+"Calabazas, niños, una carta temática",
+[
+[
+"10-31",
+"10-31"
+]
+]
 ]
 ],
 [
 [
 "lun 1 nov",
 "Todos los Santos",
-"Lunes festivo, puente de tres días. Floristerías, buñuelos, huesos de santo"
+"Lunes festivo, puente de tres días. Floristerías, buñuelos, huesos de santo",
+[
+[
+"11-01",
+"11-01"
+]
+]
 ],
 [
 "jue 11 nov",
 "Día del Soltero",
-"Tiendas online"
+"Tiendas online",
+[
+[
+"11-11",
+"11-11"
+]
+]
 ],
 [
 "vie 26 nov",
 "Black Friday",
-"Los anuncios más caros del año. Si tu oferta no es fuerte, sáltatelo"
+"Los anuncios más caros del año. Si tu oferta no es fuerte, sáltatelo",
+[
+[
+"11-26",
+"11-26"
+]
+]
 ],
 [
 "lun 29 nov",
 "Cyber Monday",
-"Tiendas online"
+"Tiendas online",
+[
+[
+"11-29",
+"11-29"
+]
+]
 ]
 ],
 [
 [
 "6 y 8 dic",
 "Puente de diciembre",
-"Constitución en lunes e Inmaculada en miércoles. Escapadas y compras"
+"Constitución en lunes e Inmaculada en miércoles. Escapadas y compras",
+[
+[
+"12-06",
+"12-06"
+],
+[
+"12-08",
+"12-08"
+]
+]
 ],
 [
 "hasta el 17 dic",
 "Últimos pedidos para Navidad",
-"Di la fecha exacta hasta la que puedes entregar"
+"Di la fecha exacta hasta la que puedes entregar",
+[
+[
+"12-17",
+"12-17"
+]
+]
 ],
 [
 "18 a 24 dic",
 "Regalos de última hora",
-"Una tarjeta regalo digital se vende hasta Nochebuena, y después hasta Reyes"
+"Una tarjeta regalo digital se vende hasta Nochebuena, y después hasta Reyes",
+[
+[
+"12-18",
+"12-24"
+]
+]
 ],
 [
 "mar 28 dic",
 "Santos Inocentes",
-"Solo si tienes una idea muy buena"
+"Solo si tienes una idea muy buena",
+[
+[
+"12-28",
+"12-28"
+]
+]
 ],
 [
 "vie 31 dic",
 "Nochevieja",
-"Horario y un gracias, nada más"
+"Horario y un gracias, nada más",
+[
+[
+"12-31",
+"12-31"
+]
+]
 ]
 ]
 ]

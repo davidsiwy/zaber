@@ -24,6 +24,8 @@ STEJNE = {'Reklo', 'Instagram', 'TikTok', 'Facebook', 'info@reklo.cz', 'Reels', 
 # Ceny Rekla v jiné měně. Zapíná se v data/jazyky.json u jazyka ("mena": {"zapnuto": true, …}), na zkoušku MENA=1 v prostředí. Stejná čísla má server (functions/index.js) a appka (src/lib/plans.ts).
 CENY = {'EUR': {'89': '79', '159': '145', '289': '269', '579': '539', '45': '39', '110': '99', '310': '279'}, 'PLN': {'89': '339', '159': '619', '289': '1149', '579': '2290', '45': '169', '110': '419', '310': '1190'}}
 CENA_EN = re.compile(r'\$(?:89|159|289|579|45|110|310)(?![\d.])'); ZNAK = {'EUR': '€', 'PLN': 'zł'}
+# Anglické stránky jen pro jednu zemi (tools/kalendare.py): Google je bere jako verze stejné stránky, z ostatních jazyků se na ně odkazuje anglicky.
+OBLASTI = {'en-GB': 'marketing-calendar-2027-uk', 'en-CA': 'marketing-calendar-2027-canada', 'en-AU': 'marketing-calendar-2027-australia'}; ZAKLAD = 'social-media-calendar-2027'
 EN_DNY = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
 
 
@@ -105,6 +107,7 @@ class Jazyk:
         p, z = m.groups(); p = p.strip('/')
         if p == '': return f'/{s.l}/{z}'
         if p in s.stranky: return f'/{s.l}/{s.stranky[p]}/{z}'
+        if p in OBLASTI.values(): return u
         if p.endswith('.html') or p == 'delete-data': return f'/{s.l}/{s.c["pravni"][p]}{z.lstrip("/") if p == "delete-data" else z}' if p in s.c.get('pravni', {}) else u
         return None
 
@@ -152,6 +155,9 @@ class Jazyk:
 
     def ld(s, x, klic=''):
         if isinstance(x, dict) and s.kod and x.get('priceCurrency') == 'USD': x = {**x, 'priceCurrency': s.kod, **{k: CENY[s.kod].get(x[k], x[k]) for k in ('price', 'lowPrice', 'highPrice') if k in x}}
+        if isinstance(x, dict) and x.get('@type') == 'ItemList' and isinstance(x.get('itemListElement'), list):
+            k = [e for e in x['itemListElement'] if not str(e.get('url', '')).startswith(SITE + '/en/') or str(e['url'])[len(SITE) + 4:].strip('/') in s.stranky]
+            x = {**x, 'numberOfItems': len(k), 'itemListElement': [{**e, 'position': i + 1} for i, e in enumerate(k)]}
         if isinstance(x, dict): return {k: (s.l if k == 'inLanguage' else s.ld(v, k)) for k, v in x.items()}
         if isinstance(x, list): return [s.ld(v, klic) for v in x]
         if not isinstance(x, str): return x
@@ -168,6 +174,7 @@ class Jazyk:
         s.page = en; x = rd(os.path.join(ROOT, 'en', en, 'index.html') if en else os.path.join(ROOT, 'en', 'index.html'))
         if '<!-- přestěhováno -->' in x[:600]: raise SystemExit('en/ je jen přesměrování, nejdřív web znovu postavte: bash tools/vse.sh')
         h, b = x.split('</head>', 1); url = f'{SITE}/{s.l}/{kam}/' if kam else f'{SITE}/{s.l}/'
+        b = re.sub(rf'<li[^>]*>\s*<a href="/en/(?:{"|".join(OBLASTI.values())})/"(?:(?!</li>).)*</li>', '', b, flags=re.S)   # karty stránek jen pro jednu zemi
         def meta(m, kde):
             k = re.sub(r'\s+', ' ', html.unescape(m.group(2))).strip(); t = s.text(k, kde)
             if t is None: s.chybi.setdefault(f'{kde}:{k}', s.page); return m.group(0)
@@ -189,6 +196,8 @@ class Jazyk:
             hl = [html.escape(s.text(k), quote=True) for k in ('When', 'What', 'How to use it')]; mes = iter(json.loads(rd(kal)))
             bunky = lambda r: f'<tr><td data-h="{hl[0]}" class="k">{html.escape(r[0], quote=False)}</td><th data-h="{hl[1]}">{html.escape(r[1], quote=False)}</th><td data-h="{hl[2]}">{html.escape(r[2], quote=False)}</td></tr>'
             b = re.sub(r'<tbody>.*?</tbody>', lambda m: '<!--m--><tbody>' + ''.join(bunky(r) for r in next(mes)) + '</tbody><!--/m-->', b, flags=re.S)
+            import kalendar_ics; kalendar_ics.soubor(s.l, s.l, [(a, z, r[1], r[2]) for m in json.loads(rd(kal)) for r in m for a, z in (r[3] if len(r) > 3 else [])], url)
+            b = b.replace('reklo-us.ics', f'reklo-{s.l}.ics').replace(f'download="{ZAKLAD}.ics"', f'download="{kam}.ics"')
         kusy = re.split(r'<!--m-->(.*?)<!--/m-->', b); b = ''.join(k if i % 2 else s.telo(k) for i, k in enumerate(kusy))
         # Odkazy na stránky, které v tomhle jazyce nejsou: položka seznamu zmizí celá, v textu zůstane jen text.
         b = re.sub(r'<li[^>]*>\s*<a [^>]*data-pryc=""[^>]*>(?:(?!</li>).)*</li>', '', b, flags=re.S); b = re.sub(r'<a [^>]*data-pryc=""[^>]*>(.*?)</a>', r'\1', b, flags=re.S)
@@ -257,11 +266,16 @@ def provazat(jaz):
     sm = rd(os.path.join(ROOT, 'sitemap.xml')); sm = re.sub(r'<url><loc>' + re.escape(SITE) + r'/(?:' + '|'.join(k for k in JMENA if k not in ('cs', 'en')) + r')/.*?</url>\n?', '', sm)
     dny = dict(re.findall(r'<loc>' + re.escape(SITE) + r'/en/([^<]*)</loc><lastmod>([^<]*)</lastmod>', sm)); mapa, nove = {}, ''
     for en, den in dny.items():
-        en = en.strip('/'); x = rd(soubor(f'/en/{en}/' if en else '/en/')); m = re.search(r'hreflang="cs" href="' + re.escape(SITE) + r'(/[^"]*)"', x)
+        en = en.strip('/')
+        if en in OBLASTI.values(): continue
+        x = rd(soubor(f'/en/{en}/' if en else '/en/')); m = re.search(r'hreflang="cs" href="' + re.escape(SITE) + r'(/[^"]*)"', x)
         g = {'cs': m.group(1)} if m else {}; g['en'] = f'/en/{en}/' if en else '/en/'
         for l in jaz:
             if en in jaz[l].stranky: k = jaz[l].stranky[en]; g[l] = f'/{l}/{k}/' if k else f'/{l}/'; nove += f'<url><loc>{SITE}{g[l]}</loc><lastmod>{den}</lastmod></url>\n'
         for u in g.values(): mapa[u] = g
+    if f'/en/{ZAKLAD}/' in mapa:
+        for o, x in OBLASTI.items():
+            if x + '/' in dny: mapa[f'/en/{ZAKLAD}/'][o] = f'/en/{x}/'; mapa[f'/en/{x}/'] = mapa[f'/en/{ZAKLAD}/']
     wr(os.path.join(ROOT, 'sitemap.xml'), sm.replace('</urlset>', nove + '</urlset>'))
     sys.path.insert(0, os.path.join(ROOT, 'tools')); import pravni
     zak = {}
@@ -279,9 +293,9 @@ def provazat(jaz):
             if not f.endswith('.html'): continue
             p = os.path.join(d, f); u = '/' + os.path.relpath(p, ROOT).replace('index.html', ''); x = o = rd(p)
             if '<!-- přestěhováno -->' in x[:600]: continue
-            lang = re.search(r'<html lang="(\w+)"', x).group(1); g = mapa.get(u) or zak.get(u) or {}
+            lang = re.search(r'<html lang="(\w+)', x).group(1); g = mapa.get(u) or zak.get(u) or {}
             if u in mapa:
-                rad = ''.join(f'<link rel="alternate" hreflang="{l}" href="{SITE}{g[l]}">\n' for l in JMENA if l in g) + f'<link rel="alternate" hreflang="x-default" href="{SITE}{g["en"]}">' if len(g) > 1 else ''
+                rad = ''.join(f'<link rel="alternate" hreflang="{l}" href="{SITE}{g[l]}">\n' for l in [*JMENA, *OBLASTI] if l in g) + f'<link rel="alternate" hreflang="x-default" href="{SITE}{g["en"]}">' if len(g) > 1 else ''
                 x, n = re.subn(r'<!--hreflang-->|<link rel="alternate" hreflang="[^"]*" href="[^"]*">(?:\n<link rel="alternate" hreflang="[^"]*" href="[^"]*">)*', lambda m: rad, x, count=1)
                 if not n and rad: x = re.sub(r'(<link rel="canonical"[^>]*>)', lambda m: m.group(1) + '\n' + rad, x, count=1)
             clanek = 'class="top"' in x and '<main class="law"' not in x and f != '404.html'   # článek bez dvojčete v jiném jazyce vede na tamní rozcestník návodů, ostatní na úvod
@@ -310,6 +324,9 @@ def vse():
     for l, j in jaz.items():
         print(l, len(j.stranky), 'stránek, nepřeložených textů', len(j.chybi))
         for k in list(j.chybi)[:20]: print('   ', j.chybi[k], '|', k[:120])
+    for l in JAZYKY:   # soubor s kalendářem má jen jazyk, který je na webu
+        p = os.path.join(ROOT, 'media', 'kalendar', f'reklo-{l}.ics')
+        if l not in jaz and os.path.exists(p): os.remove(p)
     provazat(jaz)   # i bez dalších jazyků: po zkoušce uklidí odkazy na stránky, které na webu nejsou
     return jaz
 

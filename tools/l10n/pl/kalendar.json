@@ -3,229 +3,440 @@
 [
 "pt. 1 stycznia",
 "Nowy Rok",
-"Jedna rzecz, którą w tym roku zrobisz inaczej"
+"Jedna rzecz, którą w tym roku zrobisz inaczej",
+[
+[
+"01-01",
+"01-01"
+]
+]
 ],
 [
 "śr. 6 stycznia",
 "Trzech Króli",
-"Dzień wolny. Napisz, czy masz otwarte"
+"Dzień wolny. Napisz, czy masz otwarte",
+[
+[
+"01-06",
+"01-06"
+]
+]
 ],
 [
 "21 i 22 stycznia",
 "Dzień Babci i Dzień Dziadka",
-"Kwiaty, zdjęcia, vouchery, słodkości. Zacznij zaraz po Nowym Roku"
+"Kwiaty, zdjęcia, vouchery, słodkości. Zacznij zaraz po Nowym Roku",
+[
+[
+"01-21",
+"01-22"
+]
+]
 ],
 [
 "niedz. 31 stycznia",
 "Pierwsza niedziela handlowa",
-"Kolejne według obecnych przepisów: 21 marca, 25 kwietnia, 27 czerwca, 29 sierpnia oraz 5, 12 i 19 grudnia"
+"Kolejne według obecnych przepisów: 21 marca, 25 kwietnia, 27 czerwca, 29 sierpnia oraz 5, 12 i 19 grudnia",
+[
+[
+"01-31",
+"01-31"
+]
+]
 ],
 [
 "cały miesiąc",
 "Tańsze reklamy",
-"Po świętach reklamuje się mniej firm. Dobry czas na testowanie nowych filmów"
+"Po świętach reklamuje się mniej firm. Dobry czas na testowanie nowych filmów",
+[]
 ]
 ],
 [
 [
 "czw. 4 lutego",
 "Tłusty czwartek",
-"Pączki i faworki. Zapisy na zamówienia od połowy stycznia"
+"Pączki i faworki. Zapisy na zamówienia od połowy stycznia",
+[
+[
+"02-04",
+"02-04"
+]
+]
 ],
 [
 "wt. 9 lutego",
 "Ostatki i Dzień Pizzy",
-"Bary, restauracje, imprezy karnawałowe"
+"Bary, restauracje, imprezy karnawałowe",
+[
+[
+"02-09",
+"02-09"
+]
+]
 ],
 [
 "niedz. 14 lutego",
 "Walentynki",
-"Bony od 1 lutego, stoliki od końca stycznia"
+"Bony od 1 lutego, stoliki od końca stycznia",
+[
+[
+"02-14",
+"02-14"
+]
+]
 ],
 [
 "styczeń i luty",
 "Ferie zimowe",
-"Terminy zależą od województwa. Wyjazdy, zajęcia dla dzieci"
+"Terminy zależą od województwa. Wyjazdy, zajęcia dla dzieci",
+[]
 ]
 ],
 [
 [
 "pn. 8 marca",
 "Dzień Kobiet",
-"Kwiaciarnie, salony, kawiarnie. Reklamy od końca lutego"
+"Kwiaciarnie, salony, kawiarnie. Reklamy od końca lutego",
+[
+[
+"03-08",
+"03-08"
+]
+]
 ],
 [
 "20 i 21 marca",
 "Początek wiosny",
-"Ogródki, rowery, wiosenne porządki, wymiana opon"
+"Ogródki, rowery, wiosenne porządki, wymiana opon",
+[
+[
+"03-20",
+"03-21"
+]
+]
 ],
 [
 "niedz. 28 marca",
 "Wielkanoc",
-"W tym roku wcześnie, poniedziałek 29 marca jest wolny. Zacznij pod koniec lutego"
+"W tym roku wcześnie, poniedziałek 29 marca jest wolny. Zacznij pod koniec lutego",
+[
+[
+"03-28",
+"03-28"
+]
+]
 ]
 ],
 [
 [
 "czw. 1 kwietnia",
 "Prima aprilis",
-"Tylko z naprawdę dobrym pomysłem"
+"Tylko z naprawdę dobrym pomysłem",
+[
+[
+"04-01",
+"04-01"
+]
+]
 ],
 [
 "czw. 22 kwietnia",
 "Dzień Ziemi",
-"Naprawiać zamiast wyrzucać"
+"Naprawiać zamiast wyrzucać",
+[
+[
+"04-22",
+"04-22"
+]
+]
 ]
 ],
 [
 [
 "1 do 3 maja",
 "Majówka",
-"Sobota, niedziela i wolny poniedziałek. Noclegi i wycieczki promuj od marca"
+"Sobota, niedziela i wolny poniedziałek. Noclegi i wycieczki promuj od marca",
+[
+[
+"05-01",
+"05-03"
+]
+]
 ],
 [
 "śr. 26 maja",
 "Dzień Matki",
-"Jeden z najmocniejszych terminów na bony i kwiaty. Zacznij 5 maja"
+"Jeden z najmocniejszych terminów na bony i kwiaty. Zacznij 5 maja",
+[
+[
+"05-26",
+"05-26"
+]
+]
 ],
 [
 "czw. 27 maja",
 "Boże Ciało",
-"Dzień po Dniu Matki, początek długiego weekendu"
+"Dzień po Dniu Matki, początek długiego weekendu",
+[
+[
+"05-27",
+"05-27"
+]
+]
 ],
 [
 "cały miesiąc",
 "Komunie i śluby",
-"Przyjęcia, fryzury, kwiaty, zdjęcia, torty"
+"Przyjęcia, fryzury, kwiaty, zdjęcia, torty",
+[]
 ]
 ],
 [
 [
 "wt. 1 czerwca",
 "Dzień Dziecka",
-"Atrakcje dla rodzin, zajęcia, lody"
+"Atrakcje dla rodzin, zajęcia, lody",
+[
+[
+"06-01",
+"06-01"
+]
+]
 ],
 [
 "śr. 23 czerwca",
 "Dzień Ojca",
-"Narzędzia, przeżycia, auto"
+"Narzędzia, przeżycia, auto",
+[
+[
+"06-23",
+"06-23"
+]
+]
 ],
 [
 "pt. 25 czerwca",
 "Koniec roku szkolnego",
-"Lody za świadectwo, kwiaty dla nauczycieli, start wakacji"
+"Lody za świadectwo, kwiaty dla nauczycieli, start wakacji",
+[
+[
+"06-25",
+"06-25"
+]
+]
 ]
 ],
 [
 [
 "cały miesiąc",
 "Wakacje",
-"Nagraj filmy na zapas, w sierpniu to docenisz"
+"Nagraj filmy na zapas, w sierpniu to docenisz",
+[]
 ],
 [
 "cały miesiąc",
 "Wyprzedaże",
-"Letnie obniżki trwają zwykle od końca czerwca"
+"Letnie obniżki trwają zwykle od końca czerwca",
+[]
 ]
 ],
 [
 [
 "niedz. 15 sierpnia",
 "Wniebowzięcie i Święto Wojska Polskiego",
-"Wypada w niedzielę"
+"Wypada w niedzielę",
+[
+[
+"08-15",
+"08-15"
+]
+]
 ],
 [
 "czw. 26 sierpnia",
 "Międzynarodowy Dzień Psa",
-"Zdjęcie firmowego psa"
+"Zdjęcie firmowego psa",
+[
+[
+"08-26",
+"08-26"
+]
+]
 ],
 [
 "cały miesiąc",
 "Powrót do szkoły",
-"Zajęcia dodatkowe, strzyżenie, badanie wzroku"
+"Zajęcia dodatkowe, strzyżenie, badanie wzroku",
+[]
 ]
 ],
 [
 [
 "śr. 1 września",
 "Początek roku szkolnego",
-"Klienci szukają nowych nawyków: siłownie, kursy, kluby"
+"Klienci szukają nowych nawyków: siłownie, kursy, kluby",
+[
+[
+"09-01",
+"09-01"
+]
+]
 ],
 [
 "czw. 30 września",
 "Dzień Chłopaka",
-"Drobne prezenty, barberzy, kawiarnie"
+"Drobne prezenty, barberzy, kawiarnie",
+[
+[
+"09-30",
+"09-30"
+]
+]
 ]
 ],
 [
 [
 "pt. 1 października",
 "Międzynarodowy Dzień Kawy",
-"Kawiarnie i piekarnie"
+"Kawiarnie i piekarnie",
+[
+[
+"10-01",
+"10-01"
+]
+]
 ],
 [
 "czw. 14 października",
 "Dzień Nauczyciela",
-"Kwiaty, słodkości, bony"
+"Kwiaty, słodkości, bony",
+[
+[
+"10-14",
+"10-14"
+]
+]
 ],
 [
 "niedz. 31 października",
 "Halloween",
-"Dynie, dzieci, menu na jeden wieczór"
+"Dynie, dzieci, menu na jeden wieczór",
+[
+[
+"10-31",
+"10-31"
+]
+]
 ],
 [
 "październik i listopad",
 "Zimowe opony",
-"Warsztaty reklamują się od połowy września"
+"Warsztaty reklamują się od połowy września",
+[]
 ]
 ],
 [
 [
 "pn. 1 listopada",
 "Wszystkich Świętych",
-"Wolny poniedziałek. Kwiaciarnie zbierają zamówienia od połowy października"
+"Wolny poniedziałek. Kwiaciarnie zbierają zamówienia od połowy października",
+[
+[
+"11-01",
+"11-01"
+]
+]
 ],
 [
 "czw. 11 listopada",
 "Święto Niepodległości",
-"Wolny czwartek, wielu bierze też piątek. Gęsina i rogale świętomarcińskie"
+"Wolny czwartek, wielu bierze też piątek. Gęsina i rogale świętomarcińskie",
+[
+[
+"11-11",
+"11-11"
+]
+]
 ],
 [
 "pt. 26 listopada",
 "Black Friday",
-"Najdroższe reklamy w roku. Bez mocnej oferty lepiej odpuść"
+"Najdroższe reklamy w roku. Bez mocnej oferty lepiej odpuść",
+[
+[
+"11-26",
+"11-26"
+]
+]
 ],
 [
 "niedz. 28 listopada",
 "Pierwsza niedziela Adwentu",
-"Jarmarki, wieńce, start świątecznych bonów"
+"Jarmarki, wieńce, start świątecznych bonów",
+[
+[
+"11-28",
+"11-28"
+]
+]
 ],
 [
 "29 i 30 listopada",
 "Andrzejki i Cyber Monday",
-"Bary, wieczory panieńskie, sklepy internetowe"
+"Bary, wieczory panieńskie, sklepy internetowe",
+[
+[
+"11-29",
+"11-30"
+]
+]
 ]
 ],
 [
 [
 "pn. 6 grudnia",
 "Mikołajki",
-"Małe prezenty, rodziny z dziećmi"
+"Małe prezenty, rodziny z dziećmi",
+[
+[
+"12-06",
+"12-06"
+]
+]
 ],
 [
 "do 17 grudnia",
 "Ostatnie zamówienia",
-"Podaj dokładną datę, do kiedy zdążysz dostarczyć"
+"Podaj dokładną datę, do kiedy zdążysz dostarczyć",
+[
+[
+"12-17",
+"12-17"
+]
+]
 ],
 [
 "18 do 24 grudnia",
 "Prezent na ostatnią chwilę",
-"Bon wysyłany mailem sprzedaje się aż do Wigilii, która jest dniem wolnym"
+"Bon wysyłany mailem sprzedaje się aż do Wigilii, która jest dniem wolnym",
+[
+[
+"12-18",
+"12-24"
+]
+]
 ],
 [
 "pt. 31 grudnia",
 "Sylwester",
-"Godziny otwarcia i podziękowanie, nic więcej"
+"Godziny otwarcia i podziękowanie, nic więcej",
+[
+[
+"12-31",
+"12-31"
+]
+]
 ]
 ]
 ]

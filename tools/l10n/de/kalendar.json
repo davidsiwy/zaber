@@ -3,239 +3,456 @@
 [
 "Fr, 1. Jan.",
 "Neujahr",
-"Eine Sache, die Sie dieses Jahr anders machen"
+"Eine Sache, die Sie dieses Jahr anders machen",
+[
+[
+"01-01",
+"01-01"
+]
+]
 ],
 [
 "Mi, 6. Jan.",
 "Heilige Drei Könige",
-"Frei in Bayern, Baden-Württemberg und Sachsen-Anhalt: Öffnungszeiten posten"
+"Frei in Bayern, Baden-Württemberg und Sachsen-Anhalt: Öffnungszeiten posten",
+[
+[
+"01-06",
+"01-06"
+]
+]
 ],
 [
 "ganzer Monat",
 "Günstige Anzeigen",
-"Nach den Feiertagen werben weniger Firmen. Eine gute Zeit, um neue Videos zu testen"
+"Nach den Feiertagen werben weniger Firmen. Eine gute Zeit, um neue Videos zu testen",
+[]
 ]
 ],
 [
 [
 "4. bis 9. Feb.",
 "Karneval und Fasching",
-"Weiberfastnacht am Donnerstag, Rosenmontag am 8. Februar. Kostüme, Bars, Krapfen"
+"Weiberfastnacht am Donnerstag, Rosenmontag am 8. Februar. Kostüme, Bars, Krapfen",
+[
+[
+"02-04",
+"02-09"
+]
+]
 ],
 [
 "So, 14. Feb.",
 "Valentinstag",
-"Gutscheine ab 1. Februar anbieten, Tische schon Ende Januar"
+"Gutscheine ab 1. Februar anbieten, Tische schon Ende Januar",
+[
+[
+"02-14",
+"02-14"
+]
+]
 ],
 [
 "ganzer Monat",
 "Winterferien",
-"Termine je nach Bundesland. Hotels, Ausflüge, Kurse für Kinder"
+"Termine je nach Bundesland. Hotels, Ausflüge, Kurse für Kinder",
+[]
 ]
 ],
 [
 [
 "Mo, 8. März",
 "Internationaler Frauentag",
-"In Berlin und Mecklenburg-Vorpommern frei. Floristen, Salons, Cafés"
+"In Berlin und Mecklenburg-Vorpommern frei. Floristen, Salons, Cafés",
+[
+[
+"03-08",
+"03-08"
+]
+]
 ],
 [
 "Sa, 20. März",
 "Frühlingsanfang",
-"Terrasse, Fahrrad, Frühjahrsputz, Reifenwechsel"
+"Terrasse, Fahrrad, Frühjahrsputz, Reifenwechsel",
+[
+[
+"03-20",
+"03-20"
+]
+]
 ],
 [
 "26. bis 29. März",
 "Ostern",
-"Karfreitag bis Ostermontag, dieses Jahr schon im März. Fangen Sie Ende Februar an"
+"Karfreitag bis Ostermontag, dieses Jahr schon im März. Fangen Sie Ende Februar an",
+[
+[
+"03-26",
+"03-29"
+]
+]
 ]
 ],
 [
 [
 "Do, 1. April",
 "Aprilscherz",
-"Nur mit einer wirklich guten Idee"
+"Nur mit einer wirklich guten Idee",
+[
+[
+"04-01",
+"04-01"
+]
+]
 ],
 [
 "Do, 22. April",
 "Tag der Erde",
-"Reparieren statt wegwerfen"
+"Reparieren statt wegwerfen",
+[
+[
+"04-22",
+"04-22"
+]
+]
 ],
 [
 "Fr, 30. April",
 "Tanz in den Mai",
-"Bars, Clubs, Vereine"
+"Bars, Clubs, Vereine",
+[
+[
+"04-30",
+"04-30"
+]
+]
 ]
 ],
 [
 [
 "Sa, 1. Mai",
 "Tag der Arbeit",
-"Fällt auf einen Samstag: Sagen Sie rechtzeitig, dass zu ist"
+"Fällt auf einen Samstag: Sagen Sie rechtzeitig, dass zu ist",
+[
+[
+"05-01",
+"05-01"
+]
+]
 ],
 [
 "Do, 6. Mai",
 "Christi Himmelfahrt und Vatertag",
-"Brückentag am 7. Mai. Ausflüge, Biergarten, Werkzeug"
+"Brückentag am 7. Mai. Ausflüge, Biergarten, Werkzeug",
+[
+[
+"05-06",
+"05-06"
+]
+]
 ],
 [
 "So, 9. Mai",
 "Muttertag",
-"Einer der stärksten Termine für Gutscheine und Blumen. Start am 20. April"
+"Einer der stärksten Termine für Gutscheine und Blumen. Start am 20. April",
+[
+[
+"05-09",
+"05-09"
+]
+]
 ],
 [
 "Mo, 17. Mai",
 "Pfingstmontag",
-"Langes Wochenende, kurze Reisen"
+"Langes Wochenende, kurze Reisen",
+[
+[
+"05-17",
+"05-17"
+]
+]
 ],
 [
 "Do, 27. Mai",
 "Fronleichnam",
-"Frei in Bayern, Baden-Württemberg, Hessen, NRW, Rheinland-Pfalz und im Saarland"
+"Frei in Bayern, Baden-Württemberg, Hessen, NRW, Rheinland-Pfalz und im Saarland",
+[
+[
+"05-27",
+"05-27"
+]
+]
 ],
 [
 "ganzer Monat",
 "Hochzeiten und Abschlüsse",
-"Frisuren, Make-up, Blumen, Fotos"
+"Frisuren, Make-up, Blumen, Fotos",
+[]
 ]
 ],
 [
 [
 "Di, 1. Juni",
 "Internationaler Kindertag",
-"Familienangebote, Kurse für Kinder"
+"Familienangebote, Kurse für Kinder",
+[
+[
+"06-01",
+"06-01"
+]
+]
 ],
 [
 "6. und 13. Juni",
 "Vatertag in der Schweiz und in Österreich",
-"Für alle, die auch dorthin verkaufen"
+"Für alle, die auch dorthin verkaufen",
+[
+[
+"06-06",
+"06-06"
+],
+[
+"06-13",
+"06-13"
+]
+]
 ],
 [
 "ab Ende Juni",
 "Sommerferien",
-"Beginn je nach Bundesland. Eis, Ausflüge, Ferienkurse"
+"Beginn je nach Bundesland. Eis, Ausflüge, Ferienkurse",
+[]
 ]
 ],
 [
 [
 "ganzer Monat",
 "Urlaubszeit",
-"Drehen Sie auf Vorrat, im August sind Sie froh darüber"
+"Drehen Sie auf Vorrat, im August sind Sie froh darüber",
+[]
 ],
 [
 "ganzer Monat",
 "Sommerschlussverkauf",
-"Nicht mehr vorgeschrieben, aber die Leute rechnen damit"
+"Nicht mehr vorgeschrieben, aber die Leute rechnen damit",
+[]
 ]
 ],
 [
 [
 "So, 1. Aug.",
 "Bundesfeier in der Schweiz",
-"Für alle, die auch dorthin verkaufen"
+"Für alle, die auch dorthin verkaufen",
+[
+[
+"08-01",
+"08-01"
+]
+]
 ],
 [
 "Do, 26. Aug.",
 "Internationaler Tag des Hundes",
-"Ein Foto vom Firmenhund"
+"Ein Foto vom Firmenhund",
+[
+[
+"08-26",
+"08-26"
+]
+]
 ],
 [
 "August und September",
 "Einschulung und Schulanfang",
-"Schultüten, Torten, Haarschnitte, Sehtests, Kurse"
+"Schultüten, Torten, Haarschnitte, Sehtests, Kurse",
+[]
 ]
 ],
 [
 [
 "18. Sept. bis 3. Okt.",
 "Oktoberfest",
-"Tracht, Brezn, Abende mit Motto auch außerhalb von München"
+"Tracht, Brezn, Abende mit Motto auch außerhalb von München",
+[
+[
+"09-18",
+"10-03"
+]
+]
 ],
 [
 "Mo, 20. Sept.",
 "Weltkindertag",
-"In Thüringen frei. Familienangebote"
+"In Thüringen frei. Familienangebote",
+[
+[
+"09-20",
+"09-20"
+]
+]
 ],
 [
 "ganzer Monat",
 "Neue Gewohnheiten",
-"Fitnessstudios, Kurse, Vereine"
+"Fitnessstudios, Kurse, Vereine",
+[]
 ]
 ],
 [
 [
 "Fr, 1. Okt.",
 "Tag des Kaffees",
-"Cafés und Bäckereien"
+"Cafés und Bäckereien",
+[
+[
+"10-01",
+"10-01"
+]
+]
 ],
 [
 "So, 3. Okt.",
 "Tag der Deutschen Einheit",
-"Fällt auf einen Sonntag, es gibt keinen zusätzlichen freien Tag"
+"Fällt auf einen Sonntag, es gibt keinen zusätzlichen freien Tag",
+[
+[
+"10-03",
+"10-03"
+]
+]
 ],
 [
 "Di, 26. Okt.",
 "Nationalfeiertag in Österreich",
-"Für alle, die auch dorthin verkaufen"
+"Für alle, die auch dorthin verkaufen",
+[
+[
+"10-26",
+"10-26"
+]
+]
 ],
 [
 "So, 31. Okt.",
 "Halloween und Reformationstag",
-"Kürbisse, Kinder, eine Karte zum Thema"
+"Kürbisse, Kinder, eine Karte zum Thema",
+[
+[
+"10-31",
+"10-31"
+]
+]
 ],
 [
 "Oktober bis Ostern",
 "Winterreifen",
-"Werkstätten werben ab Mitte September"
+"Werkstätten werben ab Mitte September",
+[]
 ]
 ],
 [
 [
 "Mo, 1. Nov.",
 "Allerheiligen",
-"Frei in Bayern, Baden-Württemberg, NRW, Rheinland-Pfalz und im Saarland. Gestecke, Öffnungszeiten"
+"Frei in Bayern, Baden-Württemberg, NRW, Rheinland-Pfalz und im Saarland. Gestecke, Öffnungszeiten",
+[
+[
+"11-01",
+"11-01"
+]
+]
 ],
 [
 "Do, 11. Nov.",
 "St. Martin und Karnevalsauftakt",
-"Gänseessen, Reservierungen ab Mitte Oktober"
+"Gänseessen, Reservierungen ab Mitte Oktober",
+[
+[
+"11-11",
+"11-11"
+]
+]
 ],
 [
 "Fr, 26. Nov.",
 "Black Friday",
-"Die teuersten Anzeigen des Jahres. Ohne starkes Angebot lassen Sie ihn aus"
+"Die teuersten Anzeigen des Jahres. Ohne starkes Angebot lassen Sie ihn aus",
+[
+[
+"11-26",
+"11-26"
+]
+]
 ],
 [
 "So, 28. Nov.",
 "Erster Advent",
-"Kränze, Märkte, Start der Weihnachtsgutscheine"
+"Kränze, Märkte, Start der Weihnachtsgutscheine",
+[
+[
+"11-28",
+"11-28"
+]
+]
 ],
 [
 "Mo, 29. Nov.",
 "Cyber Monday",
-"Onlineshops"
+"Onlineshops",
+[
+[
+"11-29",
+"11-29"
+]
+]
 ]
 ],
 [
 [
 "Mo, 6. Dez.",
 "Nikolaus",
-"Kleine Geschenke, Familien mit Kindern"
+"Kleine Geschenke, Familien mit Kindern",
+[
+[
+"12-06",
+"12-06"
+]
+]
 ],
 [
 "bis 17. Dez.",
 "Letzte Bestellungen",
-"Nennen Sie das genaue Datum, bis zu dem Sie noch liefern"
+"Nennen Sie das genaue Datum, bis zu dem Sie noch liefern",
+[
+[
+"12-17",
+"12-17"
+]
+]
 ],
 [
 "18. bis 24. Dez.",
 "Geschenke in letzter Minute",
-"Ein Gutschein per E-Mail verkauft sich bis Heiligabend"
+"Ein Gutschein per E-Mail verkauft sich bis Heiligabend",
+[
+[
+"12-18",
+"12-24"
+]
+]
 ],
 [
 "Fr, 31. Dez.",
 "Silvester",
-"Öffnungszeiten und ein Dankeschön, mehr nicht"
+"Öffnungszeiten und ein Dankeschön, mehr nicht",
+[
+[
+"12-31",
+"12-31"
+]
+]
 ]
 ]
 ]

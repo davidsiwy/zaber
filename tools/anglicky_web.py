@@ -53,7 +53,7 @@ def prepis(s, EN):
     s = re.sub(r'\b(href)="(/[^"/][^"]*|/)"', cesky_odkaz, s)             # /podminky.html, /
     s = s.replace(f'{CZ}/en/', f'{EN}/').replace('="/en/', '="/')          # vlastní stránky
     for l in dalsi(): s = s.replace(f'{CZ}/{l}/', f'{EN}/{l}/')
-    s = s.replace(f'{CZ}/media/', f'{EN}/media/')
+    s = s.replace(f'{CZ}/media/', f'{EN}/media/').replace('webcal://reklo.cz/', f'webcal://{EN.split("//")[1]}/').replace('webcal%3A%2F%2Freklo.cz%2F', f'webcal%3A%2F%2F{EN.split("//")[1]}%2F')
     s = s.replace(f'"url": "{CZ}/"', f'"url": "{EN}/"').replace(f'"url": "{CZ}"', f'"url": "{EN}/"')
     return s
 
@@ -85,6 +85,9 @@ def slozit(kam, EN):
         a = os.path.join(ROOT, f)
         if not os.path.exists(a): print('chybí soubor', f); continue
         os.makedirs(os.path.dirname(os.path.join(kam, f)), exist_ok=True); shutil.copy(a, os.path.join(kam, f))
+        if f.endswith('.ics'):
+            import kalendar_ics; t = kalendar_ics.prepsat(a, lambda s: prepis(s, EN))
+            with open(os.path.join(kam, f), 'w', encoding='utf-8', newline='') as g: g.write(t)
     # mapa stránek, roboti, přehled pro AI, klíč pro Bing a Seznam
     sm = rd(os.path.join(ROOT, 'sitemap.xml')); hlava = sm[:sm.index('<url>')]
     moje = lambda x, z: any(f'{z}{CZ}/{l}/' in x for l in ['en'] + jaz)

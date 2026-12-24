@@ -3,239 +3,457 @@
 [
 "ven. 1er janv.",
 "Jour de l’An",
-"Une chose que vous ferez autrement cette année"
+"Une chose que vous ferez autrement cette année",
+[
+[
+"01-01",
+"01-01"
+]
+]
 ],
 [
 "mer. 6 janv.",
 "Épiphanie et début des soldes d’hiver",
-"Galettes tout le mois. Les soldes durent quatre semaines, avec d’autres dates dans quelques départements"
+"Galettes tout le mois. Les soldes durent quatre semaines, avec d’autres dates dans quelques départements",
+[
+[
+"01-06",
+"01-06"
+]
+]
 ],
 [
 "tout le mois",
 "Des publicités moins chères",
-"Après les fêtes, moins d’entreprises font de la publicité. Le bon moment pour tester de nouvelles vidéos"
+"Après les fêtes, moins d’entreprises font de la publicité. Le bon moment pour tester de nouvelles vidéos",
+[]
 ]
 ],
 [
 [
 "mar. 2 févr.",
 "Chandeleur",
-"Crêpes, cafés, restaurants"
+"Crêpes, cafés, restaurants",
+[
+[
+"02-02",
+"02-02"
+]
+]
 ],
 [
 "mar. 9 févr.",
 "Mardi gras",
-"Déguisements, beignets, enfants"
+"Déguisements, beignets, enfants",
+[
+[
+"02-09",
+"02-09"
+]
+]
 ],
 [
 "dim. 14 févr.",
 "Saint-Valentin",
-"Cartes cadeaux dès le 1er février, tables dès la fin janvier"
+"Cartes cadeaux dès le 1er février, tables dès la fin janvier",
+[
+[
+"02-14",
+"02-14"
+]
+]
 ],
 [
 "février et mars",
 "Vacances d’hiver",
-"Les dates dépendent de la zone A, B ou C"
+"Les dates dépendent de la zone A, B ou C",
+[]
 ]
 ],
 [
 [
 "dim. 7 mars",
 "Fête des grands-mères",
-"Fleurs, chocolats, photos de famille"
+"Fleurs, chocolats, photos de famille",
+[
+[
+"03-07",
+"03-07"
+]
+]
 ],
 [
 "lun. 8 mars",
 "Journée internationale des droits des femmes",
-"Montrez qui travaille chez vous plutôt qu’une remise"
+"Montrez qui travaille chez vous plutôt qu’une remise",
+[
+[
+"03-08",
+"03-08"
+]
+]
 ],
 [
 "mer. 17 mars",
 "Saint-Patrick",
-"Bars et pubs"
+"Bars et pubs",
+[
+[
+"03-17",
+"03-17"
+]
+]
 ],
 [
 "sam. 20 mars",
 "Printemps",
-"Terrasses, vélos, grand ménage, pneus"
+"Terrasses, vélos, grand ménage, pneus",
+[
+[
+"03-20",
+"03-20"
+]
+]
 ],
 [
 "dim. 28 mars",
 "Pâques",
-"Tôt cette année, lundi 29 mars est férié. Commencez fin février"
+"Tôt cette année, lundi 29 mars est férié. Commencez fin février",
+[
+[
+"03-28",
+"03-28"
+]
+]
 ]
 ],
 [
 [
 "jeu. 1er avril",
 "Poisson d’avril",
-"Seulement avec une très bonne idée"
+"Seulement avec une très bonne idée",
+[
+[
+"04-01",
+"04-01"
+]
+]
 ],
 [
 "jeu. 22 avril",
 "Jour de la Terre",
-"Réparer plutôt que jeter"
+"Réparer plutôt que jeter",
+[
+[
+"04-22",
+"04-22"
+]
+]
 ]
 ],
 [
 [
 "sam. 1er mai",
 "Fête du Travail et muguet",
-"Un samedi. Les fleuristes prennent les commandes dès la mi-avril"
+"Un samedi. Les fleuristes prennent les commandes dès la mi-avril",
+[
+[
+"05-01",
+"05-01"
+]
+]
 ],
 [
 "jeu. 6 mai",
 "Ascension",
-"Un jeudi : beaucoup feront le pont jusqu’au 8 mai, férié lui aussi"
+"Un jeudi : beaucoup feront le pont jusqu’au 8 mai, férié lui aussi",
+[
+[
+"05-06",
+"05-06"
+]
+]
 ],
 [
 "lun. 17 mai",
 "Lundi de Pentecôte",
-"Un week-end prolongé, des séjours courts"
+"Un week-end prolongé, des séjours courts",
+[
+[
+"05-17",
+"05-17"
+]
+]
 ],
 [
 "dim. 30 mai",
 "Fête des Mères",
-"L’une des dates les plus fortes pour les cartes cadeaux et les fleurs. Commencez le 10 mai"
+"L’une des dates les plus fortes pour les cartes cadeaux et les fleurs. Commencez le 10 mai",
+[
+[
+"05-30",
+"05-30"
+]
+]
 ],
 [
 "tout le mois",
 "Mariages et communions",
-"Coiffure, maquillage, fleurs, photos"
+"Coiffure, maquillage, fleurs, photos",
+[]
 ]
 ],
 [
 [
 "dim. 20 juin",
 "Fête des Pères",
-"Outils, expériences, voiture"
+"Outils, expériences, voiture",
+[
+[
+"06-20",
+"06-20"
+]
+]
 ],
 [
 "lun. 21 juin",
 "Fête de la musique",
-"Bars, restaurants, terrasses"
+"Bars, restaurants, terrasses",
+[
+[
+"06-21",
+"06-21"
+]
+]
 ],
 [
 "mer. 23 juin",
 "Début des soldes d’été",
-"Montrez une pièce et son prix, pas une affiche de remise"
+"Montrez une pièce et son prix, pas une affiche de remise",
+[
+[
+"06-23",
+"06-23"
+]
+]
 ],
 [
 "fin du mois",
 "Fin de l’année scolaire",
-"Glaces, stages, sorties en famille"
+"Glaces, stages, sorties en famille",
+[]
 ]
 ],
 [
 [
 "mer. 14 juil.",
 "Fête nationale",
-"Un mercredi. Dites si vous êtes ouvert"
+"Un mercredi. Dites si vous êtes ouvert",
+[
+[
+"07-14",
+"07-14"
+]
+]
 ],
 [
 "tout le mois",
 "Vacances",
-"Filmez d’avance, en août vous en aurez besoin"
+"Filmez d’avance, en août vous en aurez besoin",
+[]
 ]
 ],
 [
 [
 "dim. 15 août",
 "Assomption",
-"Tombe un dimanche"
+"Tombe un dimanche",
+[
+[
+"08-15",
+"08-15"
+]
+]
 ],
 [
 "jeu. 26 août",
 "Journée mondiale du chien",
-"Une photo du chien de la maison"
+"Une photo du chien de la maison",
+[
+[
+"08-26",
+"08-26"
+]
+]
 ],
 [
 "tout le mois",
 "Fermeture annuelle",
-"Donnez les dates exactes et programmez vos posts à l’avance"
+"Donnez les dates exactes et programmez vos posts à l’avance",
+[]
 ]
 ],
 [
 [
 "début du mois",
 "Rentrée",
-"Coupes de cheveux, lunettes, inscriptions aux clubs et aux cours"
+"Coupes de cheveux, lunettes, inscriptions aux clubs et aux cours",
+[]
 ],
 [
 "18 et 19 sept.",
 "Journées du patrimoine",
-"Musées, artisans, visites d’ateliers"
+"Musées, artisans, visites d’ateliers",
+[
+[
+"09-18",
+"09-19"
+]
+]
 ],
 [
 "tout le mois",
 "Nouvelles habitudes",
-"Salles de sport, cours, associations"
+"Salles de sport, cours, associations",
+[]
 ]
 ],
 [
 [
 "ven. 1er oct.",
 "Journée internationale du café",
-"Cafés et boulangeries"
+"Cafés et boulangeries",
+[
+[
+"10-01",
+"10-01"
+]
+]
 ],
 [
 "dim. 3 oct.",
 "Fête des grands-pères",
-"De petits cadeaux, une photo de famille"
+"De petits cadeaux, une photo de famille",
+[
+[
+"10-03",
+"10-03"
+]
+]
 ],
 [
 "dim. 31 oct.",
 "Halloween",
-"Citrouilles, enfants, une carte à thème"
+"Citrouilles, enfants, une carte à thème",
+[
+[
+"10-31",
+"10-31"
+]
+]
 ]
 ],
 [
 [
 "lun. 1er nov.",
 "Toussaint",
-"Un lundi férié. Les fleuristes vendent des chrysanthèmes dès la mi-octobre"
+"Un lundi férié. Les fleuristes vendent des chrysanthèmes dès la mi-octobre",
+[
+[
+"11-01",
+"11-01"
+]
+]
 ],
 [
 "jeu. 11 nov.",
 "Armistice",
-"Un jeudi férié, beaucoup feront le pont"
+"Un jeudi férié, beaucoup feront le pont",
+[
+[
+"11-11",
+"11-11"
+]
+]
 ],
 [
 "jeu. 18 nov.",
 "Beaujolais nouveau",
-"Bars, cavistes, restaurants. Réservations dès la fin octobre"
+"Bars, cavistes, restaurants. Réservations dès la fin octobre",
+[
+[
+"11-18",
+"11-18"
+]
+]
 ],
 [
 "ven. 26 nov.",
 "Black Friday",
-"Les publicités les plus chères de l’année. Sans offre forte, passez votre tour"
+"Les publicités les plus chères de l’année. Sans offre forte, passez votre tour",
+[
+[
+"11-26",
+"11-26"
+]
+]
 ],
 [
 "dim. 28 nov.",
 "Premier dimanche de l’Avent",
-"Calendriers, marchés, début des cartes cadeaux de Noël"
+"Calendriers, marchés, début des cartes cadeaux de Noël",
+[
+[
+"11-28",
+"11-28"
+]
+]
 ]
 ],
 [
 [
 "lun. 6 déc.",
 "Saint-Nicolas",
-"Surtout dans le Nord et dans l’Est. Brioches, petits cadeaux"
+"Surtout dans le Nord et dans l’Est. Brioches, petits cadeaux",
+[
+[
+"12-06",
+"12-06"
+]
+]
 ],
 [
 "jusqu’au 17 déc.",
 "Dernières commandes",
-"Donnez la date exacte jusqu’à laquelle vous livrez"
+"Donnez la date exacte jusqu’à laquelle vous livrez",
+[
+[
+"12-17",
+"12-17"
+]
+]
 ],
 [
 "18 au 24 déc.",
 "Cadeaux de dernière minute",
-"Une carte cadeau par e-mail se vend jusqu’au réveillon"
+"Une carte cadeau par e-mail se vend jusqu’au réveillon",
+[
+[
+"12-18",
+"12-24"
+]
+]
 ],
 [
 "ven. 31 déc.",
 "Saint-Sylvestre",
-"Les horaires et un merci, rien de plus"
+"Les horaires et un merci, rien de plus",
+[
+[
+"12-31",
+"12-31"
+]
+]
 ]
 ]
 ]

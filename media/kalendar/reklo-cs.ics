@@ -1,0 +1,493 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Reklo//Marketing calendar//CS
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Marketingový kalendář 2027 (Reklo)
+NAME:Marketingový kalendář 2027 (Reklo)
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+URL:https://reklo.cz/marketingovy-kalendar-2027/
+BEGIN:VEVENT
+UID:20270101-1-cs@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Nový rok
+DESCRIPTION:Jedna věc\, kterou letos uděláte jinak\n\nhttps://reklo.cz/m
+ arketingovy-kalendar-2027/
+URL:https://reklo.cz/marketingovy-kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-1-cs@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Za 6 týdnů Valentýn\, vymyslete nabídku a točte
+DESCRIPTION:Vyberte jednu věc\, kterou nabídnete\, a natočte k ní pár 
+ záběrů telefonem.\n\nhttps://reklo.cz/marketingovy-kalendar-2027/
+URL:https://reklo.cz/marketingovy-kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-1-cs@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Tři králové
+DESCRIPTION:Konec svátečního provozu\, normální otevírací doba\n\nht
+ tps://reklo.cz/marketingovy-kalendar-2027/
+URL:https://reklo.cz/marketingovy-kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270124-1-cs@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Za 3 týdny Valentýn\, spusťte první reklamu
+DESCRIPTION:Nechte ji pár dní běžet. Další videa a rozpočet přidejt
+ e dva týdny předem.\n\nhttps://reklo.cz/marketingovy-kalendar-2027/
+URL:https://reklo.cz/marketingovy-kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270125-1-cs@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Za 6 týdnů Mezinárodní den žen\, vymyslete nabídku a točte
+DESCRIPTION:Vyberte jednu věc\, kterou nabídnete\, a natočte k ní pár 
+ záběrů telefonem.\n\nhttps://reklo.cz/marketingovy-kalendar-2027/
+URL:https://reklo.cz/marketingovy-kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270209-1-cs@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Den pizzy
+DESCRIPTION:Pro gastro\n\nhttps://reklo.cz/marketingovy-kalendar-2027/
+URL:https://reklo.cz/marketingovy-kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270214-1-cs@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Valentýn
+DESCRIPTION:Vouchery nabízejte od 1. února\, stoly od konce ledna\n\nhttp
+ s://reklo.cz/marketingovy-kalendar-2027/
+URL:https://reklo.cz/marketingovy-kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270214-2-cs@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Za 6 týdnů Velikonoce\, vymyslete nabídku a točte
+DESCRIPTION:Vyberte jednu věc\, kterou nabídnete\, a natočte k ní pár 
+ záběrů telefonem.\n\nhttps://reklo.cz/marketingovy-kalendar-2027/
+URL:https://reklo.cz/marketingovy-kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270215-1-cs@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Za 3 týdny Mezinárodní den žen\, spusťte první reklamu
+DESCRIPTION:Nechte ji pár dní běžet. Další videa a rozpočet přidejt
+ e dva týdny předem.\n\nhttps://reklo.cz/marketingovy-kalendar-2027/
+URL:https://reklo.cz/marketingovy-kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270307-1-cs@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Za 3 týdny Velikonoce\, spusťte první reklamu
+DESCRIPTION:Nechte ji pár dní běžet. Další videa a rozpočet přidejt
+ e dva týdny předem.\n\nhttps://reklo.cz/marketingovy-kalendar-2027/
+URL:https://reklo.cz/marketingovy-kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270308-1-cs@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Mezinárodní den žen
+DESCRIPTION:Květinářství\, salony\, kavárny\n\nhttps://reklo.cz/market
+ ingovy-kalendar-2027/
+URL:https://reklo.cz/marketingovy-kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270320-1-cs@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:První jarní den
+DESCRIPTION:Zahrádky\, kola\, úklid\, pneuservis\n\nhttps://reklo.cz/mark
+ etingovy-kalendar-2027/
+URL:https://reklo.cz/marketingovy-kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270326-1-cs@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270330
+SUMMARY:Velikonoce
+DESCRIPTION:Letos už v březnu. Začněte koncem února\n\nhttps://reklo.c
+ z/marketingovy-kalendar-2027/
+URL:https://reklo.cz/marketingovy-kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270328-1-cs@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Za 6 týdnů Den matek\, vymyslete nabídku a točte
+DESCRIPTION:Vyberte jednu věc\, kterou nabídnete\, a natočte k ní pár 
+ záběrů telefonem.\n\nhttps://reklo.cz/marketingovy-kalendar-2027/
+URL:https://reklo.cz/marketingovy-kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270401-1-cs@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Apríl
+DESCRIPTION:Jen pokud vás opravdu něco napadne\n\nhttps://reklo.cz/market
+ ingovy-kalendar-2027/
+URL:https://reklo.cz/marketingovy-kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270418-1-cs@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Za 3 týdny Den matek\, spusťte první reklamu
+DESCRIPTION:Nechte ji pár dní běžet. Další videa a rozpočet přidejt
+ e dva týdny předem.\n\nhttps://reklo.cz/marketingovy-kalendar-2027/
+URL:https://reklo.cz/marketingovy-kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270422-1-cs@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:Den Země
+DESCRIPTION:Oprava místo vyhození\n\nhttps://reklo.cz/marketingovy-kalend
+ ar-2027/
+URL:https://reklo.cz/marketingovy-kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270430-1-cs@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Pálení čarodějnic
+DESCRIPTION:Akce v okolí\, dlouhý večer\n\nhttps://reklo.cz/marketingovy
+ -kalendar-2027/
+URL:https://reklo.cz/marketingovy-kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270501-1-cs@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:První máj
+DESCRIPTION:Páry\, květiny\, výlety\n\nhttps://reklo.cz/marketingovy-kal
+ endar-2027/
+URL:https://reklo.cz/marketingovy-kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270509-1-cs@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Den matek
+DESCRIPTION:Jedna z nejsilnějších příležitostí na vouchery. Začnět
+ e 20. dubna\n\nhttps://reklo.cz/marketingovy-kalendar-2027/
+URL:https://reklo.cz/marketingovy-kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270509-2-cs@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Za 6 týdnů Den otců\, vymyslete nabídku a točte
+DESCRIPTION:Vyberte jednu věc\, kterou nabídnete\, a natočte k ní pár 
+ záběrů telefonem.\n\nhttps://reklo.cz/marketingovy-kalendar-2027/
+URL:https://reklo.cz/marketingovy-kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270530-1-cs@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:Za 3 týdny Den otců\, spusťte první reklamu
+DESCRIPTION:Nechte ji pár dní běžet. Další videa a rozpočet přidejt
+ e dva týdny předem.\n\nhttps://reklo.cz/marketingovy-kalendar-2027/
+URL:https://reklo.cz/marketingovy-kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270601-1-cs@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Den dětí
+DESCRIPTION:Rodinné akce\, kroužky\n\nhttps://reklo.cz/marketingovy-kalen
+ dar-2027/
+URL:https://reklo.cz/marketingovy-kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270620-1-cs@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Den otců
+DESCRIPTION:Nářadí\, zážitky\, auto\n\nhttps://reklo.cz/marketingovy-k
+ alendar-2027/
+URL:https://reklo.cz/marketingovy-kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270630-1-cs@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Vysvědčení
+DESCRIPTION:Zmrzlina za jedničky\, začátek prázdnin\n\nhttps://reklo.cz
+ /marketingovy-kalendar-2027/
+URL:https://reklo.cz/marketingovy-kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270705-1-cs@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270707
+SUMMARY:Státní svátky
+DESCRIPTION:Pondělí a úterý\, prodloužený víkend. Napište\, jestli 
+ máte otevřeno\n\nhttps://reklo.cz/marketingovy-kalendar-2027/
+URL:https://reklo.cz/marketingovy-kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270826-1-cs@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+SUMMARY:Mezinárodní den psů
+DESCRIPTION:Fotka firemního psa\n\nhttps://reklo.cz/marketingovy-kalendar-
+ 2027/
+URL:https://reklo.cz/marketingovy-kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270901-1-cs@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Začátek školy
+DESCRIPTION:Noví zákazníci hledají nové rutiny\n\nhttps://reklo.cz/mar
+ ketingovy-kalendar-2027/
+URL:https://reklo.cz/marketingovy-kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270928-1-cs@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20270929
+SUMMARY:Den české státnosti
+DESCRIPTION:Volno\, výlety\, vinobraní\n\nhttps://reklo.cz/marketingovy-k
+ alendar-2027/
+URL:https://reklo.cz/marketingovy-kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271001-1-cs@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Mezinárodní den kávy
+DESCRIPTION:Kavárny a pekárny\n\nhttps://reklo.cz/marketingovy-kalendar-2
+ 027/
+URL:https://reklo.cz/marketingovy-kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271015-1-cs@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:Za 6 týdnů Black Friday\, vymyslete nabídku a točte
+DESCRIPTION:Vyberte jednu věc\, kterou nabídnete\, a natočte k ní pár 
+ záběrů telefonem.\n\nhttps://reklo.cz/marketingovy-kalendar-2027/
+URL:https://reklo.cz/marketingovy-kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271028-1-cs@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:Vznik Československa
+DESCRIPTION:Čtyřdenní víkend s jedním dnem volna\n\nhttps://reklo.cz/m
+ arketingovy-kalendar-2027/
+URL:https://reklo.cz/marketingovy-kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271031-1-cs@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:Halloween
+DESCRIPTION:Dýně\, děti\, tematické menu\n\nhttps://reklo.cz/marketingo
+ vy-kalendar-2027/
+URL:https://reklo.cz/marketingovy-kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271105-1-cs@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271106
+SUMMARY:Za 3 týdny Black Friday\, spusťte první reklamu
+DESCRIPTION:Nechte ji pár dní běžet. Další videa a rozpočet přidejt
+ e dva týdny předem.\n\nhttps://reklo.cz/marketingovy-kalendar-2027/
+URL:https://reklo.cz/marketingovy-kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271111-1-cs@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Svatý Martin
+DESCRIPTION:Husa a víno\, rezervace od poloviny října\n\nhttps://reklo.c
+ z/marketingovy-kalendar-2027/
+URL:https://reklo.cz/marketingovy-kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271112-1-cs@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
+SUMMARY:Za 6 týdnů Vánoce\, vymyslete nabídku a točte
+DESCRIPTION:Vyberte jednu věc\, kterou nabídnete\, a natočte k ní pár 
+ záběrů telefonem.\n\nhttps://reklo.cz/marketingovy-kalendar-2027/
+URL:https://reklo.cz/marketingovy-kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271117-1-cs@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+SUMMARY:Den boje za svobodu
+DESCRIPTION:Volno uprostřed týdne\n\nhttps://reklo.cz/marketingovy-kalend
+ ar-2027/
+URL:https://reklo.cz/marketingovy-kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271126-1-cs@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
+SUMMARY:Black Friday
+DESCRIPTION:Nejdražší reklama roku. Bez silné nabídky raději vynechte
+ \n\nhttps://reklo.cz/marketingovy-kalendar-2027/
+URL:https://reklo.cz/marketingovy-kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271128-1-cs@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
+SUMMARY:První adventní neděle
+DESCRIPTION:Trhy\, věnce\, začátek vánočních voucherů\n\nhttps://rek
+ lo.cz/marketingovy-kalendar-2027/
+URL:https://reklo.cz/marketingovy-kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271203-1-cs@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271204
+SUMMARY:Za 3 týdny Vánoce\, spusťte první reklamu
+DESCRIPTION:Nechte ji pár dní běžet. Další videa a rozpočet přidejt
+ e dva týdny předem.\n\nhttps://reklo.cz/marketingovy-kalendar-2027/
+URL:https://reklo.cz/marketingovy-kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271205-1-cs@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
+SUMMARY:Mikuláš
+DESCRIPTION:Rodiny s dětmi\n\nhttps://reklo.cz/marketingovy-kalendar-2027/
+URL:https://reklo.cz/marketingovy-kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271217-1-cs@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:Poslední objednávky
+DESCRIPTION:Napište přesné datum\, do kdy stihnete doručit\n\nhttps://r
+ eklo.cz/marketingovy-kalendar-2027/
+URL:https://reklo.cz/marketingovy-kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271218-1-cs@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271225
+SUMMARY:Dárek na poslední chvíli
+DESCRIPTION:Elektronický voucher prodává až do Štědrého dne\n\nhttps
+ ://reklo.cz/marketingovy-kalendar-2027/
+URL:https://reklo.cz/marketingovy-kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271231-1-cs@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Silvestr
+DESCRIPTION:Provozní doba a poděkování\, nic víc\n\nhttps://reklo.cz/m
+ arketingovy-kalendar-2027/
+URL:https://reklo.cz/marketingovy-kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,483 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Reklo//Marketing calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Marketing calendar 2027 US (Reklo)
+NAME:Marketing calendar 2027 US (Reklo)
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+URL:https://reklo.cz/en/social-media-calendar-2027/
+BEGIN:VEVENT
+UID:20270101-1-us@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year's Day
+DESCRIPTION:One thing you will do differently this year\n\nhttps://reklo.cz
+ /en/social-media-calendar-2027/
+URL:https://reklo.cz/en/social-media-calendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-1-us@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:6 weeks to Valentine's Day\, plan the offer and film
+DESCRIPTION:Pick one thing to offer and film a few shots on your phone.\n\n
+ https://reklo.cz/en/social-media-calendar-2027/
+URL:https://reklo.cz/en/social-media-calendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270118-1-us@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Martin Luther King Jr. Day
+DESCRIPTION:Opening hours\n\nhttps://reklo.cz/en/social-media-calendar-2027
+ /
+URL:https://reklo.cz/en/social-media-calendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270124-1-us@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:3 weeks to Valentine's Day\, start the first ad
+DESCRIPTION:Let it run for a few days. Add more videos and budget two weeks
+  before.\n\nhttps://reklo.cz/en/social-media-calendar-2027/
+URL:https://reklo.cz/en/social-media-calendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270209-1-us@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:National Pizza Day
+DESCRIPTION:Restaurants\n\nhttps://reklo.cz/en/social-media-calendar-2027/
+URL:https://reklo.cz/en/social-media-calendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270214-1-us@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:6 weeks to Easter\, plan the offer and film
+DESCRIPTION:Pick one thing to offer and film a few shots on your phone.\n\n
+ https://reklo.cz/en/social-media-calendar-2027/
+URL:https://reklo.cz/en/social-media-calendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270214-2-us@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Valentine's Day
+DESCRIPTION:Offer gift cards from February 1\, tables from late January\n\n
+ https://reklo.cz/en/social-media-calendar-2027/
+URL:https://reklo.cz/en/social-media-calendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270215-1-us@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Presidents' Day
+DESCRIPTION:A long weekend\, short trips\n\nhttps://reklo.cz/en/social-medi
+ a-calendar-2027/
+URL:https://reklo.cz/en/social-media-calendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270307-1-us@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:3 weeks to Easter\, start the first ad
+DESCRIPTION:Let it run for a few days. Add more videos and budget two weeks
+  before.\n\nhttps://reklo.cz/en/social-media-calendar-2027/
+URL:https://reklo.cz/en/social-media-calendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270308-1-us@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:International Women's Day
+DESCRIPTION:Florists\, salons\, cafes\n\nhttps://reklo.cz/en/social-media-c
+ alendar-2027/
+URL:https://reklo.cz/en/social-media-calendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270317-1-us@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:St. Patrick's Day
+DESCRIPTION:Bars and restaurants\n\nhttps://reklo.cz/en/social-media-calend
+ ar-2027/
+URL:https://reklo.cz/en/social-media-calendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270320-1-us@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:First day of spring
+DESCRIPTION:Patios\, bikes\, cleaning\, tires\n\nhttps://reklo.cz/en/social
+ -media-calendar-2027/
+URL:https://reklo.cz/en/social-media-calendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270328-1-us@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:6 weeks to Mother's Day\, plan the offer and film
+DESCRIPTION:Pick one thing to offer and film a few shots on your phone.\n\n
+ https://reklo.cz/en/social-media-calendar-2027/
+URL:https://reklo.cz/en/social-media-calendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270328-2-us@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Easter
+DESCRIPTION:Early this year. Start in late February\n\nhttps://reklo.cz/en/
+ social-media-calendar-2027/
+URL:https://reklo.cz/en/social-media-calendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270401-1-us@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:April Fools' Day
+DESCRIPTION:Only if you have a really good idea\n\nhttps://reklo.cz/en/soci
+ al-media-calendar-2027/
+URL:https://reklo.cz/en/social-media-calendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270418-1-us@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:3 weeks to Mother's Day\, start the first ad
+DESCRIPTION:Let it run for a few days. Add more videos and budget two weeks
+  before.\n\nhttps://reklo.cz/en/social-media-calendar-2027/
+URL:https://reklo.cz/en/social-media-calendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270422-1-us@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:Earth Day
+DESCRIPTION:Repair instead of replace\n\nhttps://reklo.cz/en/social-media-c
+ alendar-2027/
+URL:https://reklo.cz/en/social-media-calendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270509-1-us@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:6 weeks to Father's Day\, plan the offer and film
+DESCRIPTION:Pick one thing to offer and film a few shots on your phone.\n\n
+ https://reklo.cz/en/social-media-calendar-2027/
+URL:https://reklo.cz/en/social-media-calendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270509-2-us@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Mother's Day
+DESCRIPTION:One of the strongest gift card dates. Start on April 20\n\nhttp
+ s://reklo.cz/en/social-media-calendar-2027/
+URL:https://reklo.cz/en/social-media-calendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270530-1-us@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:3 weeks to Father's Day\, start the first ad
+DESCRIPTION:Let it run for a few days. Add more videos and budget two weeks
+  before.\n\nhttps://reklo.cz/en/social-media-calendar-2027/
+URL:https://reklo.cz/en/social-media-calendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270531-1-us@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Memorial Day
+DESCRIPTION:The start of summer\n\nhttps://reklo.cz/en/social-media-calenda
+ r-2027/
+URL:https://reklo.cz/en/social-media-calendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270620-1-us@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Father's Day
+DESCRIPTION:Tools\, experiences\, cars\n\nhttps://reklo.cz/en/social-media-
+ calendar-2027/
+URL:https://reklo.cz/en/social-media-calendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270704-1-us@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:Independence Day
+DESCRIPTION:Observed on Monday\, July 5. Say whether you are open\n\nhttps:
+ //reklo.cz/en/social-media-calendar-2027/
+URL:https://reklo.cz/en/social-media-calendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270826-1-us@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+SUMMARY:International Dog Day
+DESCRIPTION:A photo of the shop dog\n\nhttps://reklo.cz/en/social-media-cal
+ endar-2027/
+URL:https://reklo.cz/en/social-media-calendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270906-1-us@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+SUMMARY:Labor Day
+DESCRIPTION:The last summer weekend\n\nhttps://reklo.cz/en/social-media-cal
+ endar-2027/
+URL:https://reklo.cz/en/social-media-calendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270919-1-us@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+SUMMARY:6 weeks to Halloween\, plan the offer and film
+DESCRIPTION:Pick one thing to offer and film a few shots on your phone.\n\n
+ https://reklo.cz/en/social-media-calendar-2027/
+URL:https://reklo.cz/en/social-media-calendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271001-1-us@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:International Coffee Day
+DESCRIPTION:Cafes and bakeries\n\nhttps://reklo.cz/en/social-media-calendar
+ -2027/
+URL:https://reklo.cz/en/social-media-calendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271010-1-us@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:3 weeks to Halloween\, start the first ad
+DESCRIPTION:Let it run for a few days. Add more videos and budget two weeks
+  before.\n\nhttps://reklo.cz/en/social-media-calendar-2027/
+URL:https://reklo.cz/en/social-media-calendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271014-1-us@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:6 weeks to Thanksgiving\, plan the offer and film
+DESCRIPTION:Pick one thing to offer and film a few shots on your phone.\n\n
+ https://reklo.cz/en/social-media-calendar-2027/
+URL:https://reklo.cz/en/social-media-calendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271015-1-us@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:6 weeks to Black Friday\, plan the offer and film
+DESCRIPTION:Pick one thing to offer and film a few shots on your phone.\n\n
+ https://reklo.cz/en/social-media-calendar-2027/
+URL:https://reklo.cz/en/social-media-calendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271031-1-us@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:Halloween
+DESCRIPTION:Costumes\, kids\, a themed menu\n\nhttps://reklo.cz/en/social-m
+ edia-calendar-2027/
+URL:https://reklo.cz/en/social-media-calendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271104-1-us@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:3 weeks to Thanksgiving\, start the first ad
+DESCRIPTION:Let it run for a few days. Add more videos and budget two weeks
+  before.\n\nhttps://reklo.cz/en/social-media-calendar-2027/
+URL:https://reklo.cz/en/social-media-calendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271105-1-us@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271106
+SUMMARY:3 weeks to Black Friday\, start the first ad
+DESCRIPTION:Let it run for a few days. Add more videos and budget two weeks
+  before.\n\nhttps://reklo.cz/en/social-media-calendar-2027/
+URL:https://reklo.cz/en/social-media-calendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271111-1-us@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Veterans Day
+DESCRIPTION:A thank you\, not a sale\n\nhttps://reklo.cz/en/social-media-ca
+ lendar-2027/
+URL:https://reklo.cz/en/social-media-calendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271113-1-us@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271113
+DTEND;VALUE=DATE:20271114
+SUMMARY:6 weeks to Christmas\, plan the offer and film
+DESCRIPTION:Pick one thing to offer and film a few shots on your phone.\n\n
+ https://reklo.cz/en/social-media-calendar-2027/
+URL:https://reklo.cz/en/social-media-calendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271125-1-us@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:Thanksgiving
+DESCRIPTION:Pre-orders from early November\n\nhttps://reklo.cz/en/social-me
+ dia-calendar-2027/
+URL:https://reklo.cz/en/social-media-calendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271126-1-us@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
+SUMMARY:Black Friday
+DESCRIPTION:The most expensive ads of the year. Skip it unless your offer i
+ s strong\n\nhttps://reklo.cz/en/social-media-calendar-2027/
+URL:https://reklo.cz/en/social-media-calendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271127-1-us@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271128
+SUMMARY:Small Business Saturday
+DESCRIPTION:Your day. Show the people behind the counter\n\nhttps://reklo.c
+ z/en/social-media-calendar-2027/
+URL:https://reklo.cz/en/social-media-calendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271129-1-us@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271130
+SUMMARY:Cyber Monday
+DESCRIPTION:Online stores\n\nhttps://reklo.cz/en/social-media-calendar-2027
+ /
+URL:https://reklo.cz/en/social-media-calendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271204-1-us@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271204
+DTEND;VALUE=DATE:20271205
+SUMMARY:3 weeks to Christmas\, start the first ad
+DESCRIPTION:Let it run for a few days. Add more videos and budget two weeks
+  before.\n\nhttps://reklo.cz/en/social-media-calendar-2027/
+URL:https://reklo.cz/en/social-media-calendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271217-1-us@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:Last orders
+DESCRIPTION:Give the exact date you can still deliver by\n\nhttps://reklo.c
+ z/en/social-media-calendar-2027/
+URL:https://reklo.cz/en/social-media-calendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271218-1-us@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271225
+SUMMARY:Last-minute gifts
+DESCRIPTION:A digital gift card sells right up to Christmas Eve\n\nhttps://
+ reklo.cz/en/social-media-calendar-2027/
+URL:https://reklo.cz/en/social-media-calendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271231-1-us@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:New Year's Eve
+DESCRIPTION:Opening hours and a thank you\, nothing more\n\nhttps://reklo.c
+ z/en/social-media-calendar-2027/
+URL:https://reklo.cz/en/social-media-calendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

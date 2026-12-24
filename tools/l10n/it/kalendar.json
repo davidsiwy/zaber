@@ -3,209 +3,405 @@
 [
 "ven 1 gen",
 "Capodanno",
-"Una cosa che quest’anno farai diversamente"
+"Una cosa che quest’anno farai diversamente",
+[
+[
+"01-01",
+"01-01"
+]
+]
 ],
 [
 "dal 5 gen",
 "Saldi invernali",
-"Nella maggior parte delle regioni partono il giorno prima dell’Epifania. Mostra un capo e il prezzo"
+"Nella maggior parte delle regioni partono il giorno prima dell’Epifania. Mostra un capo e il prezzo",
+[
+[
+"01-05",
+"01-05"
+]
+]
 ],
 [
 "mer 6 gen",
 "Epifania e Befana",
-"Calze, dolci, famiglie con bambini"
+"Calze, dolci, famiglie con bambini",
+[
+[
+"01-06",
+"01-06"
+]
+]
 ],
 [
 "tutto il mese",
 "Inserzioni meno care",
-"Dopo le feste fanno pubblicità meno aziende. Un buon momento per provare video nuovi"
+"Dopo le feste fanno pubblicità meno aziende. Un buon momento per provare video nuovi",
+[]
 ]
 ],
 [
 [
 "4 e 9 feb",
 "Giovedì e martedì grasso",
-"Costumi, chiacchiere, locali. A Milano il Carnevale arriva fino a sabato 13"
+"Costumi, chiacchiere, locali. A Milano il Carnevale arriva fino a sabato 13",
+[
+[
+"02-04",
+"02-04"
+],
+[
+"02-09",
+"02-09"
+]
+]
 ],
 [
 "dom 14 feb",
 "San Valentino",
-"Buoni regalo dal 1º febbraio, tavoli già da fine gennaio"
+"Buoni regalo dal 1º febbraio, tavoli già da fine gennaio",
+[
+[
+"02-14",
+"02-14"
+]
+]
 ]
 ],
 [
 [
 "lun 8 mar",
 "Festa della donna",
-"Mimose, saloni, cene di gruppo. Inserzioni da metà febbraio"
+"Mimose, saloni, cene di gruppo. Inserzioni da metà febbraio",
+[
+[
+"03-08",
+"03-08"
+]
+]
 ],
 [
 "ven 19 mar",
 "Festa del papà",
-"Zeppole, attrezzi, esperienze"
+"Zeppole, attrezzi, esperienze",
+[
+[
+"03-19",
+"03-19"
+]
+]
 ],
 [
 "sab 20 mar",
 "Primavera",
-"Dehors, biciclette, grandi pulizie, cambio gomme"
+"Dehors, biciclette, grandi pulizie, cambio gomme",
+[
+[
+"03-20",
+"03-20"
+]
+]
 ],
 [
 "dom 28 mar",
 "Pasqua",
-"Presto quest’anno, Pasquetta è il 29 marzo. Parti a fine febbraio"
+"Presto quest’anno, Pasquetta è il 29 marzo. Parti a fine febbraio",
+[
+[
+"03-28",
+"03-28"
+]
+]
 ]
 ],
 [
 [
 "gio 1 apr",
 "Pesce d’aprile",
-"Solo con un’idea davvero buona"
+"Solo con un’idea davvero buona",
+[
+[
+"04-01",
+"04-01"
+]
+]
 ],
 [
 "gio 22 apr",
 "Giornata della Terra",
-"Riparare invece di buttare"
+"Riparare invece di buttare",
+[
+[
+"04-22",
+"04-22"
+]
+]
 ],
 [
 "dom 25 apr",
 "Festa della Liberazione",
-"Cade di domenica"
+"Cade di domenica",
+[
+[
+"04-25",
+"04-25"
+]
+]
 ]
 ],
 [
 [
 "sab 1 mag",
 "Festa dei lavoratori",
-"Cade di sabato. Di’ se sei aperto"
+"Cade di sabato. Di’ se sei aperto",
+[
+[
+"05-01",
+"05-01"
+]
+]
 ],
 [
 "dom 9 mag",
 "Festa della mamma",
-"Una delle date più forti per buoni regalo e fiori. Parti il 20 aprile"
+"Una delle date più forti per buoni regalo e fiori. Parti il 20 aprile",
+[
+[
+"05-09",
+"05-09"
+]
+]
 ],
 [
 "tutto il mese",
 "Comunioni, cresime e matrimoni",
-"Acconciature, trucco, fiori, foto, pranzi"
+"Acconciature, trucco, fiori, foto, pranzi",
+[]
 ]
 ],
 [
 [
 "mer 2 giu",
 "Festa della Repubblica",
-"Festa di mercoledì. Scrivi gli orari"
+"Festa di mercoledì. Scrivi gli orari",
+[
+[
+"06-02",
+"06-02"
+]
+]
 ],
 [
 "inizio mese",
 "Fine della scuola",
-"La data cambia per regione. Centri estivi, gelato, gite"
+"La data cambia per regione. Centri estivi, gelato, gite",
+[]
 ]
 ],
 [
 [
 "dal 3 lug",
 "Saldi estivi",
-"Partono il primo sabato di luglio. Mostra un capo e il prezzo"
+"Partono il primo sabato di luglio. Mostra un capo e il prezzo",
+[
+[
+"07-03",
+"07-03"
+]
+]
 ],
 [
 "tutto il mese",
 "Stagione delle vacanze",
-"Gira video di scorta, ad agosto ti faranno comodo"
+"Gira video di scorta, ad agosto ti faranno comodo",
+[]
 ]
 ],
 [
 [
 "dom 15 ago",
 "Ferragosto",
-"Cade di domenica. Di’ le date esatte di chiusura"
+"Cade di domenica. Di’ le date esatte di chiusura",
+[
+[
+"08-15",
+"08-15"
+]
+]
 ],
 [
 "gio 26 ago",
 "Giornata mondiale del cane",
-"Una foto del cane del negozio"
+"Una foto del cane del negozio",
+[
+[
+"08-26",
+"08-26"
+]
+]
 ]
 ],
 [
 [
 "metà mese",
 "Inizio della scuola",
-"La data cambia per regione. Tagli, occhiali, corsi e sport"
+"La data cambia per regione. Tagli, occhiali, corsi e sport",
+[]
 ],
 [
 "tutto il mese",
 "Nuove abitudini",
-"Palestre, corsi, associazioni"
+"Palestre, corsi, associazioni",
+[]
 ]
 ],
 [
 [
 "ven 1 ott",
 "Giornata internazionale del caffè",
-"Bar e pasticcerie"
+"Bar e pasticcerie",
+[
+[
+"10-01",
+"10-01"
+]
+]
 ],
 [
 "sab 2 ott",
 "Festa dei nonni",
-"Fiori, foto di famiglia, piccoli regali"
+"Fiori, foto di famiglia, piccoli regali",
+[
+[
+"10-02",
+"10-02"
+]
+]
 ],
 [
 "lun 4 ott",
 "San Francesco",
-"Di nuovo festa nazionale. Nel 2027 cade di lunedì, quindi ponte di tre giorni"
+"Di nuovo festa nazionale. Nel 2027 cade di lunedì, quindi ponte di tre giorni",
+[
+[
+"10-04",
+"10-04"
+]
+]
 ],
 [
 "dom 31 ott",
 "Halloween",
-"Zucche, bambini, un menu a tema"
+"Zucche, bambini, un menu a tema",
+[
+[
+"10-31",
+"10-31"
+]
+]
 ]
 ],
 [
 [
 "lun 1 nov",
 "Ognissanti",
-"Lunedì festivo. I fioristi raccolgono ordini da metà ottobre"
+"Lunedì festivo. I fioristi raccolgono ordini da metà ottobre",
+[
+[
+"11-01",
+"11-01"
+]
+]
 ],
 [
 "dal 15 nov",
 "Gomme invernali",
-"Le officine fanno pubblicità da ottobre"
+"Le officine fanno pubblicità da ottobre",
+[
+[
+"11-15",
+"11-15"
+]
+]
 ],
 [
 "ven 26 nov",
 "Black Friday",
-"Le inserzioni più care dell’anno. Senza un’offerta forte, salta il turno"
+"Le inserzioni più care dell’anno. Senza un’offerta forte, salta il turno",
+[
+[
+"11-26",
+"11-26"
+]
+]
 ],
 [
 "lun 29 nov",
 "Cyber Monday",
-"Negozi online"
+"Negozi online",
+[
+[
+"11-29",
+"11-29"
+]
+]
 ]
 ],
 [
 [
 "mer 8 dic",
 "Immacolata",
-"Festa di mercoledì. Si fa l’albero, partono i mercatini"
+"Festa di mercoledì. Si fa l’albero, partono i mercatini",
+[
+[
+"12-08",
+"12-08"
+]
+]
 ],
 [
 "lun 13 dic",
 "Santa Lucia",
-"Regali ai bambini a Verona, Bergamo, Brescia e dintorni"
+"Regali ai bambini a Verona, Bergamo, Brescia e dintorni",
+[
+[
+"12-13",
+"12-13"
+]
+]
 ],
 [
 "fino al 17 dic",
 "Ultimi ordini",
-"Di’ la data esatta fino a cui riesci a consegnare"
+"Di’ la data esatta fino a cui riesci a consegnare",
+[
+[
+"12-17",
+"12-17"
+]
+]
 ],
 [
 "18 al 24 dic",
 "Regali dell’ultimo minuto",
-"Un buono regalo via e-mail si vende fino alla vigilia"
+"Un buono regalo via e-mail si vende fino alla vigilia",
+[
+[
+"12-18",
+"12-24"
+]
+]
 ],
 [
 "ven 31 dic",
 "San Silvestro",
-"Orari e un grazie, nient’altro"
+"Orari e un grazie, nient’altro",
+[
+[
+"12-31",
+"12-31"
+]
+]
 ]
 ]
 ]

@@ -536,7 +536,6 @@
 "<b>Followers.</b> They have little effect on reach today. Reels are shown mostly to people who do not follow you.": "<b>Les abonnés.</b> Ils influencent peu la portée aujourd’hui. Les Reels sont surtout montrés à des gens qui ne vous suivent pas.",
 "<b>Likes.</b> Pleasant, but they do not pay invoices.": "<b>Les likes.</b> Agréables, mais ils ne paient pas les factures.",
 "<b>Reach without a goal.</b> A hundred thousand people in another state will not help a coffee shop.": "<b>La portée sans objectif.</b> Cent mille personnes dans une autre région n’aideront pas un café.",
-"Calendar 2027": "Calendrier 2027",
 "title:Meta Pixel (Facebook Pixel): What It Is and Setup Guide | Reklo": "Pixel Meta (pixel Facebook) : définition et installation | Reklo",
 "desc:The Meta pixel tells your ads who actually bought. How to get your pixel ID, add it to Shopify, WordPress or Webflow, choose events and check that it works.": "Le pixel Meta dit à vos publicités qui a vraiment acheté. Trouver son ID, l’ajouter à Shopify, WordPress ou Webflow, choisir les événements et le vérifier.",
 "Meta pixel: what it is and how to set it up": "Pixel Meta : ce que c’est et comment l’installer",
@@ -3031,8 +3030,6 @@
 "What to post when you have no idea? 36 Instagram post ideas for small businesses, ordered by what gets views in data from 4.5 million posts.": "Que publier quand on n’a pas d’idée ? 36 idées de posts Instagram pour petites entreprises, classées selon ce qui fait des vues dans 4,5 millions de posts.",
 "<a1><b>Reels ideas</b>": "<a1><b>Idées de Reels</b>",
 "Reels ideas for small businesses by industry. For each one you know what goes in the first two seconds, what happens next and how the video ends.": "Des idées de Reels pour petites entreprises, par secteur. Pour chacune : les deux premières secondes, ce qui se passe ensuite et comment finit la vidéo.",
-"<a1><b>Calendar 2027</b>": "<a1><b>Calendrier 2027</b>",
-"A 2027 social media calendar for small businesses: US holidays with weekdays, when to start each campaign and what to post. Easter is early this year.": "Un calendrier 2027 des réseaux sociaux pour petites entreprises : les fêtes avec leur jour, quand commencer chaque campagne et quoi publier. Cette année, Pâques tombe tôt.",
 "<a1><b>Valentine’s Day 2027</b>": "<a1><b>Saint-Valentin 2027</b>",
 "Valentine’s Day 2027 falls on a Sunday. Video ideas by industry, captions to copy, posts that took off for local businesses, when to start and what to advertise.": "En 2027, la Saint-Valentin tombe un dimanche. Des idées de vidéos par secteur, des légendes à copier, des posts qui ont décollé chez des commerces locaux, quand commencer et quoi promouvoir.",
 "Sizes, lengths and what goes where.": "Tailles, durées et ce qui va où.",
@@ -5361,7 +5358,6 @@
 "Questions that let brides choose, work the guests never notice and ideas worth saving. Keep “book an appointment” for stories.": "Des questions où la mariée choisit, le travail que les invités ne voient jamais et des idées à enregistrer. « Prenez rendez-vous » va en story.",
 "A teacher’s opinion, one move per video and practical things for beginners. When you post a schedule, say who each class is for.": "L’avis d’une prof, un mouvement par vidéo et des choses pratiques pour débutants. Quand vous publiez le planning, dites à qui s’adresse chaque cours.",
 "@social-media-calendar-2027": {
-"title:Social Media Calendar 2027 for Small Business (US) | Reklo": "Calendrier marketing 2027 : fêtes, soldes et jours fériés | Reklo",
 "Every date in 2027 that is useful for a small business in the US, with the weekday and when to start thinking about it. Most businesses start late: Mother’s Day gift cards sell two weeks before, not on Saturday night.": "Toutes les dates de 2027 utiles à une petite entreprise en France, avec le jour de la semaine et le moment où commencer à y penser. La plupart commencent trop tard : les cartes cadeaux de la fête des Mères se vendent deux semaines avant, pas le samedi soir.",
 "When is Easter 2027?": "Quand tombe Pâques en 2027 ?",
 "Sunday, March 28. That is unusually early, so start in late February.": "Le dimanche 28 mars, et le lundi 29 mars est férié. C’est très tôt, commencez donc fin février.",
@@ -5379,7 +5375,6 @@
 "<b>The last three days:</b> just a reminder of the order deadline.": "<b>Les trois derniers jours :</b> juste un rappel de la date limite de commande.",
 "You do not need all of them": "Vous n’avez pas besoin de toutes",
 "Pick four to six dates that really belong to you. A florist has Valentine’s Day, Women’s Day and Mother’s Day. A garage has spring and fall tires. Nobody misses a Pizza Day post from an accountant.": "Choisissez quatre à six dates qui vous ressemblent vraiment. Un fleuriste a le 1er mai, la fête des Mères et la Toussaint. Un garage a les pneus d’hiver et le départ en vacances. Personne ne regrette un post de Mardi gras de son comptable.",
-"desc:A 2027 social media calendar for small businesses: US holidays with weekdays, when to start each campaign and what to post. Easter is early this year.": "Calendrier marketing 2027 pour petites entreprises en France : jours fériés, soldes, fête des Mères, Black Friday, quand commencer et quoi publier.",
 "Social media calendar 2027": "Calendrier marketing 2027",
 "January 2027": "Janvier 2027",
 "February 2027": "Février 2027",
@@ -5392,7 +5387,19 @@
 "September 2027": "Septembre 2027",
 "October 2027": "Octobre 2027",
 "November 2027": "Novembre 2027",
-"December 2027": "Décembre 2027"
+"December 2027": "Décembre 2027",
+"title:Social Media and Marketing Calendar 2027: Free Download | Reklo": "Calendrier marketing 2027 gratuit : fêtes, soldes et ponts | Reklo",
+"desc:Free 2027 social media and marketing calendar for small businesses: US holidays with weekdays, when to start each campaign, ready for Google and Apple.": "Calendrier marketing 2027 gratuit pour petites entreprises en France : jours fériés, soldes et quand commencer. En un clic dans votre téléphone."
 },
-"# posts": "# posts"
+"# posts": "# posts",
+"Calendar 2027: US": "Calendrier 2027",
+"<a1><b>Calendar 2027: US</b>": "<a1><b>Calendrier 2027</b>",
+"Free 2027 social media and marketing calendar for small businesses: US holidays with weekdays, when to start each campaign, ready for Google and Apple.": "Calendrier marketing 2027 gratuit pour petites entreprises en France : jours fériés, soldes et quand commencer. En un clic dans votre téléphone.",
+"The whole year in your own calendar": "Toute l’année dans votre propre agenda",
+"Free, with no sign-up and no email. Before the biggest days it also reminds you when to prepare and when to start your ads.": "Gratuit, sans inscription et sans e-mail. Avant les plus grandes dates, il vous rappelle aussi quand vous préparer et quand lancer vos publicités.",
+"Google Calendar": "Google Agenda",
+"iPhone and Mac": "iPhone et Mac",
+"Outlook and others (.ics)": "Outlook et autres (.ics)",
+"Not in the US?": "Vous vendez aussi à l’étranger ?",
+"In the UK, Mother’s Day is already on March 7, and in Australia, Father’s Day is not until September 5. Take the calendar for your country: <a1>the UK and Ireland</a1>, <a2>Canada</a2> or <a3>Australia</a3>.": "Au Royaume-Uni, la fête des Mères tombe dès le 7 mars, et en Australie la fête des Pères n’arrive que le 5 septembre. Il existe des calendriers en anglais pour <a1>le Royaume-Uni et l’Irlande</a1>, <a2>le Canada</a2> et <a3>l’Australie</a3>."
 }

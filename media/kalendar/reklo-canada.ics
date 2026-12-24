@@ -1,0 +1,542 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Reklo//Marketing calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Marketing calendar 2027 Canada (Reklo)
+NAME:Marketing calendar 2027 Canada (Reklo)
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+URL:https://reklo.cz/en/marketing-calendar-2027-canada/
+BEGIN:VEVENT
+UID:20270101-1-canada@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year's Day
+DESCRIPTION:A day off in every province. One thing you will do differently 
+ this year\n\nhttps://reklo.cz/en/marketing-calendar-2027-canada/
+URL:https://reklo.cz/en/marketing-calendar-2027-canada/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-1-canada@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:6 weeks to Valentine's Day\, plan the offer and film
+DESCRIPTION:Pick one thing to offer and film a few shots on your phone.\n\n
+ https://reklo.cz/en/marketing-calendar-2027-canada/
+URL:https://reklo.cz/en/marketing-calendar-2027-canada/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270124-1-canada@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:3 weeks to Valentine's Day\, start the first ad
+DESCRIPTION:Let it run for a few days. Add more videos and budget two weeks
+  before.\n\nhttps://reklo.cz/en/marketing-calendar-2027-canada/
+URL:https://reklo.cz/en/marketing-calendar-2027-canada/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270206-1-canada@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Lunar New Year
+DESCRIPTION:Restaurants\, bakeries\, gifts. Big in Vancouver and Toronto\n\
+ nhttps://reklo.cz/en/marketing-calendar-2027-canada/
+URL:https://reklo.cz/en/marketing-calendar-2027-canada/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270209-1-canada@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Pancake Tuesday
+DESCRIPTION:Cafes\, breakfast places\, families\n\nhttps://reklo.cz/en/mark
+ eting-calendar-2027-canada/
+URL:https://reklo.cz/en/marketing-calendar-2027-canada/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270214-1-canada@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:6 weeks to Easter\, plan the offer and film
+DESCRIPTION:Pick one thing to offer and film a few shots on your phone.\n\n
+ https://reklo.cz/en/marketing-calendar-2027-canada/
+URL:https://reklo.cz/en/marketing-calendar-2027-canada/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270214-2-canada@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Valentine's Day
+DESCRIPTION:Gift cards from February 1\, tables from late January\n\nhttps:
+ //reklo.cz/en/marketing-calendar-2027-canada/
+URL:https://reklo.cz/en/marketing-calendar-2027-canada/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270215-1-canada@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Family Day
+DESCRIPTION:A long weekend in most provinces\, under different names. Skati
+ ng\, brunch\, short trips\n\nhttps://reklo.cz/en/marketing-calendar-2027-c
+ anada/
+URL:https://reklo.cz/en/marketing-calendar-2027-canada/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270301-1-canada@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:RRSP deadline
+DESCRIPTION:Accountants and advisers. Start reminding people in January\n\n
+ https://reklo.cz/en/marketing-calendar-2027-canada/
+URL:https://reklo.cz/en/marketing-calendar-2027-canada/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270307-1-canada@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:3 weeks to Easter\, start the first ad
+DESCRIPTION:Let it run for a few days. Add more videos and budget two weeks
+  before.\n\nhttps://reklo.cz/en/marketing-calendar-2027-canada/
+URL:https://reklo.cz/en/marketing-calendar-2027-canada/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270308-1-canada@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:International Women's Day
+DESCRIPTION:Better to show who works with you than to run a discount\n\nhtt
+ ps://reklo.cz/en/marketing-calendar-2027-canada/
+URL:https://reklo.cz/en/marketing-calendar-2027-canada/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270317-1-canada@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:St. Patrick's Day
+DESCRIPTION:Bars and restaurants\n\nhttps://reklo.cz/en/marketing-calendar-
+ 2027-canada/
+URL:https://reklo.cz/en/marketing-calendar-2027-canada/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270326-1-canada@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270330
+SUMMARY:Easter weekend
+DESCRIPTION:Good Friday is a day off almost everywhere. In Quebec the emplo
+ yer chooses Friday or Monday\n\nhttps://reklo.cz/en/marketing-calendar-202
+ 7-canada/
+URL:https://reklo.cz/en/marketing-calendar-2027-canada/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270328-1-canada@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:6 weeks to Mother's Day\, plan the offer and film
+DESCRIPTION:Pick one thing to offer and film a few shots on your phone.\n\n
+ https://reklo.cz/en/marketing-calendar-2027-canada/
+URL:https://reklo.cz/en/marketing-calendar-2027-canada/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270401-1-canada@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:April Fools' Day
+DESCRIPTION:Only if you have a really good idea\n\nhttps://reklo.cz/en/mark
+ eting-calendar-2027-canada/
+URL:https://reklo.cz/en/marketing-calendar-2027-canada/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270418-1-canada@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:3 weeks to Mother's Day\, start the first ad
+DESCRIPTION:Let it run for a few days. Add more videos and budget two weeks
+  before.\n\nhttps://reklo.cz/en/marketing-calendar-2027-canada/
+URL:https://reklo.cz/en/marketing-calendar-2027-canada/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270422-1-canada@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:Earth Day
+DESCRIPTION:Repair instead of replace\n\nhttps://reklo.cz/en/marketing-cale
+ ndar-2027-canada/
+URL:https://reklo.cz/en/marketing-calendar-2027-canada/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270430-1-canada@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Tax deadline
+DESCRIPTION:Accountants\, and anyone who sells what people buy with a refun
+ d\n\nhttps://reklo.cz/en/marketing-calendar-2027-canada/
+URL:https://reklo.cz/en/marketing-calendar-2027-canada/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270509-1-canada@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:6 weeks to Father's Day\, plan the offer and film
+DESCRIPTION:Pick one thing to offer and film a few shots on your phone.\n\n
+ https://reklo.cz/en/marketing-calendar-2027-canada/
+URL:https://reklo.cz/en/marketing-calendar-2027-canada/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270509-2-canada@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Mother's Day
+DESCRIPTION:One of the strongest gift card dates. Start on April 20\n\nhttp
+ s://reklo.cz/en/marketing-calendar-2027-canada/
+URL:https://reklo.cz/en/marketing-calendar-2027-canada/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270524-1-canada@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+SUMMARY:Victoria Day
+DESCRIPTION:The first long weekend of the season: cottages\, patios\, garde
+ n centres. In Quebec it is National Patriots' Day\n\nhttps://reklo.cz/en/m
+ arketing-calendar-2027-canada/
+URL:https://reklo.cz/en/marketing-calendar-2027-canada/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270530-1-canada@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:3 weeks to Father's Day\, start the first ad
+DESCRIPTION:Let it run for a few days. Add more videos and budget two weeks
+  before.\n\nhttps://reklo.cz/en/marketing-calendar-2027-canada/
+URL:https://reklo.cz/en/marketing-calendar-2027-canada/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270620-1-canada@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Father's Day
+DESCRIPTION:Tools\, experiences\, cars\, barbecues\n\nhttps://reklo.cz/en/m
+ arketing-calendar-2027-canada/
+URL:https://reklo.cz/en/marketing-calendar-2027-canada/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270621-1-canada@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:National Indigenous Peoples Day
+DESCRIPTION:A day to listen and to share local makers\, not to run a sale\n
+ \nhttps://reklo.cz/en/marketing-calendar-2027-canada/
+URL:https://reklo.cz/en/marketing-calendar-2027-canada/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270624-1-canada@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:Saint-Jean-Baptiste Day
+DESCRIPTION:The national holiday of Quebec. Most stores there close\n\nhttp
+ s://reklo.cz/en/marketing-calendar-2027-canada/
+URL:https://reklo.cz/en/marketing-calendar-2027-canada/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270701-1-canada@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Canada Day
+DESCRIPTION:Red and white\, barbecues\, opening hours. In Quebec it is also
+  moving day\n\nhttps://reklo.cz/en/marketing-calendar-2027-canada/
+URL:https://reklo.cz/en/marketing-calendar-2027-canada/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270802-1-canada@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:Civic holiday
+DESCRIPTION:A long weekend in most provinces\, under many names\n\nhttps://
+ reklo.cz/en/marketing-calendar-2027-canada/
+URL:https://reklo.cz/en/marketing-calendar-2027-canada/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270826-1-canada@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+SUMMARY:International Dog Day
+DESCRIPTION:A photo of the shop dog\n\nhttps://reklo.cz/en/marketing-calend
+ ar-2027-canada/
+URL:https://reklo.cz/en/marketing-calendar-2027-canada/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270830-1-canada@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270830
+DTEND;VALUE=DATE:20270831
+SUMMARY:6 weeks to Thanksgiving\, plan the offer and film
+DESCRIPTION:Pick one thing to offer and film a few shots on your phone.\n\n
+ https://reklo.cz/en/marketing-calendar-2027-canada/
+URL:https://reklo.cz/en/marketing-calendar-2027-canada/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270906-1-canada@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+SUMMARY:Labour Day
+DESCRIPTION:The last long weekend of summer\n\nhttps://reklo.cz/en/marketin
+ g-calendar-2027-canada/
+URL:https://reklo.cz/en/marketing-calendar-2027-canada/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270919-1-canada@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+SUMMARY:6 weeks to Halloween\, plan the offer and film
+DESCRIPTION:Pick one thing to offer and film a few shots on your phone.\n\n
+ https://reklo.cz/en/marketing-calendar-2027-canada/
+URL:https://reklo.cz/en/marketing-calendar-2027-canada/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270920-1-canada@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270921
+SUMMARY:3 weeks to Thanksgiving\, start the first ad
+DESCRIPTION:Let it run for a few days. Add more videos and budget two weeks
+  before.\n\nhttps://reklo.cz/en/marketing-calendar-2027-canada/
+URL:https://reklo.cz/en/marketing-calendar-2027-canada/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270930-1-canada@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:National Day for Truth and Reconciliation
+DESCRIPTION:Not a day for selling. Many offices are closed\n\nhttps://reklo
+ .cz/en/marketing-calendar-2027-canada/
+URL:https://reklo.cz/en/marketing-calendar-2027-canada/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271001-1-canada@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:International Coffee Day
+DESCRIPTION:Cafes and bakeries\n\nhttps://reklo.cz/en/marketing-calendar-20
+ 27-canada/
+URL:https://reklo.cz/en/marketing-calendar-2027-canada/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271010-1-canada@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:3 weeks to Halloween\, start the first ad
+DESCRIPTION:Let it run for a few days. Add more videos and budget two weeks
+  before.\n\nhttps://reklo.cz/en/marketing-calendar-2027-canada/
+URL:https://reklo.cz/en/marketing-calendar-2027-canada/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271011-1-canada@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:Thanksgiving
+DESCRIPTION:Pre-orders from mid-September. It is six weeks earlier than in 
+ the US\n\nhttps://reklo.cz/en/marketing-calendar-2027-canada/
+URL:https://reklo.cz/en/marketing-calendar-2027-canada/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271015-1-canada@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:6 weeks to Black Friday\, plan the offer and film
+DESCRIPTION:Pick one thing to offer and film a few shots on your phone.\n\n
+ https://reklo.cz/en/marketing-calendar-2027-canada/
+URL:https://reklo.cz/en/marketing-calendar-2027-canada/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271029-1-canada@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:Diwali
+DESCRIPTION:Sweets\, restaurants\, gifts\n\nhttps://reklo.cz/en/marketing-c
+ alendar-2027-canada/
+URL:https://reklo.cz/en/marketing-calendar-2027-canada/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271031-1-canada@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:Halloween
+DESCRIPTION:Costumes\, kids\, a themed menu\n\nhttps://reklo.cz/en/marketin
+ g-calendar-2027-canada/
+URL:https://reklo.cz/en/marketing-calendar-2027-canada/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271105-1-canada@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271106
+SUMMARY:3 weeks to Black Friday\, start the first ad
+DESCRIPTION:Let it run for a few days. Add more videos and budget two weeks
+  before.\n\nhttps://reklo.cz/en/marketing-calendar-2027-canada/
+URL:https://reklo.cz/en/marketing-calendar-2027-canada/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271111-1-canada@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Remembrance Day
+DESCRIPTION:A day off in many provinces\, not in Ontario or Quebec. No offe
+ rs that morning\n\nhttps://reklo.cz/en/marketing-calendar-2027-canada/
+URL:https://reklo.cz/en/marketing-calendar-2027-canada/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271113-1-canada@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271113
+DTEND;VALUE=DATE:20271114
+SUMMARY:6 weeks to Christmas\, plan the offer and film
+DESCRIPTION:Pick one thing to offer and film a few shots on your phone.\n\n
+ https://reklo.cz/en/marketing-calendar-2027-canada/
+URL:https://reklo.cz/en/marketing-calendar-2027-canada/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271126-1-canada@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
+SUMMARY:Black Friday
+DESCRIPTION:The most expensive ads of the year. Skip it unless your offer i
+ s strong\n\nhttps://reklo.cz/en/marketing-calendar-2027-canada/
+URL:https://reklo.cz/en/marketing-calendar-2027-canada/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271129-1-canada@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271130
+SUMMARY:Cyber Monday
+DESCRIPTION:Online stores\n\nhttps://reklo.cz/en/marketing-calendar-2027-ca
+ nada/
+URL:https://reklo.cz/en/marketing-calendar-2027-canada/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271204-1-canada@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271204
+DTEND;VALUE=DATE:20271205
+SUMMARY:3 weeks to Christmas\, start the first ad
+DESCRIPTION:Let it run for a few days. Add more videos and budget two weeks
+  before.\n\nhttps://reklo.cz/en/marketing-calendar-2027-canada/
+URL:https://reklo.cz/en/marketing-calendar-2027-canada/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271218-1-canada@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271225
+SUMMARY:Last-minute gifts
+DESCRIPTION:A digital gift card sells right up to Christmas Eve\n\nhttps://
+ reklo.cz/en/marketing-calendar-2027-canada/
+URL:https://reklo.cz/en/marketing-calendar-2027-canada/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271226-1-canada@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:Boxing Day
+DESCRIPTION:People still expect deals. Many stores stretch it to a week\n\n
+ https://reklo.cz/en/marketing-calendar-2027-canada/
+URL:https://reklo.cz/en/marketing-calendar-2027-canada/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271231-1-canada@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:New Year's Eve
+DESCRIPTION:Opening hours and a thank you\, nothing more\n\nhttps://reklo.c
+ z/en/marketing-calendar-2027-canada/
+URL:https://reklo.cz/en/marketing-calendar-2027-canada/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

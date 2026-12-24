@@ -238,10 +238,11 @@ def tables(x):
     return re.sub(r'<table>.*?</table>', one, x, flags=re.S)
 
 
-def page(slug, title, desc, h1, lead, body, faq, videos=(), cta='trial', kind='navod', label=None, updated=None, lang='cs', alt=None, publish=None, short=None, rel=(), published=None, js=None, dataset=None):
+def page(slug, title, desc, h1, lead, body, faq, videos=(), cta='trial', kind='navod', label=None, updated=None, lang='cs', alt=None, publish=None, short=None, rel=(), published=None, js=None, dataset=None, oblast=None):
     """publish='YYYY-MM-DD': the page stays out of the site until that day (the daily GitHub job builds it then).
     short: tři až pět vět „Stručně" nad textem. rel: adresy stránek, které s touhle souvisí nejvíc.
-    dataset: soubor CSV s výsledky studie, přidá odkaz ke stažení a popis dat pro vyhledávače."""
+    dataset: soubor CSV s výsledky studie, přidá odkaz ke stažení a popis dat pro vyhledávače.
+    oblast: 'en-GB' u anglické stránky jen pro jednu zemi. Verze pro jednotlivé země mezi sebou propojí jazyky.py (OBLASTI)."""
     if publish and publish > NOW:
         return None
     published = published or publish or '2026-12-08'
@@ -313,6 +314,7 @@ def page(slug, title, desc, h1, lead, body, faq, videos=(), cta='trial', kind='n
 var l=q('.toc a');if(l.length&&'IntersectionObserver' in window){var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)l.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)})})},{rootMargin:'-15% 0px -70% 0px'});q('.txt h2[id]').forEach(function(h){o.observe(h)})}})()</script>"""
     if js or 'data-calc' in body or 'data-copy' in body or 'class="pick"' in body: script += '\n<script src="/n.js?v=3" defer></script>'
     doc = head(lang, title, desc, url, updated, [article, faq_ld, crumbs] + vids_ld, og) + top(lang) + (nbsp(main) if lang == 'cs' else curly(main)) + '<!--foot-->\n' + script + '\n</body>\n</html>\n'
+    if oblast: doc = doc.replace('<html lang="en">', f'<html lang="{oblast}">', 1).replace('content="en_US"', f'content="{oblast.replace("-", "_")}"', 1).replace('"inLanguage": "en"', f'"inLanguage": "{oblast}"')
     os.makedirs(os.path.join(ROOT, slug), exist_ok=True)
     open(os.path.join(ROOT, slug, 'index.html'), 'w', encoding='utf-8').write(doc)
     return url

@@ -3,214 +3,402 @@
 [
 "1. 1. piatok",
 "Nový rok",
-"Jedna vec, ktorú tento rok urobíte inak"
+"Jedna vec, ktorú tento rok urobíte inak",
+[
+[
+"01-01",
+"01-01"
+]
+]
 ],
 [
 "6. 1. streda",
 "Traja králi",
-"Deň pokoja. Napíšte, či máte otvorené"
+"Deň pokoja. Napíšte, či máte otvorené",
+[
+[
+"01-06",
+"01-06"
+]
+]
 ],
 [
 "celý mesiac",
 "Lacnejšia reklama",
-"Po sviatkoch inzeruje menej firiem. Dobrý čas skúšať nové videá"
+"Po sviatkoch inzeruje menej firiem. Dobrý čas skúšať nové videá",
+[]
 ]
 ],
 [
 [
 "do 9. 2.",
 "Fašiangy",
-"Šišky, zabíjačky, plesy. Pekárne berú objednávky od januára"
+"Šišky, zabíjačky, plesy. Pekárne berú objednávky od januára",
+[
+[
+"02-09",
+"02-09"
+]
+]
 ],
 [
 "14. 2. nedeľa",
 "Valentín",
-"Poukazy ponúkajte od 1. februára, stoly od konca januára"
+"Poukazy ponúkajte od 1. februára, stoly od konca januára",
+[
+[
+"02-14",
+"02-14"
+]
+]
 ],
 [
 "február a marec",
 "Jarné prázdniny",
-"Termíny sa líšia podľa kraja"
+"Termíny sa líšia podľa kraja",
+[]
 ]
 ],
 [
 [
 "8. 3. pondelok",
 "MDŽ",
-"Kvetinárstva, salóny, kaviarne"
+"Kvetinárstva, salóny, kaviarne",
+[
+[
+"03-08",
+"03-08"
+]
+]
 ],
 [
 "20. 3. sobota",
 "Prvý jarný deň",
-"Terasy, bicykle, upratovanie, prezúvanie"
+"Terasy, bicykle, upratovanie, prezúvanie",
+[
+[
+"03-20",
+"03-20"
+]
+]
 ],
 [
 "26. až 29. 3.",
 "Veľká noc",
-"Tento rok už v marci. Začnite koncom februára"
+"Tento rok už v marci. Začnite koncom februára",
+[
+[
+"03-26",
+"03-29"
+]
+]
 ]
 ],
 [
 [
 "1. 4. štvrtok",
 "Prvý apríl",
-"Len ak vám naozaj niečo napadne"
+"Len ak vám naozaj niečo napadne",
+[
+[
+"04-01",
+"04-01"
+]
+]
 ],
 [
 "22. 4. štvrtok",
 "Deň Zeme",
-"Oprava namiesto vyhodenia"
+"Oprava namiesto vyhodenia",
+[
+[
+"04-22",
+"04-22"
+]
+]
 ],
 [
 "30. 4. piatok",
 "Stavanie májov",
-"Akcie v okolí, dlhý večer"
+"Akcie v okolí, dlhý večer",
+[
+[
+"04-30",
+"04-30"
+]
+]
 ]
 ],
 [
 [
 "1. 5. sobota",
 "Sviatok práce",
-"Páry, kvety, výlety"
+"Páry, kvety, výlety",
+[
+[
+"05-01",
+"05-01"
+]
+]
 ],
 [
 "9. 5. nedeľa",
 "Deň matiek",
-"Jedna z najsilnejších príležitostí na poukazy a kvety. Začnite 20. apríla"
+"Jedna z najsilnejších príležitostí na poukazy a kvety. Začnite 20. apríla",
+[
+[
+"05-09",
+"05-09"
+]
+]
 ],
 [
 "celý mesiac",
 "Prijímania, svadby a maturity",
-"Účesy, líčenie, kvety, fotenie, obedy"
+"Účesy, líčenie, kvety, fotenie, obedy",
+[]
 ]
 ],
 [
 [
 "1. 6. utorok",
 "Deň detí",
-"Rodinné akcie, krúžky, zmrzlina"
+"Rodinné akcie, krúžky, zmrzlina",
+[
+[
+"06-01",
+"06-01"
+]
+]
 ],
 [
 "20. 6. nedeľa",
 "Deň otcov",
-"Náradie, zážitky, auto"
+"Náradie, zážitky, auto",
+[
+[
+"06-20",
+"06-20"
+]
+]
 ],
 [
 "30. 6. streda",
 "Vysvedčenia",
-"Zmrzlina za jednotky, začiatok prázdnin"
+"Zmrzlina za jednotky, začiatok prázdnin",
+[
+[
+"06-30",
+"06-30"
+]
+]
 ]
 ],
 [
 [
 "5. 7. pondelok",
 "Sviatok svätých Cyrila a Metoda",
-"Pondelok, predĺžený víkend. Napíšte, či máte otvorené"
+"Pondelok, predĺžený víkend. Napíšte, či máte otvorené",
+[
+[
+"07-05",
+"07-05"
+]
+]
 ],
 [
 "celý mesiac",
 "Dovolenky",
-"Točte do zásoby, v auguste to oceníte"
+"Točte do zásoby, v auguste to oceníte",
+[]
 ]
 ],
 [
 [
 "26. 8. štvrtok",
 "Medzinárodný deň psov",
-"Fotka firemného psa"
+"Fotka firemného psa",
+[
+[
+"08-26",
+"08-26"
+]
+]
 ],
 [
 "29. 8. nedeľa",
 "Výročie SNP",
-"Pripadá na nedeľu"
+"Pripadá na nedeľu",
+[
+[
+"08-29",
+"08-29"
+]
+]
 ],
 [
 "od polovice",
 "Späť do školy",
-"Krúžky, kurzy, strihy, vyšetrenie zraku"
+"Krúžky, kurzy, strihy, vyšetrenie zraku",
+[]
 ]
 ],
 [
 [
 "začiatok mesiaca",
 "Začiatok školy",
-"Ľudia hľadajú nové návyky: fitká, kurzy, kluby"
+"Ľudia hľadajú nové návyky: fitká, kurzy, kluby",
+[]
 ],
 [
 "15. 9. streda",
 "Sedembolestná Panna Mária",
-"V roku 2026 sa v tento deň pracovalo. Ako je to v roku 2027, si overte"
+"V roku 2026 sa v tento deň pracovalo. Ako je to v roku 2027, si overte",
+[
+[
+"09-15",
+"09-15"
+]
+]
 ],
 [
 "celý mesiac",
 "Vinobranie a burčiak",
-"Vinárstva, reštaurácie, výlety"
+"Vinárstva, reštaurácie, výlety",
+[]
 ]
 ],
 [
 [
 "1. 10. piatok",
 "Medzinárodný deň kávy",
-"Kaviarne a pekárne"
+"Kaviarne a pekárne",
+[
+[
+"10-01",
+"10-01"
+]
+]
 ],
 [
 "31. 10. nedeľa",
 "Halloween",
-"Tekvice, deti, tematické menu"
+"Tekvice, deti, tematické menu",
+[
+[
+"10-31",
+"10-31"
+]
+]
 ],
 [
 "od októbra",
 "Prezúvanie na zimu a stužkové",
-"Servisy, salóny, šaty, fotografi"
+"Servisy, salóny, šaty, fotografi",
+[]
 ]
 ],
 [
 [
 "1. 11. pondelok",
 "Sviatok všetkých svätých",
-"Pondelok. Kvetinárstva berú objednávky od polovice októbra"
+"Pondelok. Kvetinárstva berú objednávky od polovice októbra",
+[
+[
+"11-01",
+"11-01"
+]
+]
 ],
 [
 "11. 11. štvrtok",
 "Svätý Martin",
-"Husacie hody a mladé víno, rezervácie od konca septembra"
+"Husacie hody a mladé víno, rezervácie od konca septembra",
+[
+[
+"11-11",
+"11-11"
+]
+]
 ],
 [
 "17. 11. streda",
 "Deň boja za slobodu a demokraciu",
-"Sviatok, ale od roku 2025 sa v tento deň pracuje"
+"Sviatok, ale od roku 2025 sa v tento deň pracuje",
+[
+[
+"11-17",
+"11-17"
+]
+]
 ],
 [
 "26. 11. piatok",
 "Black Friday",
-"Najdrahšia reklama roka. Bez silnej ponuky ho radšej vynechajte"
+"Najdrahšia reklama roka. Bez silnej ponuky ho radšej vynechajte",
+[
+[
+"11-26",
+"11-26"
+]
+]
 ],
 [
 "28. 11. nedeľa",
 "Prvá adventná nedeľa",
-"Trhy, vence, začiatok vianočných poukazov"
+"Trhy, vence, začiatok vianočných poukazov",
+[
+[
+"11-28",
+"11-28"
+]
+]
 ]
 ],
 [
 [
 "6. 12. pondelok",
 "Mikuláš",
-"Rodiny s deťmi, drobné darčeky"
+"Rodiny s deťmi, drobné darčeky",
+[
+[
+"12-06",
+"12-06"
+]
+]
 ],
 [
 "do 17. 12.",
 "Posledné objednávky",
-"Napíšte presný dátum, dokedy stihnete doručiť"
+"Napíšte presný dátum, dokedy stihnete doručiť",
+[
+[
+"12-17",
+"12-17"
+]
+]
 ],
 [
 "18. až 24. 12.",
 "Darček na poslednú chvíľu",
-"Poukaz e-mailom sa predáva až do Štedrého dňa"
+"Poukaz e-mailom sa predáva až do Štedrého dňa",
+[
+[
+"12-18",
+"12-24"
+]
+]
 ],
 [
 "31. 12. piatok",
 "Silvester",
-"Otváracie hodiny a poďakovanie, nič viac"
+"Otváracie hodiny a poďakovanie, nič viac",
+[
+[
+"12-31",
+"12-31"
+]
+]
 ]
 ]
 ]

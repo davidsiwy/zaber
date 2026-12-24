@@ -1,0 +1,600 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Reklo//Marketing calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Marketing calendar 2027 Australia (Reklo)
+NAME:Marketing calendar 2027 Australia (Reklo)
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+URL:https://reklo.cz/en/marketing-calendar-2027-australia/
+BEGIN:VEVENT
+UID:20270101-1-australia@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year's Day
+DESCRIPTION:Public holiday. On the coast it is the busiest time of the year
+ \n\nhttps://reklo.cz/en/marketing-calendar-2027-australia/
+URL:https://reklo.cz/en/marketing-calendar-2027-australia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-1-australia@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:6 weeks to Valentine's Day\, plan the offer and film
+DESCRIPTION:Pick one thing to offer and film a few shots on your phone.\n\n
+ https://reklo.cz/en/marketing-calendar-2027-australia/
+URL:https://reklo.cz/en/marketing-calendar-2027-australia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270124-1-australia@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:3 weeks to Valentine's Day\, start the first ad
+DESCRIPTION:Let it run for a few days. Add more videos and budget two weeks
+  before.\n\nhttps://reklo.cz/en/marketing-calendar-2027-australia/
+URL:https://reklo.cz/en/marketing-calendar-2027-australia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270126-1-australia@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Australia Day
+DESCRIPTION:Public holiday. People feel differently about the date\, so man
+ y businesses only post their opening hours\n\nhttps://reklo.cz/en/marketin
+ g-calendar-2027-australia/
+URL:https://reklo.cz/en/marketing-calendar-2027-australia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270206-1-australia@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Lunar New Year
+DESCRIPTION:Restaurants\, bakeries\, gifts. Big in Sydney and Melbourne\n\n
+ https://reklo.cz/en/marketing-calendar-2027-australia/
+URL:https://reklo.cz/en/marketing-calendar-2027-australia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270209-1-australia@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Pancake Day
+DESCRIPTION:Cafés and families\n\nhttps://reklo.cz/en/marketing-calendar-2
+ 027-australia/
+URL:https://reklo.cz/en/marketing-calendar-2027-australia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270214-1-australia@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:6 weeks to Easter\, plan the offer and film
+DESCRIPTION:Pick one thing to offer and film a few shots on your phone.\n\n
+ https://reklo.cz/en/marketing-calendar-2027-australia/
+URL:https://reklo.cz/en/marketing-calendar-2027-australia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270214-2-australia@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Valentine's Day
+DESCRIPTION:Gift cards from 1 February\, tables from late January\n\nhttps:
+ //reklo.cz/en/marketing-calendar-2027-australia/
+URL:https://reklo.cz/en/marketing-calendar-2027-australia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270301-1-australia@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Labour Day in WA
+DESCRIPTION:A long weekend. Say whether you are open\n\nhttps://reklo.cz/en
+ /marketing-calendar-2027-australia/
+URL:https://reklo.cz/en/marketing-calendar-2027-australia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270307-1-australia@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:3 weeks to Easter\, start the first ad
+DESCRIPTION:Let it run for a few days. Add more videos and budget two weeks
+  before.\n\nhttps://reklo.cz/en/marketing-calendar-2027-australia/
+URL:https://reklo.cz/en/marketing-calendar-2027-australia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270308-1-australia@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Long weekend in Victoria\, Tasmania\, SA and the ACT
+DESCRIPTION:Labour Day\, Eight Hours Day\, Adelaide Cup and Canberra Day. I
+ nternational Women's Day falls on it too\n\nhttps://reklo.cz/en/marketing-
+ calendar-2027-australia/
+URL:https://reklo.cz/en/marketing-calendar-2027-australia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270317-1-australia@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:St Patrick's Day
+DESCRIPTION:Pubs and restaurants\n\nhttps://reklo.cz/en/marketing-calendar-
+ 2027-australia/
+URL:https://reklo.cz/en/marketing-calendar-2027-australia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270326-1-australia@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270330
+SUMMARY:Easter long weekend
+DESCRIPTION:Good Friday to Easter Monday\, early this year. Seafood\, hot c
+ ross buns\, camping\n\nhttps://reklo.cz/en/marketing-calendar-2027-austral
+ ia/
+URL:https://reklo.cz/en/marketing-calendar-2027-australia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270328-1-australia@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:6 weeks to Mother's Day\, plan the offer and film
+DESCRIPTION:Pick one thing to offer and film a few shots on your phone.\n\n
+ https://reklo.cz/en/marketing-calendar-2027-australia/
+URL:https://reklo.cz/en/marketing-calendar-2027-australia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270401-1-australia@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:April Fools' Day
+DESCRIPTION:Only with a really good idea\n\nhttps://reklo.cz/en/marketing-c
+ alendar-2027-australia/
+URL:https://reklo.cz/en/marketing-calendar-2027-australia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270418-1-australia@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:3 weeks to Mother's Day\, start the first ad
+DESCRIPTION:Let it run for a few days. Add more videos and budget two weeks
+  before.\n\nhttps://reklo.cz/en/marketing-calendar-2027-australia/
+URL:https://reklo.cz/en/marketing-calendar-2027-australia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270422-1-australia@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:Earth Day
+DESCRIPTION:Repair instead of replace\n\nhttps://reklo.cz/en/marketing-cale
+ ndar-2027-australia/
+URL:https://reklo.cz/en/marketing-calendar-2027-australia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270425-1-australia@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Anzac Day
+DESCRIPTION:No promotions\, and you need permission to use the word Anzac i
+ n advertising. It is a Sunday\, so check whether your state adds Monday\n\
+ nhttps://reklo.cz/en/marketing-calendar-2027-australia/
+URL:https://reklo.cz/en/marketing-calendar-2027-australia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270503-1-australia@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:Labour Day in Queensland\, May Day in the NT
+DESCRIPTION:A long weekend. Say whether you are open\n\nhttps://reklo.cz/en
+ /marketing-calendar-2027-australia/
+URL:https://reklo.cz/en/marketing-calendar-2027-australia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270509-1-australia@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Mother's Day
+DESCRIPTION:Chrysanthemums\, breakfasts\, gift cards. Start on 20 April\n\n
+ https://reklo.cz/en/marketing-calendar-2027-australia/
+URL:https://reklo.cz/en/marketing-calendar-2027-australia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270519-1-australia@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:6 weeks to EOFY\, plan the offer and film
+DESCRIPTION:Pick one thing to offer and film a few shots on your phone.\n\n
+ https://reklo.cz/en/marketing-calendar-2027-australia/
+URL:https://reklo.cz/en/marketing-calendar-2027-australia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270601-1-australia@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:First day of winter
+DESCRIPTION:Heating\, soups\, ski trips\n\nhttps://reklo.cz/en/marketing-ca
+ lendar-2027-australia/
+URL:https://reklo.cz/en/marketing-calendar-2027-australia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270607-1-australia@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+SUMMARY:WA Day
+DESCRIPTION:A long weekend in Western Australia\n\nhttps://reklo.cz/en/mark
+ eting-calendar-2027-australia/
+URL:https://reklo.cz/en/marketing-calendar-2027-australia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270609-1-australia@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:3 weeks to EOFY\, start the first ad
+DESCRIPTION:Let it run for a few days. Add more videos and budget two weeks
+  before.\n\nhttps://reklo.cz/en/marketing-calendar-2027-australia/
+URL:https://reklo.cz/en/marketing-calendar-2027-australia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270614-1-australia@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:King's Birthday
+DESCRIPTION:A long weekend everywhere except Queensland and WA. The snow se
+ ason opens\n\nhttps://reklo.cz/en/marketing-calendar-2027-australia/
+URL:https://reklo.cz/en/marketing-calendar-2027-australia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270630-1-australia@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:End of financial year
+DESCRIPTION:EOFY sales. Say exactly when an order has to be in\n\nhttps://r
+ eklo.cz/en/marketing-calendar-2027-australia/
+URL:https://reklo.cz/en/marketing-calendar-2027-australia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270701-1-australia@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:New financial year
+DESCRIPTION:Accountants: what to have ready for the tax return\n\nhttps://r
+ eklo.cz/en/marketing-calendar-2027-australia/
+URL:https://reklo.cz/en/marketing-calendar-2027-australia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270704-1-australia@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270712
+SUMMARY:NAIDOC Week
+DESCRIPTION:Share the work of Aboriginal and Torres Strait Islander busines
+ ses near you\n\nhttps://reklo.cz/en/marketing-calendar-2027-australia/
+URL:https://reklo.cz/en/marketing-calendar-2027-australia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270725-1-australia@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:6 weeks to Father's Day\, plan the offer and film
+DESCRIPTION:Pick one thing to offer and film a few shots on your phone.\n\n
+ https://reklo.cz/en/marketing-calendar-2027-australia/
+URL:https://reklo.cz/en/marketing-calendar-2027-australia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270815-1-australia@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:3 weeks to Father's Day\, start the first ad
+DESCRIPTION:Let it run for a few days. Add more videos and budget two weeks
+  before.\n\nhttps://reklo.cz/en/marketing-calendar-2027-australia/
+URL:https://reklo.cz/en/marketing-calendar-2027-australia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270826-1-australia@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+SUMMARY:International Dog Day
+DESCRIPTION:A photo of the shop dog\n\nhttps://reklo.cz/en/marketing-calend
+ ar-2027-australia/
+URL:https://reklo.cz/en/marketing-calendar-2027-australia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270901-1-australia@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:First day of spring
+DESCRIPTION:Gardens\, pools\, cleaning\, air conditioning checks\n\nhttps:/
+ /reklo.cz/en/marketing-calendar-2027-australia/
+URL:https://reklo.cz/en/marketing-calendar-2027-australia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270905-1-australia@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:Father's Day
+DESCRIPTION:Tools\, experiences\, breakfasts\, barbecues\n\nhttps://reklo.c
+ z/en/marketing-calendar-2027-australia/
+URL:https://reklo.cz/en/marketing-calendar-2027-australia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270921-1-australia@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270922
+SUMMARY:6 weeks to the Melbourne Cup\, plan the offer and film
+DESCRIPTION:Pick one thing to offer and film a few shots on your phone.\n\n
+ https://reklo.cz/en/marketing-calendar-2027-australia/
+URL:https://reklo.cz/en/marketing-calendar-2027-australia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271001-1-australia@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:International Coffee Day
+DESCRIPTION:Cafés and roasters\n\nhttps://reklo.cz/en/marketing-calendar-2
+ 027-australia/
+URL:https://reklo.cz/en/marketing-calendar-2027-australia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271001-2-australia@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271114
+SUMMARY:Men's Rugby World Cup
+DESCRIPTION:Played in Australia. Hotels\, pubs and restaurants in the host 
+ cities. The official name and logo are protected\, so ask before you use t
+ hem in ads\n\nhttps://reklo.cz/en/marketing-calendar-2027-australia/
+URL:https://reklo.cz/en/marketing-calendar-2027-australia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271004-1-australia@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271005
+SUMMARY:Long weekend in NSW\, the ACT\, SA and Queensland
+DESCRIPTION:Labour Day\, in Queensland the King's Birthday\n\nhttps://reklo
+ .cz/en/marketing-calendar-2027-australia/
+URL:https://reklo.cz/en/marketing-calendar-2027-australia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271012-1-australia@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271013
+SUMMARY:3 weeks to the Melbourne Cup\, start the first ad
+DESCRIPTION:Let it run for a few days. Add more videos and budget two weeks
+  before.\n\nhttps://reklo.cz/en/marketing-calendar-2027-australia/
+URL:https://reklo.cz/en/marketing-calendar-2027-australia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271015-1-australia@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:6 weeks to Black Friday\, plan the offer and film
+DESCRIPTION:Pick one thing to offer and film a few shots on your phone.\n\n
+ https://reklo.cz/en/marketing-calendar-2027-australia/
+URL:https://reklo.cz/en/marketing-calendar-2027-australia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271029-1-australia@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:Diwali
+DESCRIPTION:Sweets\, restaurants\, gifts\, jewellery\n\nhttps://reklo.cz/en
+ /marketing-calendar-2027-australia/
+URL:https://reklo.cz/en/marketing-calendar-2027-australia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271031-1-australia@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:Halloween
+DESCRIPTION:Costumes\, kids\, a themed menu\n\nhttps://reklo.cz/en/marketin
+ g-calendar-2027-australia/
+URL:https://reklo.cz/en/marketing-calendar-2027-australia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271102-1-australia@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY:Melbourne Cup
+DESCRIPTION:Lunches\, hats\, hair and make-up. Take bookings from early Oct
+ ober\n\nhttps://reklo.cz/en/marketing-calendar-2027-australia/
+URL:https://reklo.cz/en/marketing-calendar-2027-australia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271105-1-australia@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271106
+SUMMARY:3 weeks to Black Friday\, start the first ad
+DESCRIPTION:Let it run for a few days. Add more videos and budget two weeks
+  before.\n\nhttps://reklo.cz/en/marketing-calendar-2027-australia/
+URL:https://reklo.cz/en/marketing-calendar-2027-australia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271111-1-australia@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Remembrance Day
+DESCRIPTION:Pause scheduled offers for the morning\n\nhttps://reklo.cz/en/m
+ arketing-calendar-2027-australia/
+URL:https://reklo.cz/en/marketing-calendar-2027-australia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271113-1-australia@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271113
+DTEND;VALUE=DATE:20271114
+SUMMARY:6 weeks to Christmas\, plan the offer and film
+DESCRIPTION:Pick one thing to offer and film a few shots on your phone.\n\n
+ https://reklo.cz/en/marketing-calendar-2027-australia/
+URL:https://reklo.cz/en/marketing-calendar-2027-australia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271126-1-australia@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
+SUMMARY:Black Friday
+DESCRIPTION:The most expensive ads of the year. Skip it unless your offer i
+ s strong\n\nhttps://reklo.cz/en/marketing-calendar-2027-australia/
+URL:https://reklo.cz/en/marketing-calendar-2027-australia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271129-1-australia@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271130
+SUMMARY:Cyber Monday
+DESCRIPTION:Online shops\n\nhttps://reklo.cz/en/marketing-calendar-2027-aus
+ tralia/
+URL:https://reklo.cz/en/marketing-calendar-2027-australia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271201-1-australia@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:First day of summer
+DESCRIPTION:Pools\, barbecues\, beach towns\n\nhttps://reklo.cz/en/marketin
+ g-calendar-2027-australia/
+URL:https://reklo.cz/en/marketing-calendar-2027-australia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271204-1-australia@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271204
+DTEND;VALUE=DATE:20271205
+SUMMARY:3 weeks to Christmas\, start the first ad
+DESCRIPTION:Let it run for a few days. Add more videos and budget two weeks
+  before.\n\nhttps://reklo.cz/en/marketing-calendar-2027-australia/
+URL:https://reklo.cz/en/marketing-calendar-2027-australia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271218-1-australia@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271225
+SUMMARY:Last-minute gifts
+DESCRIPTION:A digital gift card sells right up to Christmas Eve\n\nhttps://
+ reklo.cz/en/marketing-calendar-2027-australia/
+URL:https://reklo.cz/en/marketing-calendar-2027-australia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271226-1-australia@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:Boxing Day sales
+DESCRIPTION:Clearance\, queues\, cricket\n\nhttps://reklo.cz/en/marketing-c
+ alendar-2027-australia/
+URL:https://reklo.cz/en/marketing-calendar-2027-australia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271227-1-australia@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271229
+SUMMARY:Public holidays
+DESCRIPTION:Christmas Day is a Saturday and Boxing Day a Sunday\, so Monday
+  and Tuesday are off\n\nhttps://reklo.cz/en/marketing-calendar-2027-austra
+ lia/
+URL:https://reklo.cz/en/marketing-calendar-2027-australia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271231-1-australia@reklo.cz
+DTSTAMP:20261224T080000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:New Year's Eve
+DESCRIPTION:Opening hours and a thank you\, nothing more\n\nhttps://reklo.c
+ z/en/marketing-calendar-2027-australia/
+URL:https://reklo.cz/en/marketing-calendar-2027-australia/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
