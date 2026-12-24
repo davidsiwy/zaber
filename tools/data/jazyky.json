@@ -331,5 +331,82 @@
    ]
   ],
   "css": ".obj q{quotes:'« ' ' »'}@media(max-width:1200px){.nav-links a[href='#hovor']{display:none}}@media(max-width:1010px){.nav-links a[href='#dotazy']{display:none}}@media(max-width:920px){.top nav a[href$='#dotazy']{display:none}}@media(max-width:930px){.nav-links a[href='#ukazky']{display:none}}"
+ },
+ "it": {
+  "web": false,
+  "jmeno": "Italiano",
+  "locale": "it_IT",
+  "tisic": ".",
+  "desetin": ",",
+  "procento": "%",
+  "K": " mila",
+  "M": " mln",
+  "meta": "Reklo, aggiornato il {d} {m} {y}, {n} min di lettura",
+  "mesice": [
+   "gennaio",
+   "febbraio",
+   "marzo",
+   "aprile",
+   "maggio",
+   "giugno",
+   "luglio",
+   "agosto",
+   "settembre",
+   "ottobre",
+   "novembre",
+   "dicembre"
+  ],
+  "dny": [
+   "Lunedì",
+   "Martedì",
+   "Mercoledì",
+   "Giovedì",
+   "Venerdì",
+   "Sabato",
+   "Domenica"
+  ],
+  "bunka": "{d}, ore {h}: {p}",
+  "pravni": {
+   "privacy.html": "informativa-privacy.html",
+   "terms.html": "termini.html",
+   "delete-data": "eliminare-i-dati/"
+  },
+  "zakony": [
+   [
+    "en/terms.html",
+    "termini.html",
+    "termini",
+    "Termini di servizio | Reklo",
+    ""
+   ],
+   [
+    "en/privacy.html",
+    "informativa-privacy.html",
+    "informativa-privacy",
+    "Informativa sulla privacy | Reklo",
+    ""
+   ],
+   [
+    "en/delete-data/index.html",
+    "eliminare-i-dati/index.html",
+    "eliminare-i-dati",
+    "Come eliminare i tuoi dati | Reklo",
+    "Come scollegare Instagram ed eliminare le riprese o tutto il tuo account Reklo."
+   ]
+  ],
+  "uvod": [
+   [
+    "placeholder=\"+420\"",
+    "placeholder=\"+39\""
+   ],
+   [
+    "<span>ma</span><span>per</span><span>mai</span><span>sé?</span>",
+    "<span>ma</span><span>mai</span><span>per</span><span>sé?</span>"
+   ],
+   [
+    "<span class=\"nb\">Il primo video e il primo carosello</span>",
+    "Il primo video e il primo carosello"
+   ]
+  ]
  }
 }
