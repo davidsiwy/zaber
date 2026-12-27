@@ -4,7 +4,13 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 from home_en import T, A
 import z_webu, pata, tyden
-T = {k.replace('\u00a0', ' '): v for k, v in T.items()}
+def stah(t):
+    """Texts are written out in full in home_en.py; people read "don’t", not "do not"."""
+    t = t.replace("'", '’')
+    for a, b in (('do not', 'don’t'), ('does not', 'doesn’t'), ('did not', 'didn’t'), ('cannot', 'can’t'), ('is not', 'isn’t'), ('are not', 'aren’t'), ('there is no', 'there’s no'), ('there is nothing', 'there’s nothing'), ('that is', 'that’s'), ('i am', 'I’m'), ('you are done', 'you’re done'), ('we will call', 'we’ll call')):
+        t = re.sub(r'\b' + a + r'\b', lambda m: b[0].upper() + b[1:] if m.group(0)[0].isupper() else b, t, flags=re.I)
+    return re.sub(r'\b([Ii])t is (?!based|not\b)(?=\w)', lambda m: m.group(1) + 't’s ', t)
+T = {k.replace('\u00a0', ' '): stah(v) for k, v in T.items()}
 
 s = open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read()
 s = re.sub(r'\n<link rel="alternate" hreflang=[^>]*>', '', s)
@@ -54,7 +60,7 @@ s = s.replace('href="podminky.html"', 'href="/en/terms.html"').replace('href="oc
 s = s.replace('href="/navody/"', 'href="/en/guides/"')
 LINKS = {'/reklamni-videa-pro-restaurace/': '/en/video-ads-for-restaurants/', '/reklamni-videa-pro-salony/': '/en/video-ads-for-salons/',
          '/reklamni-videa-pro-e-shopy/': '/en/video-ads-for-ecommerce/', '/reklamni-videa-pro-remeslniky/': '/en/video-ads-for-home-services/',
-         '/reklamni-videa-pro-hotely/': '/en/video-ads-for-hotels/', '/reklamni-videa-pro-fitness/': '/en/video-ads-for-gyms/',
+         '/reklamni-videa-pro-hotely/': '/en/video-ads-for-hotels/', '/fitness-na-instagramu/': '/en/gym-marketing-ideas/',
          '/jak-udelat-reklamu-na-facebooku/': '/en/how-to-make-a-facebook-ad/', '/co-prodava-ve-video-reklamach/': '/en/what-sells-in-video-ads/',
          '/kolik-stoji-reklamni-video/': '/en/how-much-does-a-video-ad-cost/', '/hodnoceni-reklamy-zdarma/': '/en/free-ad-score/'}
 for a, b in LINKS.items(): s = s.replace(f'href="{a}"', f'href="{b}"')
@@ -65,13 +71,13 @@ s = s.replace('href="https://app.reklo.cz/hodnoceni"', 'href="https://app.reklo.
 # Script strings
 for a, b in [
     ("var APP='https://app.reklo.cz';", "var APP='https://app.reklo.cz';var LQ='&lang=en';"),
-    ("APP+'/prihlaseni?'+q+(UTM?'&'+UTM:'')", "APP+'/prihlaseni?'+q+LQ+(UTM?'&'+UTM:'')"),
+    ("APP+'/prihlaseni?'+q+utm('&')", "APP+'/prihlaseni?'+q+LQ+utm('&')"),
     ("'Napište adresu webu, třeba www.vasefirma.cz.'", "'Enter a website address, for example www.yourcompany.com.'"),
     ("'Sociální sítě přečíst neumíme. Napište adresu webu, nebo níž vyberte vlastní záběry.'", "'We cannot read social networks. Enter your website, or choose your own clips below.'"),
     ("'Připravujeme vaše záběry…'", "'Preparing your clips…'"),
     ("fin.muted?'Zapnout zvuk':'Vypnout zvuk'", "fin.muted?'Turn sound on':'Turn sound off'"),
-    ("a.href=APP+'/objednat?tarif='+p;", "a.href=APP+'/objednat?tarif='+p+LQ;"),
-    ("var u=APP+'/objednat?tarif='+(r?r.value:'start');", "var u=APP+'/objednat?tarif='+(r?r.value:'start')+LQ;"),
+    ("a.href=APP+'/objednat?tarif='+p+utm('&');", "a.href=APP+'/objednat?tarif='+p+LQ+utm('&');"),
+    ("var u=APP+'/objednat?tarif='+(r?r.value:'start')+utm('&');", "var u=APP+'/objednat?tarif='+(r?r.value:'start')+LQ+utm('&');"),
     ("currency:'CZK'", "currency:'USD'"),
     ("var PL={mini:['Mini',1990,6,12,120],start:['Start',3490,15,20,250],growth:['Growth',6490,40,30,550],scale:['Scale',12990,100,60,1300]};", "var PL={mini:['Mini',89,6,12,120],start:['Start',159,15,20,250],growth:['Growth',289,40,30,550],scale:['Scale',579,100,60,1300]};"),
     ("function kc(n){return String(n).replace(/\\B(?=(\\d{3})+(?!\\d))/g,'\\u00a0')+'\\u00a0Kč'}", "function kc(n){return '$'+String(n).replace(/\\B(?=(\\d{3})+(?!\\d))/g,',')}"),
@@ -129,7 +135,7 @@ def ph(f, cta, hidden=False):
     return (f'<figure class="ph"{" aria-hidden=\"true\"" if hidden else ""}><div class="ph-scr"><video data-src="/media/{f}.mp4" data-poster="/media/{f}.jpg" muted loop playsinline preload="none"></video>'
             f'<div class="ph-top"><span class="ph-av"></span><span><b>vistaresort</b><small>Sponsored</small></span></div><div class="ph-cta"><span>{cta}</span>{ARROW}</div></div></figure>')
 CZ_ADS = [('g-tasker-basic1', 'Install now', 'tasker.cz', 'Tasker app installs', 'Filmed on a phone in a car'),
-          ('g-magu-julie', 'Shop now', 'magu.co', 'Magu online store sales', 'Magu gets over 10,000 orders a month from ads'),
+          ('g-magu-julie', 'Shop now', 'magu.co', 'Magu online store sales', 'Magu gets about 10,000 orders a month from ads'),
           ('g-tasker-recenze', 'Install now', 'tasker.cz', 'Tasker app installs', 'Customer review, before and after'),
           ('g-magu-nikola', 'Shop now', 'magu.co', 'Magu online store sales', 'An evening without alcohol'),
           ('g-tasker-detaily', 'Install now', 'tasker.cz', 'Tasker app installs', '15 s of cleaning details'),
@@ -149,8 +155,6 @@ con = [('en-vista-couples', 'Concept 1: experience', 'A gift for two', 'Sells a 
        ('en-vista-me-time', 'Concept 3: one person', 'Time for yourself', 'Speaks to someone who never takes a day off.')]
 conh = ''.join(f'      <figure><div class="frame"><video data-src="/media/{f}.mp4" data-poster="/media/{f}.jpg" muted loop playsinline preload="none" aria-label="Ad: {b}"></video></div><figcaption><span class="con-k">{k}</span><b>{b}</b><span>{d}</span></figcaption></figure>\n' for f, k, b, d in con)
 s, n = re.subn(r'(<div class="con">\n)(?:\s*<figure>.*?</figure>\n){3}', lambda m: m.group(1) + conh, s, count=1, flags=re.S); assert n
-must('These are real ads running right now for our group: Vista Resort, the Tasker app and the Magu online store.',
-     'These are real ads running right now for our group: Vista Resort, the Tasker app and the Magu online store.')
 gal = ''.join(f'    <figure><div class="frame"><video src="/media/{f}.mp4" data-poster="/media/{f}.jpg" muted loop playsinline preload="none" aria-label="{w} ad: {t}"></video></div><figcaption>{g}<span>{t}</span></figcaption></figure>\n' for f, _, w, g, t in MIX)
 s, n = re.subn(r'(<div class="gal" data-gallery[^>]*>\n)(?:\s*<figure>.*?</figure>\n)+', lambda m: m.group(1) + gal, s, count=1, flags=re.S); assert n
 

@@ -37,19 +37,21 @@ def big(x, lang):
 DNY = {'cs': ['Pondělí', 'Úterý', 'Středa', 'Čtvrtek', 'Pátek', 'Sobota', 'Neděle'], 'en': ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']}
 
 
+DOBY = {'cs': ['v noci', '6 až 9', '9 až 12', '12 až 15', '15 až 18', '18 až 21', '21 až 24'], 'en': ['night', '6–9 AM', '9–noon', 'noon–3', '3–6 PM', '6–9 PM', '9–midnight']}
+
+
 def heat(lang):
-    """Den a hodina: o kolik procent se liší zhlédnutí od obvyklého příspěvku téhož profilu."""
-    h = data('casy')['heat']; dny = DNY[lang]
+    """Den a tři hodiny: o kolik procent se liší zhlédnutí od obvyklého příspěvku téhož profilu. Co může být náhoda, je bledé."""
+    C = data('casy'); h = C['blok']; dny = DNY[lang]
     def cell(d, t, v):
-        a = min(1, abs(v) / 14)
-        col = f'rgba(19,122,96,{.08 + .82 * a:.2f})' if v >= 0 else f'rgba(214,120,72,{.06 + .62 * a:.2f})'
-        time = f'{t}:00' if lang == 'cs' else f'{(t % 12) or 12} {"AM" if t < 12 else "PM"}'
-        return f'<td style="background:{col}" title="{dny[d]} {time}: {pct(v, lang)}"><span>{pct(v, lang)}</span></td>'
-    hd = ''.join(f'<th scope="col">{t if t % 3 == 0 else ""}</th>' for t in range(24))
-    rows = ''.join(f'<tr><th scope="row"><b>{dny[d]}</b><i>{dny[d][:2]}</i></th>{"".join(cell(d, t, h[d][t]) for t in range(24))}</tr>' for d in range(7))
-    cap = 'Zhlédnutí podle dne a hodiny zveřejnění proti obvyklému příspěvku téhož profilu' if lang == 'cs' else 'Views by day and hour of posting compared with the usual post of the same profile'
-    leg = ('méně', 'víc než obvykle') if lang == 'cs' else ('fewer', 'more than usual')
-    return f'<div class="heat"><table class="hm"><caption>{cap}</caption><thead><tr><td></td>{hd}</tr></thead><tbody>{rows}</tbody></table><p class="leg"><span>{leg[0]}</span><i></i><span>{leg[1]}</span></p></div>'
+        a = min(1, abs(v) / 14) if abs(v) > C['chyba'] else 0
+        col = 'transparent' if not a else f'rgba(19,122,96,{.08 + .82 * a:.2f})' if v >= 0 else f'rgba(214,120,72,{.06 + .62 * a:.2f})'
+        return f'<td style="background:{col}" title="{dny[d]}, {DOBY[lang][t]}: {pct(v, lang)}">{pct(v, lang)}</td>'
+    hd = ''.join(f'<th scope="col">{x}</th>' for x in DOBY[lang])
+    rows = ''.join(f'<tr><th scope="row"><b>{dny[d]}</b><i>{dny[d][:2]}</i></th>{"".join(cell(d, t, h[d][t]) for t in range(7))}</tr>' for d in range(7))
+    cap = 'Zhlédnutí podle dne a doby zveřejnění proti obvyklému příspěvku téhož profilu' if lang == 'cs' else 'Views by day and time of posting compared with the usual post of the same profile'
+    note = f'Odchylka jednoho políčka je zhruba {num(C["chyba"], lang)} procenta. Barevná jsou jen ta, u kterých je rozdíl větší.' if lang == 'cs' else f'The margin of error for one cell is about {num(C["chyba"], lang)} percent. Only cells beyond it are colored.'
+    return f'<div class="heat hb"><table class="hm"><caption>{cap}</caption><thead><tr><td></td>{hd}</tr></thead><tbody>{rows}</tbody></table></div><p class="src">{note}</p>'
 
 
 def bars2(rows, lang, note=None, d=0):
@@ -67,7 +69,7 @@ def tiles(rows):
 
 
 FUNKCNI = 'you|the|a|an|to|and|of|your|my|our|all|modern|in|on|for|with|is|does|by|from|at'
-VLASTNI = {'Joseph Elias said': 'Put it high, watch it fly! Put it low, it won’t go','Spanish Mediterranean Home': 'Spanish Mediterranean Home at its finest✨', 'Little Bro Tried': 'Little Bro Tried To Pull A Fast One 🤦‍♂️🤣', 'How to Counter Wrestling': 'How to Counter Wrestling with Brazilian Jiu-Jitsu 🥋🔥', 'BRAIDING HAIR INCLUDED': 'BRAIDING HAIR INCLUDED … $200 any size', '🎤🎶👉Sing & tap along': 'Sing & tap along to this iconic line'}
+VLASTNI = {'Say hello to our Valentine’s Day Specialty Shake': 'Say hello to our Valentine’s Day Specialty Shake', 'Joseph Elias said': 'Put it high, watch it fly! Put it low, it won’t go','Spanish Mediterranean Home': 'Spanish Mediterranean Home at its finest✨', 'Little Bro Tried': 'Little Bro Tried To Pull A Fast One 🤦‍♂️🤣', 'How to Counter Wrestling': 'How to Counter Wrestling with Brazilian Jiu-Jitsu 🥋🔥', 'BRAIDING HAIR INCLUDED': 'BRAIDING HAIR INCLUDED … $200 any size', '🎤🎶👉Sing & tap along': 'Sing & tap along to this iconic line'}
 
 
 def quote(s, lang, n=13):
@@ -115,6 +117,11 @@ def copylist(items, lang):
     return '<ul class="cp">' + ''.join(f'<li><span>{esc(x)}</span><button type="button" data-copy>{b}</button></li>' for x in items) + '</ul>'
 
 
+def tab(head, rows):
+    """Tabulka z řádků, první buňka je název řádku."""
+    return '<div class="tw"><table><thead><tr>' + ''.join(f'<th>{h}</th>' for h in head) + '</tr></thead><tbody>' + ''.join('<tr>' + f'<th>{r[0]}</th>' + ''.join(f'<td>{c}</td>' for c in r[1:]) + '</tr>' for r in rows) + '</tbody></table></div>'
+
+
 def calc(kind, lang, **kw):
     """Kalkulačka. Pole a výpočet jsou v /n.js, tady je jen místo a výchozí hodnoty."""
     extra = f" data-x='{json.dumps(kw, ensure_ascii=False)}'" if kw else ''
@@ -123,5 +130,5 @@ def calc(kind, lang, **kw):
 
 
 def bench(lang):
-    """Zapojení podle oboru pro kalkulačku i tabulku: 25., 50., 75. a 90. percentil v procentech ze zhlédnutí."""
-    return {g: [round(b['zapoj25'], 1), round(b['zapoj'], 1), round(b['zapoj75'], 1), round(b['zapoj90'], 1), b['postu'], b['firem']] for g, b in data('obory').items()}
+    """Zapojení podle oboru pro kalkulačku i tabulku: 25., 50., 75. a 90. percentil v procentech ze zhlédnutí, jen z příspěvků s aspoň 5 000 zhlédnutími."""
+    return {g: [*b['e5'], b['e5n'], b['e5f']] for g, b in data('obory').items() if g[0] != '_' and 'e5' in b}

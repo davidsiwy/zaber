@@ -89,7 +89,7 @@ def card(l):
         <ul class="sc-bars">
           {''.join(f'<li><span>{n}</span><span>{v}</span><i style="--v:{v}%"></i></li>' for n, v in R['dily'])}
         </ul>
-        <p class="sc-why">{R['proc']}</p>
+        <p class="sc-why">{re.sub(r"(?<=[a-z])'(?=[a-z])", '\u2019', R['proc'])}</p>
         <p class="sc-note">{R['poznamka']}</p>
       </div>'''
 

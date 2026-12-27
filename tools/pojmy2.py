@@ -69,55 +69,34 @@ p('en', 'meta-pixel', 'Meta Pixel (Facebook Pixel): What It Is and Setup Guide |
 
 # ------------------------------------------------------------------ Algoritmus
 p('cs', 'algoritmus-instagramu', 'Algoritmus Instagramu 2027: podle čeho řadí příspěvky | Reklo',
-  'Jak funguje algoritmus Instagramu: tři signály, které podle šéfa Instagramu váží nejvíc, čím se liší Reels od Stories a co ukázalo 4,5 milionu příspěvků.',
+  'Jak funguje algoritmus Instagramu: tři signály, které podle šéfa Instagramu váží nejvíc, čím se liší Reels od Stories a co ukázalo 4,5 milionu příspěvků na TikToku.',
   'Algoritmus Instagramu: jak funguje a co s ním může malá firma dělat',
-  'Instagram nemá jeden algoritmus, ale několik: jiný pro Reels, jiný pro příspěvky a jiný pro Stories. Všechny odhadují totéž, tedy jestli vás obsah udrží. Tady je, co o nich víme přímo od Instagramu, a co jsme ověřili na datech.',
+  'Instagram nemá jeden algoritmus, ale několik: jiný pro Reels, jiný pro příspěvky a jiný pro Stories. Všechny odhadují totéž, tedy jestli vás obsah udrží. Tady je, co o nich víme přímo od Instagramu a co jsme ověřili na datech.',
   f'''<h2>Tři signály, které váží nejvíc</h2>
-<p>Šéf Instagramu Adam Mosseri je pojmenoval v lednu 2025 a od té doby se na nich nic nezměnilo:</p>
-{ol(['<b>Jak dlouho se lidé dívají.</b> Nejdůležitější ze všech. U Reels rozhoduje, jestli zůstanou přes první vteřiny a kolik videa vidí.', '<b>Kolik lidí si příspěvek pošle do zpráv.</b> Pomáhá hlavně k lidem, kteří vás nesledují.', '<b>Kolik lidí dá lajk.</b> Pomáhá víc u těch, kdo vás už sledují.'])}
+<p>Šéf Instagramu Adam Mosseri je pojmenoval v lednu 2025:</p>
+{ol(['<b>Jak dlouho se lidé dívají.</b> Nejdůležitější ze všech. U Reels rozhoduje, jestli zůstanou přes první vteřiny a kolik videa vidí.', '<b>Kolik lidí příspěvek pošle dál ve zprávách.</b> Pomáhá hlavně dostat se k lidem, kteří vás nesledují.', '<b>Kolik lidí dá lajk.</b> Pomáhá víc u těch, kdo vás už sledují.'])}
 <p>U posledních dvou se počítá podíl z lidí, kteří příspěvek viděli, ne celkový počet. Malý účet proto není v nevýhodě.</p>
 <h2>Čím se jednotlivá místa liší</h2>
-{tab(('Místo', 'Koho zasáhne', 'Co rozhoduje'), [('Reels', 'hlavně lidi, kteří vás neznají', 'sledování do konce, posílání ve zprávách'), ('Hlavní kanál', 'sledující a část nových lidí', 'čas u příspěvku, komentáře, lajky, uložení'), ('Stories', 'jen sledující', 'jak často vás otevírají a odepisují'), ('Vyhledávání', 'kdokoli', 'slova v popisku, ve jméně a v biu')])}
+{tab(('Místo', 'Koho zasáhne', 'Co rozhoduje'), [('Reels', 'hlavně lidi, kteří vás neznají', 'sledování do konce, posílání ve zprávách'), ('Hlavní kanál', 'sledující a část nových lidí', 'čas u příspěvku, komentáře, lajky, uložení'), ('Stories', 'hlavně sledující', 'jak často vás otevírají a odepisují'), ('Vyhledávání', 'kdokoli', 'slova v popisku, ve jméně a v biu')])}
 <h2>Co jsme ověřili na datech</h2>
-<p>Porovnali jsme 4,5 milionu příspěvků ze 172 tisíc profilů na TikToku, který funguje podobně. Každý příspěvek jsme srovnali s ostatními od téhož autora:</p>
-{bars2([('pokračování', 17.2), ('odpověď na komentář', 13), ('něco vtipného', 11.5), ('cena v popisku', 10), ('návod', 6.8), ('hashtag #viral', 6.2), ('nejlepší proti nejhorší denní hodině', 4), ('výzva „sledujte nás“', -10.6), ('soutěž', -14.6)], 'cs', 'Rozdíl v počtu zhlédnutí proti obvyklému příspěvku stejného profilu.', 0)}
-<p>Hodina zveřejnění, délka a hashtagy dohromady nevysvětlí ani půl procenta rozdílů. Rozhoduje, o čem video je a jestli má člověk důvod se dívat dál. Celé výsledky jsou ve studii o tom, <a href="/co-zvysuje-dosah-na-instagramu-a-tiktoku/">co opravdu zvyšuje dosah</a>.</p>
+<p>Instagram takhle podrobná data nedává. Porovnali jsme proto 4,5 milionu příspěvků ze 172 tisíc profilů na TikToku v USA. Každý příspěvek jsme srovnali s ostatními od téhož autora:</p>
+{bars2([('první díl příběhu', 23.3), ('vlastní zvuk místo písničky', 17.4), ('něco vtipného', 14.1), ('návod', 12.6), ('odpověď na komentář', 11.8), ('cena v popisku', 6.9), ('hashtag #viral', 6.4), ('nejlepší proti nejhorší denní hodině', 4), ('výzva „sledujte nás“', -12), ('soutěž', -13.9), ('sleva', -15.8)], 'cs', 'Rozdíl v počtu zhlédnutí proti obvyklému příspěvku stejného profilu.', 0)}
+<p>Den, hodina, délka i hashtagy dohromady vysvětlí jen asi dvě desetiny procenta rozdílů. Co rozhoduje o zbytku, z dat vyčíst nejde. Instagram sám říká, že hlavně to, jak dlouho se lidé dívají. Celé výsledky jsou ve studii o tom, <a href="/co-zvysuje-dosah-na-instagramu-a-tiktoku/">co opravdu zvyšuje dosah</a>.</p>
 <h2>Pověry, na které se můžete vykašlat</h2>
 {ul(['<b>„Po zveřejnění musíte hodinu reagovat.“</b> Odpovídat je slušnost, trik to není.', '<b>„Firemní účet má menší dosah.“</b> Instagram to opakovaně popřel.', '<b>„Musíte přidávat denně.“</b> Lepší je jeden příspěvek, který lidé dokoukají, než sedm, které přejedou.', '<b>„Úprava popisku dosah zabije.“</b> Nic takového Instagram neuvádí.'])}
 <h2>Co z toho plyne pro vás</h2>
 {ol(['Začátek natočte tak, aby člověk chtěl vědět, jak to dopadne.', 'Točte věci, které někdo pošle dál: „tohle je přesně táta“.', 'Do popisku napište normální větou, co děláte a kde.', 'Neukazujte cizí videa s vodoznakem. Instagram od dubna 2026 omezuje dosah účtům, které obsah jen přebírají.'])}''',
-  [('Jak resetovat algoritmus Instagramu?', 'V nastavení v části Předvolby obsahu můžete vynulovat doporučený obsah. Změní to, co vidíte vy, ne kolik lidí vidí vaše příspěvky.'), ('Proč mi klesl dosah na Instagramu?', 'Nejčastěji proto, že poslední příspěvky lidé opouštěli dřív. Porovnejte průměrnou dobu sledování za poslední měsíc s tím předchozím.'), ('Pomáhají hashtagy?', 'Síti pomáhají pochopit, o čem příspěvek je. Dosah samy nezvednou a od prosince 2025 jich smí být nejvýš pět.')],
-  ['Nejvíc váží čas sledování, posílání ve zprávách a lajky v poměru k dosahu.', 'Reels ukazují lidem, kteří vás neznají, Stories jen sledujícím.', 'Hodina, délka ani hashtagy skoro nic nezmění.', 'Rozhoduje, jestli má člověk důvod dívat se dál.'], 'Algoritmus Instagramu', ('co-zvysuje-dosah-na-instagramu-a-tiktoku', 'jak-natocit-reels', 'engagement-rate'), 'en/instagram-algorithm', kind='navod')
-p('en', 'instagram-algorithm', 'Instagram Algorithm 2027: How It Ranks Posts and Reels | Reklo',
-  'How the Instagram algorithm works: the three signals its head says matter most, how Reels differ from Stories, and what 4.5 million posts showed about reach.',
-  'How the Instagram algorithm works',
-  'Instagram does not have one algorithm but several: one for Reels, one for the feed and one for Stories. They all guess the same thing, whether the content will hold you. Here is what Instagram itself says about them, and what we checked against data.',
-  f'''<h2>The three signals that matter most</h2>
-<p>Instagram head Adam Mosseri named them in January 2025, and they still hold:</p>
-{ol(['<b>Watch time.</b> The most important of all. For Reels it matters whether people stay past the first seconds and how much of the video they see.', '<b>Sends per reach.</b> How many people send your post to someone in a message. This helps most with people who do not follow you.', '<b>Likes per reach.</b> These help more with people who already follow you.'])}
-<p>The last two are counted as a share of the people who saw the post, not as a total. That is why a small account is not at a disadvantage.</p>
-<h2>How the surfaces differ</h2>
-{tab(('Surface', 'Who it reaches', 'What decides'), [('Reels', 'mostly people who do not know you', 'watching to the end, sends in messages'), ('Feed', 'followers and some new people', 'time spent, comments, likes, saves'), ('Stories', 'followers only', 'how often they open and answer you'), ('Search', 'anyone', 'words in your caption, name and bio')])}
-<h2>What we checked against data</h2>
-<p>We compared 4.5 million posts from 172,000 profiles on TikTok, which works in a similar way. Each post was measured against the other posts of the same author:</p>
-{bars2([('part two', 17.2), ('reply to a comment', 13), ('something funny', 11.5), ('a price in the caption', 10), ('how-to', 6.8), ('hashtag #viral', 6.2), ('best vs worst daytime hour', 4), ('"follow us"', -10.6), ('giveaway', -14.6)], 'en', 'Difference in views compared with the usual post of the same profile.', 0)}
-<p>The hour, the length and the hashtags together explain less than half a percent of the differences. What decides is the subject and whether people have a reason to keep watching. The full results are in our study on <a href="/en/what-gets-more-views-on-tiktok-and-instagram/">what actually gets more views</a>.</p>
-<h2>Myths you can forget</h2>
-{ul(['<b>"You must reply for an hour after posting."</b> Replying is polite, not a trick.', '<b>"Business accounts get less reach."</b> Instagram has denied this repeatedly.', '<b>"You have to post daily."</b> One post that people finish beats seven they scroll past.', '<b>"Editing the caption kills reach."</b> Instagram says nothing of the kind.'])}
-<h2>What this means for you</h2>
-{ol(['Film an opening that makes people want to know how it ends.', 'Film things people send to someone: "this is so my dad".', 'Say in a normal sentence what you do and where.', 'Do not repost other people\'s videos with a watermark. Since April 2026 Instagram limits the reach of accounts that only reuse content.'])}''',
-  [('How do I reset my Instagram algorithm?', 'In settings, under Content preferences, you can reset suggested content. It changes what you see, not how many people see your posts.'), ('Why did my reach drop?', 'Most often because people left your recent posts sooner. Compare the average watch time of the last month with the month before.'), ('Do hashtags help?', 'They help the system understand the topic. They do not raise reach on their own, and since December 2025 you can use five at most.')],
-  ['Watch time, sends per reach and likes per reach weigh the most.', 'Reels go to people who do not know you, Stories only to followers.', 'The hour, the length and hashtags change almost nothing.', 'What decides is a reason to keep watching.'], 'Instagram algorithm', ('what-gets-more-views-on-tiktok-and-instagram', 'how-to-make-reels-for-business', 'engagement-rate-calculator'), 'algoritmus-instagramu', kind='navod')
-
+  [('Jak resetovat algoritmus Instagramu?', 'V nastavení v části Předvolby obsahu můžete vynulovat doporučený obsah. Změní to, co vidíte vy, ne kolik lidí vidí vaše příspěvky.'), ('Proč mi klesl dosah na Instagramu?', 'Často je to tím, že poslední příspěvky lidé opouštěli dřív. Porovnejte průměrnou dobu sledování za poslední měsíc s tím předchozím.'), ('Pomáhají hashtagy?', 'Síti pomáhají pochopit, o čem příspěvek je. Dosah samy nezvednou a od prosince 2025 jich smí být nejvýš pět.')],
+  ['Nejvíc váží čas sledování, posílání ve zprávách a lajky v poměru k dosahu.', 'Reels se ukazují lidem, kteří vás neznají, Stories hlavně sledujícím.', 'Hodina, délka ani hashtagy skoro nic nezmění.', 'Točte tak, aby měl člověk důvod dívat se dál.'], 'Algoritmus Instagramu', ('co-zvysuje-dosah-na-instagramu-a-tiktoku', 'jak-natocit-reels', 'engagement-rate'), 'en/instagram-algorithm', kind='navod')
 # ------------------------------------------------------------------ Dosah a zobrazení
 p('cs', 'dosah-a-zobrazeni', 'Dosah, zobrazení a zhlédnutí: jaký je mezi nimi rozdíl | Reklo',
-  'Dosah počítá lidi, zobrazení a zhlédnutí počítají, kolikrát se obsah ukázal. Co se na Instagramu změnilo v roce 2025, co je frekvence a kdy ji hlídat.',
+  'Dosah počítá lidi, zobrazení a zhlédnutí počítají, kolikrát se obsah ukázal. Proč dnes Instagram ukazuje jen zhlédnutí, co je frekvence a kdy ji hlídat.',
   'Dosah a zobrazení: jaký je mezi nimi rozdíl',
   'Dosah říká, kolik různých lidí váš obsah vidělo. Zobrazení říká, kolikrát se ukázal. Když jeden člověk uvidí reklamu třikrát, je to dosah jedna a zobrazení tři.',
   f'''<h2>Čtyři pojmy vedle sebe</h2>
 {tab(('Pojem', 'Co počítá', 'Kde ho najdete'), [('Dosah', 'různé lidi', 'Přehledy na Instagramu i Správce reklam'), ('Zobrazení', 'kolikrát se reklama ukázala', 'Správce reklam'), ('Zhlédnutí', 'kolikrát se video přehrálo nebo příspěvek ukázal, i opakovaně', 'Přehledy na Instagramu a Facebooku'), ('Frekvence', 'zobrazení děleno dosahem', 'Správce reklam')])}
-<h2>Co se změnilo v roce 2025</h2>
-<p>Instagram v dubnu 2025 zrušil u běžných příspěvků zobrazení i přehrání a všude ukazuje jedno číslo, zhlédnutí. Počítá i opakovaná přehrání, takže vypadá vyšší než dřívější zobrazení. Starší a novější měsíce proto neporovnávejte.</p>
+<h2>Co se na Instagramu změnilo</h2>
+<p>Instagram dnes místo zobrazení a přehrání ukazuje u běžných příspěvků všude jedno číslo, zhlédnutí. Počítá i opakovaná přehrání, takže vypadá vyšší než dřívější zobrazení. Starší a novější měsíce proto neporovnávejte.</p>
 <h2>Které číslo sledovat</h2>
 {ul(['<b>U běžných příspěvků zhlédnutí a dosah mimo sledující.</b> Druhé ukáže, jestli vás nacházejí noví lidé.', '<b>U reklamy dosah a frekvenci.</b> Zobrazení samo o sobě neřekne, jestli jste oslovili tisíc lidí jednou, nebo sto lidí desetkrát.', '<b>U obojího hlavně to, co se stalo potom.</b> Rezervace, zpráva, nákup.'])}
 <h2>Jaká frekvence je v pořádku</h2>
@@ -125,15 +104,15 @@ p('cs', 'dosah-a-zobrazeni', 'Dosah, zobrazení a zhlédnutí: jaký je mezi nim
 <h3>Příklad</h3>
 <p>Rozpočet 5 000 Kč, <a href="/cpm/">CPM</a> 100 Kč, tedy 50 tisíc zobrazení. S frekvencí 1,5 reklamu uvidí 33 tisíc lidí, s frekvencí 5 jen 10 tisíc, zato pětkrát.</p>''',
   [('Co je lepší, dosah, nebo zobrazení?', 'Pro malou firmu dosah. Říká, kolik lidí o vás ví.'), ('Proč je zhlédnutí víc než dosah?', 'Protože se počítá i každé opakované přehrání. Video, které lidé pouštějí znovu, má zhlédnutí výrazně víc než dosah.'), ('Co je organický dosah?', 'Lidé, kteří příspěvek viděli bez placené reklamy.')],
-  ['Dosah počítá lidi, zobrazení a zhlédnutí počítají ukázání.', 'Instagram od dubna 2025 používá všude zhlédnutí, včetně opakovaných.', 'Frekvence = zobrazení ÷ dosah. Nad tři za týden přidejte jiné video.'], 'Dosah a zobrazení', ('cpm', 'engagement-rate', 'algoritmus-instagramu'), 'en/reach-vs-impressions')
+  ['Dosah počítá lidi, zobrazení a zhlédnutí počítají ukázání.', 'Instagram dnes používá všude zhlédnutí, včetně opakovaných.', 'Frekvence = zobrazení ÷ dosah. Nad tři za týden přidejte jiné video.'], 'Dosah a zobrazení', ('cpm', 'engagement-rate', 'algoritmus-instagramu'), 'en/reach-vs-impressions')
 p('en', 'reach-vs-impressions', 'Reach vs Impressions vs Views: The Difference | Reklo',
-  'Reach counts people, impressions and views count how many times content was shown. What changed on Instagram in 2025, what frequency is and when to watch it.',
+  'Reach counts people, impressions and views count how many times content was shown. Why Instagram now shows only views, what frequency is and when to watch it.',
   'Reach vs impressions: what is the difference?',
   'Reach is how many different people saw your content. Impressions are how many times it was shown. If one person sees your ad three times, that is a reach of one and three impressions.',
   f'''<h2>Four terms side by side</h2>
 {tab(('Term', 'What it counts', 'Where to find it'), [('Reach', 'different people', 'Instagram insights and Ads Manager'), ('Impressions', 'how many times an ad was shown', 'Ads Manager'), ('Views', 'how many times a video played or a post was shown, repeats included', 'Instagram and Facebook insights'), ('Frequency', 'impressions divided by reach', 'Ads Manager')])}
-<h2>What changed in 2025</h2>
-<p>In April 2025 Instagram dropped impressions and plays for ordinary posts and now shows one number everywhere: views. It includes repeat plays, so it looks higher than the old impressions. Do not compare older and newer months.</p>
+<h2>What changed on Instagram</h2>
+<p>Instagram now shows one number everywhere for ordinary posts instead of impressions and plays: views. It includes repeat plays, so it looks higher than the old impressions. Do not compare older and newer months.</p>
 <h2>Which number to watch</h2>
 {ul(['<b>For ordinary posts, views and reach among non-followers.</b> The second one shows whether new people are finding you.', '<b>For ads, reach and frequency.</b> Impressions alone do not say whether you reached a thousand people once or a hundred people ten times.', '<b>For both, what happened next.</b> A booking, a message, a sale.'])}
 <h2>What frequency is healthy</h2>
@@ -141,34 +120,13 @@ p('en', 'reach-vs-impressions', 'Reach vs Impressions vs Views: The Difference |
 <h3>Example</h3>
 <p>A $500 budget at a <a href="/en/cpm-calculator/">CPM</a> of $10 buys 50,000 impressions. At a frequency of 1.5 the ad reaches 33,000 people. At a frequency of 5 it reaches only 10,000, but five times each.</p>''',
   [('Is reach or impressions more important?', 'For a small business, reach. It tells you how many people know about you.'), ('Why are my views higher than my reach?', 'Because every repeat counts. A video people play again has far more views than reach.'), ('What is organic reach?', 'People who saw a post without paid advertising.')],
-  ['Reach counts people, impressions and views count showings.', 'Since April 2025 Instagram uses views everywhere, repeats included.', 'Frequency = impressions ÷ reach. Above three a week, add a different video.'], 'Reach vs impressions', ('cpm-calculator', 'engagement-rate-calculator', 'instagram-algorithm'), 'dosah-a-zobrazeni')
-
-# ------------------------------------------------------------------ Copywriting
-PRED = [('Nabízíme široký sortiment kvalitních produktů.', 'Máme čtrnáct druhů chleba. Žitný bývá pryč do devíti.'), ('Jsme tým profesionálů s mnohaletou zkušeností.', 'Kotle opravujeme jedenáctou zimu.'), ('Zákazník je u nás na prvním místě.', 'Když to nesedne, přijedeme znovu a zadarmo.'), ('Neváhejte nás kontaktovat.', 'Pošlete fotku, cenu řekneme do hodiny.'), ('Užijte si nezapomenutelný relax.', 'Dvě hodiny, dva lidé, vířivka 38 stupňů. Telefon se nechává v šatně.')]
-p('cs', 'copywriting', 'Copywriting: co to je, příklady a kolik stojí | Reklo',
-  'Copywriting je psaní textů, po kterých se člověk rozhodne nakoupit, zavolat nebo přijít. Příklady před a po, pět pravidel a kdy se vyplatí najmout copywritera.',
-  'Copywriting: co to je a jak psát, aby to lidé četli',
-  'Copywriting je psaní textů, po kterých se má něco stát: člověk zavolá, objedná, přijde. Patří sem reklama, web, e-mail i popisek na Instagramu. Dobrý text přitom nezní jako reklama. Zní jako někdo, kdo svou práci zná.',
-  f'''<h2>Pět vět před a po</h2>
-{tab(('Takhle ne', 'Takhle ano'), PRED)}
-<p>Rozdíl je pořád stejný. Vlevo věta, kterou by mohla mít na webu kterákoli firma. Vpravo něco, co může říct jen jedna.</p>
-<h2>Pět pravidel</h2>
-{ol(['<b>Pište o tom, co se dá ověřit.</b> Číslo, jméno, čas, místo. „Do devíti“ je silnější než „čerstvý“.', '<b>Začněte situací čtenáře.</b> „Kotel klepe a venku je minus deset“ zastaví toho, koho má.', '<b>Jedna věta, jedna myšlenka.</b> Když je v ní „a zároveň“, rozdělte ji.', '<b>Škrtněte první větu.</b> Většinou se jen rozepisujete a text začíná až druhou.', '<b>Přečtěte to nahlas.</b> Co byste neřekli zákazníkovi do očí, do textu nepatří.'])}
-<h2>Postupy, které se vyplatí znát</h2>
-{tab(('Postup', 'Jak jde za sebou', 'Kdy'), [('PAS', 'problém, co způsobuje, řešení', 'opravy, zdraví, úklid'), ('AIDA', 'pozornost, zájem, touha, krok', 'delší texty a stránky'), ('Před, po, most', 'jak to je, jak to bude, co je mezi tím', 'proměny, kurzy, rekonstrukce')])}
-<p>Jsou to berličky. Kdo má co říct, obejde se bez nich. Kdo nemá, tomu nepomůžou.</p>
-<h2>Kdy si najmout copywritera</h2>
-<p>Vyplatí se u textů, které vydrží roky: hlavní stránka webu, popis služby, e-maily po objednávce. Agentury účtují za hodinu copywritera podle přehledu MediaGuru za rok 2026 v průměru kolem 2 500 Kč, lidé na volné noze výrazně méně. U popisků na Instagram, kterých potřebujete desítky měsíčně, to nedává smysl.</p>
-<h2>Texty k reklamě</h2>
-<p>Jak přesně postavit první řádek, délku a výzvu, najdete v návodu, <a href="/jak-napsat-text-k-reklame-na-facebooku/">jak napsat text k reklamě na Facebooku</a>. Reklo ke každému videu napíše text samo a vychází z toho, co opravdu máte na webu, takže nevymýšlí, co neplatí.</p>''',
-  [('Jaký je rozdíl mezi copywritingem a copyrightem?', 'Copywriting je psaní textů. Copyright je autorské právo. Kromě podobného slova nemají nic společného.'), ('Kolik bere copywriter?', 'Agentury účtují v průměru kolem 2 500 Kč za hodinu, lidé na volné noze méně. Často se platí za stránku textu nebo za hotový celek.'), ('Může psát texty umělá inteligence?', 'Může, když jí dáte fakta. Bez nich napíše přesně ty věty z levého sloupce tabulky.')],
-  ['Copywriting je psaní textů, po kterých člověk něco udělá.', 'Pište to, co může říct jen vaše firma: číslo, jméno, čas, místo.', 'Škrtněte první větu a přečtěte zbytek nahlas.'], 'Copywriting', ('jak-napsat-text-k-reklame-na-facebooku', 'storytelling', 'popisky-na-instagram'))
+  ['Reach counts people, impressions and views count showings.', 'Instagram now uses views everywhere, repeats included.', 'Frequency = impressions ÷ reach. Above three a week, add a different video.'], 'Reach vs impressions', ('cpm-calculator', 'engagement-rate-calculator', 'instagram-algorithm'), 'dosah-a-zobrazeni')
 
 # ------------------------------------------------------------------ Storytelling
 p('cs', 'storytelling', 'Storytelling: co to je a příklady pro malé firmy | Reklo',
   'Storytelling je vyprávění příběhu místo výčtu výhod. Jednoduchá stavba, čtyři hotové příklady pro malé firmy a jak příběh dostat do dvacetivteřinového videa.',
   'Storytelling: co to je a jak ho použít',
-  'Storytelling znamená, že místo výčtu výhod vyprávíte, co se stalo. Funguje, protože lidé zapomenou čtrnáct let zkušeností, ale zapamatují si paní, která přinesla kotel po dědovi.',
+  'Storytelling znamená, že místo výčtu výhod vyprávíte, co se stalo. Čtrnáct let zkušeností si nikdo nezapamatuje. Paní, která přinesla kotel po dědovi, ano.',
   f'''<h2>Příběh má tři části</h2>
 {ol(['<b>Někdo něco potřebuje.</b> Konkrétní člověk, konkrétní den.', '<b>Něco mu stojí v cestě.</b> Bez překážky to není příběh, ale oznámení.', '<b>Dopadne to nějak, co se nedalo čekat.</b> Aspoň trochu.'])}
 <h2>Čtyři příklady</h2>
@@ -181,7 +139,7 @@ p('cs', 'storytelling', 'Storytelling: co to je a příklady pro malé firmy | R
 <h2>Čemu se vyhnout</h2>
 {ul(['<b>Vymyšleným zákazníkům.</b> Pozná se to a je to klamavé.', '<b>Příběhu o zakladateli, který měl sen.</b> Ten má každý.', '<b>Ponaučení na konci.</b> Když ho musíte vysvětlit, příběh nefungoval.'])}''',
   [('Co znamená storytelling?', 'Vyprávění příběhů. V marketingu to znamená ukázat firmu na tom, co se stalo, místo na tom, co o sobě tvrdí.'), ('Hodí se storytelling do reklamy?', 'Ano, hlavně u služeb a dražších věcí. U akce na dvoje boty stačí ukázat boty a cenu.'), ('Musí být příběh pravdivý?', 'Ano. Detaily, které by zákazníka prozradily, změňte, ale co se nestalo, nepište.')],
-  ['Místo výhod vyprávějte, co se stalo.', 'Někdo něco potřebuje, něco mu stojí v cestě a nějak to dopadne.', 'Ve videu začněte uprostřed děje a výsledek nechte na konec.', 'Příběh musí být pravdivý.'], 'Storytelling', ('copywriting', 'napady-na-prispevky-na-instagram', 'jak-natocit-reels'))
+  ['Místo výhod vyprávějte, co se stalo.', 'Někdo něco potřebuje, něco mu stojí v cestě a nějak to dopadne.', 'Ve videu začněte uprostřed děje a výsledek nechte na konec.', 'Příběh musí být pravdivý.'], 'Storytelling', ('jak-napsat-text-k-reklame-na-facebooku', 'napady-na-prispevky-na-instagram', 'jak-natocit-reels'))
 
 # ------------------------------------------------------------------ PPC
 p('cs', 'ppc-reklama', 'PPC reklama: co to je, kolik stojí a kde začít | Reklo',
@@ -192,9 +150,9 @@ p('cs', 'ppc-reklama', 'PPC reklama: co to je, kolik stojí a kde začít | Rekl
 {tab(('', 'Google a Sklik', 'Facebook a Instagram'), [('Kdy vás člověk uvidí', 'když něco hledá', 'když se baví a nic nehledá'), ('Na co se hodí', 'havárie, konkrétní služba, konkrétní výrobek', 'věci, o které si lidé neříkají, ale chtějí je, když je vidí'), ('Co potřebujete', 'dobrou stránku a pár vět', 'video nebo fotku'), ('Kde to vázne', 'málo lidí to hledá', 'video, které nikoho nezastaví')])}
 <p>Instalatér s prasklou trubkou patří do vyhledávání. Dort k narozeninám, víkendový pobyt nebo nová barva vlasů na Instagram. A když lidé vaši značku začnou znát ze sítí, začnou ji hledat i v Googlu.</p>
 <h2>Kolik PPC stojí</h2>
-<p>Cenu kliku určuje aukce, tedy hlavně to, kolik firem chce totéž slovo. V Česku se klik pohybuje od pár korun u běžných věcí až po desítky korun u půjček, právníků nebo oken. Vlastní odhad spočítáte z <a href="/cpc/">CPC</a> a toho, kolik lidí z webu nakoupí.</p>
+<p>Cenu kliku určuje aukce, tedy hlavně to, kolik firem chce totéž slovo. Mezi obory je to i mnohonásobný rozdíl. Odhad pro svoje slovo a svoje město najdete zdarma v Plánovači klíčových slov v Google Ads a cenu zákazníka z něj spočítáte <a href="/cpc/">tady</a>.</p>
 <h2>První kampaň krok za krokem</h2>
-{ol(['<b>Vyberte jednu službu.</b> Ne celou firmu.', '<b>Sepište, co by člověk napsal do vyhledávače.</b> „Oprava kotle Kladno“, ne „topenářské práce“.', '<b>Napište stránku přesně k tomu.</b> S cenou, místem a telefonem hned nahoře.', '<b>Dejte 150 až 300 Kč denně na dva týdny.</b> Méně neukáže nic.', '<b>Projděte, na jaká slova se reklama ukázala.</b> Nesmysly vylučte. V první kampani jich bývá třetina.'])}
+{ol(['<b>Vyberte jednu službu.</b> Ne celou firmu.', '<b>Sepište, co by člověk napsal do vyhledávače.</b> „Oprava kotle Kladno“, ne „topenářské práce“.', '<b>Napište stránku přesně k tomu.</b> S cenou, místem a telefonem hned nahoře.', '<b>Dejte 150 až 300 Kč denně na dva týdny.</b> Méně neukáže nic.', '<b>Projděte, na jaká slova se reklama ukázala.</b> Nesmysly vylučte, v první kampani jich bývá hodně.'])}
 <h2>Potřebujete PPC specialistu?</h2>
 <p>Do zhruba deseti tisíc korun měsíčně v reklamě si většinou vystačíte sami, správa by stála skoro tolik co reklama. Nad třicet tisíc se dobrý člověk zaplatí. Ptejte se ho, kolik bude stát zákazník, ne kolik bude kliknutí.</p>''',
   [('Co znamená zkratka PPC?', 'Pay per click, tedy platba za kliknutí.'), ('Je reklama na Facebooku PPC?', 'Přísně vzato ne, platí se za zobrazení. V běžné řeči se tak ale označuje.'), ('Co je lepší, Google, nebo Sklik?', 'Google používá víc lidí, Seznam má silnější publikum mezi staršími lidmi. Začněte Googlem a Sklik přidejte, až první funguje.')],
@@ -214,10 +172,10 @@ p('cs', 'influencer', 'Influencer: kdo to je a kolik stojí spolupráce v Česku
 {copylist(['Dobrý den, líbilo se mi Vaše video o výletě na Svatý Kopeček. Máme kavárnu kousek pod ním. Přišla byste si k nám v červnu sednout s dětmi a natočit, jak to u nás vypadá? Občerstvení je na nás a rádi zaplatíme i za video. Kolik si za takovou spolupráci účtujete?'], 'cs')}
 <p>Konkrétní video, konkrétní měsíc a otázka na cenu. Na hromadné „máme zájem o spolupráci“ nikdo neodpovídá.</p>
 <h2>Na čem se domluvit předem</h2>
-{ul(['Co přesně vznikne a kdy to vyjde.', 'Jestli smíte video použít v placené reklamě a jak dlouho. Často je to cennější než samotný příspěvek.', 'Že bude spolupráce označená. V Česku je neoznačená reklama nekalá praktika a odpovídá za ni i firma.', 'Kdo zodpoví dotazy v komentářích.'])}
+{ul(['Co přesně vznikne a kdy to vyjde.', 'Jestli smíte video použít v placené reklamě a jak dlouho. Často je to cennější než samotný příspěvek.', 'Že bude spolupráce označená. Hned na začátku příspěvku musí být „reklama“ nebo „placená spolupráce“, samotné „spolupráce“ podle <a href="https://www.mediaguru.cz/zadavatele-i-influenceri-se-shodli-na-pravidlech-samoregulace" target="_blank" rel="noopener">českého kodexu</a> nestačí. Za neoznačenou reklamu odpovídá i firma.', 'Kdo zodpoví dotazy v komentářích.'])}
 <h2>Influencer, nebo vlastní reklama?</h2>
-<p>Za 20 tisíc korun koupíte jedno Reels u mikroinfluencera, nebo zhruba 200 tisíc zobrazení vlastní reklamy ve vašem okolí. První možnost dává smysl, když potřebujete důvěru a tvář. Druhá, když potřebujete zákazníky každý týden. Nejlépe funguje spojit obojí, tedy natočit video s influencerem a pustit ho jako reklamu.</p>''',
-  [('Kolik si vydělá influencer?', 'Hodně záleží na velikosti a oboru. Mikroinfluencer s 10 až 30 tisíci sledujícími bere v Česku kolem 20 tisíc korun za jedno Reels.'), ('Musí influencer označit reklamu?', 'Ano, i když dostal jen výrobek zdarma. Stačí jasné slovo spolupráce nebo reklama na viditelném místě.'), ('Jaký je rozdíl mezi influencerem a UGC tvůrcem?', 'Influencerovi platíte za jeho publikum, <a href="/ugc/">UGC tvůrci</a> jen za video, které použijete sami.')],
+<p>Za 20 tisíc korun koupíte jedno Reels u mikroinfluencera, nebo zhruba 150 tisíc zobrazení vlastní reklamy ve vašem okolí. První možnost dává smysl, když potřebujete důvěru a tvář. Druhá, když potřebujete zákazníky každý týden. Dá se to i spojit: natočit video s influencerem a pustit ho jako reklamu.</p>''',
+  [('Kolik si vydělá influencer?', 'Hodně záleží na velikosti a oboru. Mikroinfluencer s 10 až 30 tisíci sledujícími bere v Česku kolem 20 tisíc korun za jedno Reels.'), ('Musí influencer označit reklamu?', 'Ano, i když dostal jen výrobek zdarma. Hned na začátku musí být jasně napsané „reklama“ nebo „placená spolupráce“. Samotné slovo „spolupráce“ nestačí, protože z něj není poznat, že je placená.'), ('Jaký je rozdíl mezi influencerem a UGC tvůrcem?', 'Influencerovi platíte za jeho publikum, <a href="/ugc/">UGC tvůrci</a> jen za video, které použijete sami.')],
   ['Pro místní firmu má největší cenu malý tvůrce z okolí.', 'Mikroinfluencer stojí kolem 20 tisíc korun za Reels.', 'Chtějte vidět, odkud jsou jeho sledující.', 'Domluvte si právo pustit video jako vlastní reklamu.'], 'Influencer', ('ugc', 'kolik-stoji-reklama-na-facebooku', 'cpm'))
 
 # ------------------------------------------------------------------ Karusel
@@ -226,30 +184,30 @@ p('cs', 'karusel-na-instagramu', 'Karusel na Instagramu: jak ho udělat a co do 
   'Karusel na Instagramu: jak udělat takový, který lidé prolistují',
   'Karusel je příspěvek s více obrázky nebo videi, kterými se listuje do strany. Hodí se na postupy, příběhy a věci, které si lidé chtějí uložit. Aby ho někdo prolistoval, musí mít hlavu, děj a konec.',
   f'''<h2>Základní údaje</h2>
-{tab(('', ''), [('Počet obrázků', '2 až 20, nejčastěji funguje 4 až 8'), ('Rozměr', '1080 × 1350 pixelů, všechny stejné'), ('Text na obrázku', 'jedna myšlenka, do patnácti slov'), ('Hudba', 'jde přidat, v kanálu se pak přehrává')]).replace('<thead><tr><th></th><th></th></tr></thead>', '')}
+{tab(('', ''), [('Počet obrázků', '2 až 20'), ('Rozměr', '1080 × 1350 pixelů, všechny stejné'), ('Text na obrázku', 'jedna myšlenka, do patnácti slov'), ('Hudba', 'jde přidat, v kanálu se pak přehrává')]).replace('<thead><tr><th></th><th></th></tr></thead>', '')}
 <h2>Úvodní obrázek rozhoduje</h2>
 <p>Musí říct, proč listovat, ale neprozradit výsledek. „Šaty po babičce, dvě čísla malé, jedenáct dní do svatby“ otevře každý. „5 tipů na údržbu“ málokdo.</p>
-<h2>Pět osnov, které fungují</h2>
+<h2>Pět osnov, které můžete použít hned</h2>
 {tab(('Osnova', '1. obrázek', 'Uprostřed', 'Poslední obrázek'), [('Proměna', 'nejhorší stav zblízka', 'tři kroky práce', 'výsledek ze stejného místa'), ('Příběh zákazníka', 'co se stalo, jednou větou', 'jak se to vyvíjelo', 'jak to dopadlo'), ('Postup', 'hotová věc a čas', 'jeden krok na obrázek', 'seznam věcí k uložení'), ('Porovnání', 'dvě věci vedle sebe', 'rozdíly po jednom', 'kdy zvolit kterou'), ('Odpověď', 'otázka zákaznice doslova', 'odpověď po kouscích', 'výjimka, na kterou pozor')])}
 <h2>Aby držel pohromadě</h2>
 {ul(['<b>Stejné světlo a barvy.</b> Fotky ze tří různých dní srovnejte do jednoho odstínu.', '<b>Jeden druh písma, dvě velikosti.</b>', '<b>Text nikdy přes obličej.</b>', '<b>Každý obrázek musí nutit k dalšímu.</b> Když jde některý vyndat a nic nechybí, vyndejte ho.'])}
 <h2>Karusel, nebo Reels?</h2>
 <p>Reels najdou nové lidi, karusel si lidé uloží a vrátí se k němu. Instagram navíc karusel ukáže podruhé od druhého obrázku tomu, kdo ho napoprvé přejel. Když máte jen fotky, začněte karuselem. Reklo ho složí z fotek na vašem webu, sjednotí barvy a napíše texty.</p>''',
-  [('Kolik fotek může mít karusel na Instagramu?', 'Až dvacet. Víc než deset jich ale málokdo prolistuje.'), ('Jak přidat karusel na Instagram?', 'Klepněte na plus, vyberte Příspěvek, podržte první fotku a označte další v pořadí, v jakém mají jít.'), ('Můžou být v karuselu i videa?', 'Ano, fotky a videa jde kombinovat. Všechno se ořízne podle poměru stran prvního obrázku.')],
-  ['Karusel má 2 až 20 obrázků, nejlépe 4 až 8.', 'Rozměr 1080 × 1350, všechny stejné.', 'První obrázek dá důvod listovat a neprozradí konec.', 'Jedna myšlenka na obrázek.'], 'Karusel na Instagramu', ('rozmery-na-instagram-facebook-a-tiktok', 'napady-na-prispevky-na-instagram', 'popisky-na-instagram'), 'en/instagram-carousel', kind='navod')
+  [('Kolik fotek může mít karusel na Instagramu?', 'Až dvacet. Dejte jich ale jen tolik, kolik máte myšlenek.'), ('Jak přidat karusel na Instagram?', 'Klepněte na plus, vyberte Příspěvek, podržte první fotku a označte další v pořadí, v jakém mají jít.'), ('Můžou být v karuselu i videa?', 'Ano, fotky a videa jde kombinovat. Všechno se ořízne podle poměru stran prvního obrázku.')],
+  ['Karusel má 2 až 20 obrázků, dejte jich tolik, kolik máte myšlenek.', 'Rozměr 1080 × 1350, všechny stejné.', 'První obrázek dá důvod listovat a neprozradí konec.', 'Jedna myšlenka na obrázek.'], 'Karusel na Instagramu', ('rozmery-na-instagram-facebook-a-tiktok', 'napady-na-prispevky-na-instagram', 'popisky-na-instagram'), 'en/instagram-carousel', kind='navod')
 p('en', 'instagram-carousel', 'What Is a Carousel on Instagram? Size, Slides and Ideas | Reklo',
   'A carousel is an Instagram post with several slides you swipe through. How many slides to use, the right size, the first slide and five outlines for business.',
   'What is a carousel on Instagram?',
   'A carousel is an Instagram post with several photos or videos that people swipe through. It suits processes, stories and things people want to save. For anyone to swipe, it needs a beginning, a middle and an end.',
   f'''<h2>The basics</h2>
-{tab(('', ''), [('Number of slides', '2 to 20, with 4 to 8 working best for most'), ('Size', '1080 × 1350 pixels, the same for all slides'), ('Text on a slide', 'one idea, up to fifteen words'), ('Music', 'can be added and plays in the feed')]).replace('<thead><tr><th></th><th></th></tr></thead>', '')}
+{tab(('', ''), [('Number of slides', '2 to 20'), ('Size', '1080 × 1350 pixels, the same for all slides'), ('Text on a slide', 'one idea, up to fifteen words'), ('Music', 'can be added and plays in the feed')]).replace('<thead><tr><th></th><th></th></tr></thead>', '')}
 <h2>The first slide decides</h2>
 <p>It has to give a reason to swipe without giving away the ending. "Grandma\'s dress, two sizes too small, eleven days to the wedding" gets opened. "5 maintenance tips" mostly does not.</p>
-<h2>Five outlines that work</h2>
+<h2>Five outlines you can use right away</h2>
 {tab(('Outline', 'First slide', 'Middle', 'Last slide'), [('Transformation', 'the worst state up close', 'three steps of work', 'the result from the same spot'), ('Customer story', 'what happened, in one sentence', 'how it went on', 'how it ended'), ('How-to', 'the finished thing and the time', 'one step per slide', 'a checklist to save'), ('Comparison', 'two things side by side', 'one difference at a time', 'when to choose which'), ('Answer', 'the customer\'s question word for word', 'the answer in pieces', 'the exception to watch for')])}
 <h2>How to hold it together</h2>
 {ul(['<b>The same light and colors.</b> Bring photos from three different days to one tone.', '<b>One typeface, two sizes.</b>', '<b>Never put text over a face.</b>', '<b>Each slide must lead to the next.</b> If you can take one out and nothing is missing, take it out.'])}
 <h2>Carousel or Reel?</h2>
 <p>Reels find new people. Carousels get saved and people come back to them. Instagram also shows a carousel a second time, starting from the second slide, to someone who scrolled past it. If you only have photos, start with a carousel. Reklo builds one from the photos on your website, matches the colors and writes the text.</p>''',
-  [('How many slides can an Instagram carousel have?', 'Up to twenty. Few people swipe past ten.'), ('How do I post a carousel on Instagram?', 'Tap the plus sign, choose Post, press and hold the first photo, then select the others in the order you want.'), ('What is the Instagram carousel size?', '1080 × 1350 pixels, a 4:5 ratio. Every slide is cropped to match the first one.')],
-  ['A carousel has 2 to 20 slides, 4 to 8 work best.', 'Use 1080 × 1350 for every slide.', 'The first slide gives a reason to swipe and hides the ending.', 'One idea per slide.'], 'Instagram carousel', ('social-media-image-sizes', 'instagram-post-ideas-for-business', 'instagram-captions-for-business'), 'karusel-na-instagramu', kind='navod')
+  [('How many slides can an Instagram carousel have?', 'Up to twenty, but use only as many as you have ideas.'), ('How do I post a carousel on Instagram?', 'Tap the plus sign, choose Post, press and hold the first photo, then select the others in the order you want.'), ('What is the Instagram carousel size?', '1080 × 1350 pixels, a 4:5 ratio. Every slide is cropped to match the first one.')],
+  ['A carousel has 2 to 20 slides. Use as many as you have ideas.', 'Use 1080 × 1350 for every slide.', 'The first slide gives a reason to swipe and hides the ending.', 'One idea per slide.'], 'Instagram carousel', ('social-media-image-sizes', 'instagram-post-ideas-for-business', 'instagram-captions-for-business'), 'karusel-na-instagramu', kind='navod')

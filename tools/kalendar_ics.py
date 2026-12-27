@@ -4,7 +4,7 @@ V názvu souboru není rok, aby ho příští rok šlo doplnit a kdo si kalendá
 import datetime as D, html, os, re
 from urllib.parse import quote
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); SITE = 'https://reklo.cz'; ROK = 2027
-KAM = os.path.join(ROOT, 'media', 'kalendar'); RAZITKO = '20261224T080000Z'
+KAM = os.path.join(ROOT, 'media', 'kalendar'); RAZITKO = '20261226T180000Z'
 DNY = {'cs': ['pondělí', 'úterý', 'středa', 'čtvrtek', 'pátek', 'sobota', 'neděle'], 'en': ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']}
 MES = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
 den = lambda s: D.date(ROK, *map(int, s.split('-')))
