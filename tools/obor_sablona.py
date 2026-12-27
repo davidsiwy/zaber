@@ -11,6 +11,7 @@ from temata import N, graf
 
 U, PUB = '2026-12-26', '2026-12-23'
 OBORY = {}  # obor: adresy stránek (česky, anglicky), pro přehledy
+VIDEA = {}  # obor: nápady na videa (česky, anglicky), bere si je obsahový plán (rok27.py)
 SPOLU = ['vlastni_zvuk', 'odpoved', 'tip', 'reakce']   # co ukázat z ostatních oborů, když jich ve vlastních datech obstálo málo
 
 
@@ -56,7 +57,7 @@ def spolecne(g, l):
 
 def obor(g, slug, title, desc, h1, lead, typy, videa, popisky, tagy, reklama, faq, short, label, rel, ukazky=(), navic=('', '')):
     """Každý parametr kromě g je dvojice (česky, anglicky). navic: vlastní oddíl za hashtagy, třeba obsah sloučené stránky."""
-    OBORY[g] = slug
+    OBORY[g] = slug; VIDEA[g] = videa
     b = data('obory')[g]; pr = b.get('profily')  # profily vybrané podle hashtagů oboru
     for i, l in enumerate(('cs', 'en')):
         cs = l == 'cs'; t = lambda a, e: a if cs else e; d = lambda x: dopl(x, g, l)

@@ -1,5 +1,5 @@
 """Generates the SEO pages of reklo.cz (obory, návody, data). Run: python3 tools/pages.py"""
-import json, os, html, re, sys
+import hashlib, json, os, html, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
@@ -13,6 +13,7 @@ TODAY_FIXED = '2026-12-10'          # date of the launch content
 NOW = os.environ.get('REKLO_DATE') or _dt.datetime.now(_dt.timezone(_dt.timedelta(hours=1))).date().isoformat()  # build date, Prague (winter time is enough for a daily job)
 TODAY = TODAY_FIXED
 CSS = open(os.path.join(ROOT, 'tools', 'page.css')).read()
+CSS_N = open(os.path.join(ROOT, 'tools', 'nastroje.css')).read().strip()   # vzhled nástrojů (nastroje.js), jen na stránkách, které je mají
 
 # Our own ads that are on the site. Captions say what each one sells.
 VIDEOS = {
@@ -301,7 +302,7 @@ def page(slug, title, desc, h1, lead, body, faq, videos=(), cta='trial', kind='n
     if alt: alt = cil(alt)
     url = f'{SITE}/{slug}/'
     if any(p['slug'] == slug for p in REGISTRY): raise SystemExit(f'adresa dvakrát: {slug}')
-    REGISTRY.append({'slug': slug, 'h1': h1, 'kind': kind, 'label': label or h1, 'desc': desc, 'lang': lang, 'alt': alt, 'primo': primo, 'updated': updated, 'rel': [cil(('en/' if lang == 'en' and not r.startswith('en/') else '') + r) for r in rel], 'videos': list(videos), 'title': title, 'ceka': ceka(slug)})
+    REGISTRY.append({'slug': slug, 'h1': h1, 'kind': kind, 'label': label or h1, 'desc': desc, 'lang': lang, 'alt': alt, 'primo': primo, 'updated': updated, 'rel': [cil(('en/' if lang == 'en' and not r.startswith('en/') else '') + r) for r in rel], 'videos': list(videos), 'title': title, 'ceka': ceka(slug), 'plan': bool(publish)})
     import navic; body = navic.vloz(slug, body)   # vlastní čísla, kalkulačky a ořez fotek, které má stránka navíc
     vids_html, vids_ld = video_block(list(videos), lang)
     if '<!--videa-->' in body:
@@ -363,9 +364,11 @@ def page(slug, title, desc, h1, lead, body, faq, videos=(), cta='trial', kind='n
     script = """<script>(function(){var d=document,q=function(s){return [].slice.call(d.querySelectorAll(s))};q('.vid video').forEach(function(v){v.addEventListener('play',function(){q('.vid video').forEach(function(o){if(o!==v)o.pause()})})});
 var l=q('.toc a');if(l.length&&'IntersectionObserver' in window){var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)l.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)})})},{rootMargin:'-15% 0px -70% 0px'});q('.txt h2[id]').forEach(function(h){o.observe(h)})}})()</script>"""
     if 'data-orez' in body: script += '\n<script src="/o.js?v=2" defer></script>'
+    if 'data-nastroj' in body: script += '\n<script src="/nastroje.js?v=1" defer></script>'
     if js or 'data-calc' in body or 'data-copy' in body or 'class="pick"' in body: script += '\n<script src="/n.js?v=5" defer></script>'
     if lang == 'en': main = zdroje.anglictina(main)   # don't, it's, 20 % místo zlomků
     doc = head(lang, title, desc, url, updated, [article, crumbs] + vids_ld, og) + top(lang) + (nbsp(main) if lang == 'cs' else curly(main, oblast not in ('en-GB', 'en-AU'))) + '<!--foot-->\n' + script + '\n</body>\n</html>\n'
+    if 'data-nastroj' in body: doc = doc.replace('</style>', '\n' + CSS_N + '</style>', 1)
     if ceka(slug): doc = doc.replace('content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"', 'content="noindex,follow"', 1)
     if oblast: doc = doc.replace('<html lang="en">', f'<html lang="{oblast}">', 1).replace('content="en_US"', f'content="{oblast.replace("-", "_")}"', 1).replace('"inLanguage": "en"', f'"inLanguage": "{oblast}"')
     os.makedirs(os.path.join(ROOT, slug), exist_ok=True)
@@ -430,10 +433,12 @@ def kratke(p, lang):
 def related(p, pages_l, by):
     """Nejdřív ručně vybrané, pak sousedé ze stejné skupiny (do kruhu, ať má každá stránka odkud přijít) a pár z ostatních skupin."""
     pick = [x for r in p['rel'] for x in pages_l if x['slug'].split('/')[-1] == r.split('/')[-1]]
+    pick += [x for x in reversed(pages_l) if x['plan'] and p['slug'] in x['rel']][:3]   # stránky z kalendáře, které odkazují sem, dostanou odkaz zpátky
     same = by[p['kind']]; i = same.index(p)
     pick += [same[(i + k) % len(same)] for k in range(1, min(6, len(same)))]
     n = pages_l.index(p); rest = [x for x in pages_l if x['kind'] != p['kind']]
-    pick += [rest[(n * 3 + k * 7) % len(rest)] for k in range(8)] if rest else []
+    if NOW >= '2027-01-05': pick += sorted(rest, key=lambda x: hashlib.md5(f"{p['slug']}|{x['slug']}".encode()).digest())[:8]   # od první stránky z kalendáře stálý výběr, ať nová stránka nezamíchá odkazy na všech ostatních
+    else: pick += [rest[(n * 3 + k * 7) % len(rest)] for k in range(8)] if rest else []
     out = []
     for x in pick:
         if x is not p and x not in out and (p['ceka'] or not x['ceka']): out.append(x)   # ze stránek ve vyhledávání neodkazujeme na čekající

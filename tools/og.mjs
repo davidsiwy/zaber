@@ -6,6 +6,7 @@ const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..'), BASE
 const { chromium } = await import(process.env.PW || 'playwright-core');
 const HASH = path.join(ROOT, 'tools/data/og.json'), known = fs.existsSync(HASH) ? JSON.parse(fs.readFileSync(HASH, 'utf8')) : {};
 const sm = fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8'); const slugs = [...sm.matchAll(/<loc>https:\/\/reklo\.cz\/([^<]*)<\/loc>/g)].map(m => m[1].replace(/\/$/, ''));
+for (const u of Object.keys(JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/data/cekaji.json'), 'utf8')))) if (!slugs.includes(u)) slugs.push(u);   // stránky, které zatím nejsou v mapě webu
 const SV = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/data/svatky.json'), 'utf8')).radky.vanoce;
 const J = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/data/jazyky.json'), 'utf8')), JS = Object.fromEntries(Object.keys(J).map(l => [l, JSON.parse(fs.readFileSync(path.join(ROOT, `tools/l10n/${l}/stranky.json`), 'utf8'))]));
 const jazyk = u => { const l = u.split('/')[0]; return l === 'en' || l in J ? l : 'cs'; };
@@ -36,7 +37,7 @@ for (const slug of slugs) {
   if (jiny && slug === `${l}/${JS[l]['when-to-start-posting-christmas-content']}`) d.rows = [0, 1, 6, 7].map(i => ({ t: tydny[i], v: (SV[i][0] > 0 ? '+' : '−') + Math.abs(SV[i][0]) + J[l].procento, dn: SV[i][0] < 0 }));
   if (/vanocnimi-a-valentynskymi|posting-christmas/.test(slug)) d.rows = [[en ? '8 to 12 weeks before Christmas' : '8 až 12 týdnů před Vánoci', 0], [en ? '6 to 8 weeks' : '6 až 8 týdnů', 1], [en ? 'the last week' : 'poslední týden', 6], [en ? 'on the day' : 'v ten den', 7]].map(([t, i]) => ({ t, v: (SV[i][0] > 0 ? '+' : '−') + Math.abs(SV[i][0]) + (en ? '%' : '\u00a0%'), dn: SV[i][0] < 0 }));
   if (d.rows.length > 4) { const a = d.rows.filter(r => !r.dn), b = d.rows.filter(r => r.dn); d.rows = [...a.slice(0, Math.max(2, 4 - b.length)), ...b.slice(-2)]; }
-  if (d.rows.length < 3) d.rows = [];
+  if (d.rows.length < 3 || /rozmazane-video|videos-blurry/.test(slug)) d.rows = [];   // známky obrazu bez vysvětlení nic neříkají
   const key = crypto.createHash('md5').update(JSON.stringify([d, CSS, 2])).digest('hex').slice(0, 12), file = slug ? `media/og/${slug.replace(/\//g, '-')}.jpg` : 'media/og/uvod.jpg';
   if (known[file] === key && fs.existsSync(path.join(ROOT, file))) { same++; continue; }
   await p.evaluate(d => {

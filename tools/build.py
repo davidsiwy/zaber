@@ -2,7 +2,7 @@
 import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import pages
-import content_obory, content_navody, content_data, content_en, studie, slovnik, seznamy, napady, kalendare, pojmy, pojmy2, navody2, navody3, obory1, obory2, obory3, obory4, obory5, obory6, hotely, studie_mistni, studie_svatky, o_datech, svatky_stranky, svatky_jaro, plan_cs, plan_en  # noqa: F401
+import content_obory, content_navody, content_data, content_en, studie, slovnik, seznamy, napady, kalendare, pojmy, pojmy2, navody2, navody3, obory1, obory2, obory3, obory4, obory5, obory6, hotely, studie_mistni, studie_svatky, o_datech, svatky_stranky, svatky_jaro, rok27_1, rok27_2, rok27_3, rok27_4, rok27_5, rok27_6  # noqa: F401
 for u in pages.finish():
     print(u)
 _vse = {p['slug'].split('/')[-1] for p in pages.REGISTRY}
